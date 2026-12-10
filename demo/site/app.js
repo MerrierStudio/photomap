@@ -48,6 +48,7 @@ function map(el, trip, small) {
   if (!small) el.append(make('span','legend','到访示意图'));
 }
 function buildHome() {
+  $('days').replaceChildren();
   let count = 0;
   for (const trip of days) {
     const n = trip.places.reduce((sum,p) => sum+p.photos.length,0);
@@ -81,7 +82,10 @@ function show(s) {
   if (!trip) { window.scrollTo(0,s?.y || 0); return; }
   day=trip;
   photos=day.places.flatMap(place=>place.photos.map((photo,j)=>({...photo,place,j})));
-  index=Math.max(0,Math.min(photos.length-1,s.i || 0));
+  const samePhoto = photos.findIndex(p => p.id === s.photoId);
+  const sameVisit = photos.findIndex(p => p.place.id === s.visitId);
+  index = samePhoto >= 0 ? samePhoto : sameVisit >= 0 ? sameVisit : Math.max(0, Math.min(photos.length-1, s.i || 0));
+  rememberPhoto();
   $('title').textContent=day.title;
   reader.classList.toggle('full',mode==='full');
   $('close').hidden=$('total').hidden=mode!=='full';
@@ -116,9 +120,13 @@ function paint(dx=0,animate=false) {
   $('total').textContent=(index+1)+' / '+photos.length;
   [...$('mini').querySelectorAll('.stop')].forEach((s,i)=>s.setAttribute('aria-current',day.places[i]===p.place));
 }
+function rememberPhoto() {
+  const p = photos[index];
+  history.replaceState({...history.state, i:index, photoId:p.id, visitId:p.place.id}, '');
+}
 function select(i) {
   const next=Math.max(0,Math.min(photos.length-1,i)), adjacent=Math.abs(index-next)<=1;
-  index=next;history.replaceState({...history.state,i:index},'');paint(0,adjacent);
+  index=next;rememberPhoto();paint(0,adjacent);
 }
 stage.onpointerdown=e=>{
   if(!e.isPrimary||e.button!==0||e.target.closest('button'))return;
@@ -150,14 +158,38 @@ window.onresize=()=>{if(mode!=='home')paint()};
 window.onpopstate=e=>{
   let state=e.state;
   if(mode==='full'&&state?.mode==='detail'&&state.id===day.id){
-    state={...state,i:index};history.replaceState(state,'');
+    state={...state,i:index,photoId:photos[index].id,visitId:photos[index].place.id};history.replaceState(state,'');
   }
   show(state);
 };
-try {
-  const response=await fetch('journeys.json');
-  if(!response.ok)throw Error();
-  days=await response.json();buildHome();history.scrollRestoration='manual';
-  if(!history.state?.mode)history.replaceState({mode:'home',y:0},'',location.pathname);
-  show(history.state);
-} catch { $('summary').textContent='旅程数据加载失败，请通过本地 HTTP 服务打开并刷新。'; }
+let loadedManifest, pendingRefresh;
+async function readManifest() {
+  // A suspended tab can outlive a deployment that removes some of its JPEGs.
+  const response = await fetch('journeys.json?t=' + Date.now(), {cache:'no-store'});
+  if (!response.ok) throw Error('清单加载失败');
+  const manifest = await response.text();
+  if (manifest === loadedManifest) return;
+  days = JSON.parse(manifest);
+  const state = mode === 'home' && loadedManifest ? {mode:'home', y:window.scrollY} : history.state;
+  loadedManifest = manifest;
+  buildHome();
+  show(state);
+}
+function refreshManifest() {
+  if (!pendingRefresh) {
+    pendingRefresh = readManifest().catch(() => {
+      if (!loadedManifest) $('summary').textContent = '旅程数据加载失败，请刷新重试。';
+    }).finally(() => { pendingRefresh = null; });
+  }
+  return pendingRefresh;
+}
+history.scrollRestoration = 'manual';
+if (!history.state?.mode) history.replaceState({mode:'home',y:0},'',location.pathname);
+window.addEventListener('pageshow', e => { if (e.persisted) refreshManifest(); });
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') refreshManifest();
+});
+stage.addEventListener('error', e => {
+  if (e.target.tagName === 'IMG') refreshManifest();
+}, true);
+await refreshManifest();
