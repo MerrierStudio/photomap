@@ -1,0 +1,163 @@
+const $ = id => document.getElementById(id);
+const home = $('home'), reader = $('reader'), stage = $('stage');
+const make = (tag, cls, value) => {
+  const el = document.createElement(tag);
+  if (cls) el.className = cls;
+  if (value != null) el.textContent = value;
+  return el;
+};
+let days, day, photos = [], index = 0, mode = 'home', drag;
+const slides = new Map();
+const homeSpots = [[17,74],[48,67],[82,76],[81,28],[51,23],[19,30]];
+const miniSpots = [[10,60],[26,43],[42,67],[58,36],[74,54],[90,32]];
+function button(label, cls, action) {
+  const el = make('button', cls);
+  el.setAttribute('aria-label', label);
+  el.onclick = action;
+  return el;
+}
+function map(el, trip, small) {
+  el.replaceChildren();
+  el.className = 'map ' + (small ? 'navigation' : 'overview') + (trip.places.length === 1 ? ' solo' : '');
+  const points = trip.places.map((_, i) => trip.places.length === 1 ? [50,50] : (small ? miniSpots : homeSpots)[i]);
+  if (!small) el.append(button('打开'+trip.title, 'blank', () => openDay(trip,0)));
+  if (points.length > 1) {
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns,'svg');
+    svg.setAttribute('class','route'); svg.setAttribute('viewBox','0 0 100 100');
+    svg.setAttribute('preserveAspectRatio','none');
+    const line = document.createElementNS(ns,'polyline');
+    line.setAttribute('points',points.map(([x,y]) => [x,small ? y-5 : y].join(',')).join(' '));
+    svg.append(line); el.append(svg);
+  }
+  let start = 0;
+  trip.places.forEach((place,i) => {
+    const first = start;
+    start += place.photos.length;
+    const pin = button('第'+(i+1)+'站 '+place.name,small ? 'stop' : 'pin',() => {
+      if (!small) openDay(trip,first);
+      else if (photos[index].place !== place) select(first);
+    });
+    pin.style.left = points[i][0]+'%'; pin.style.top = points[i][1]+'%';
+    if (small) pin.append(make('i'));
+    else {
+      const img = make('img'); img.src='assets/thumbs/'+place.cover+'.jpg'; img.alt=''; img.loading='lazy';
+      pin.append(img,make('b','',i+1));
+    }
+    pin.append(make('span','',place.name)); el.append(pin);
+  });
+  if (!small) el.append(make('span','legend','到访示意图'));
+}
+function buildHome() {
+  let count = 0;
+  for (const trip of days) {
+    const n = trip.places.reduce((sum,p) => sum+p.photos.length,0);
+    count += n;
+    const box = make('article','day'), head = button('浏览'+trip.title,'dayinfo',()=>openDay(trip,0));
+    const date = make('div','calendar');
+    date.append(make('b','',trip.date.slice(-2)),make('span','',Number(trip.date.slice(5,7))+'月'));
+    const label = make('div');
+    label.append(make('strong','',trip.title),make('small','',trip.date.slice(0,4)+' 年 · '+trip.places.length+' 次到访 · '+n+' 张照片'));
+    head.append(date,label,make('span','go','›'));
+    const overview = make('div'); map(overview,trip,false); box.append(head,overview); $('days').append(box);
+  }
+  $('summary').textContent = days.length+' 段旅程 · '+count+' 张照片';
+}
+function openDay(trip,i) {
+  history.replaceState({mode:'home',y:window.scrollY},'');
+  history.pushState({mode:'detail',id:trip.id,i},'','#'+trip.id);
+  show(history.state);
+}
+function fullscreen() {
+  if (mode !== 'detail') return;
+  history.pushState({mode:'full',id:day.id,i:index},'','#'+day.id+'/photo');
+  show(history.state);
+}
+function show(s) {
+  drag=null;
+  const trip = days.find(t=>t.id===s?.id);
+  mode = trip ? s.mode : 'home';
+  home.hidden = mode !== 'home'; reader.hidden = !home.hidden;
+  document.body.classList.toggle('locked',home.hidden);
+  if (!trip) { window.scrollTo(0,s?.y || 0); return; }
+  day=trip;
+  photos=day.places.flatMap(place=>place.photos.map((photo,j)=>({...photo,place,j})));
+  index=Math.max(0,Math.min(photos.length-1,s.i || 0));
+  $('title').textContent=day.title;
+  reader.classList.toggle('full',mode==='full');
+  $('close').hidden=$('total').hidden=mode!=='full';
+  slides.clear(); stage.replaceChildren(); map($('mini'),day,true); paint();
+}
+function newSlide(i) {
+  const p = photos[i], card = make('div','slide'+(p.ratio>1.15?' wide':''));
+  const image = make('img'); image.src=p.src; image.alt=day.title+'，'+p.place.name+'第 '+(p.j+1)+' 张照片';
+  card.append(image);
+  const caption=make('div','caption'), info=make('div');
+  for (const val of [p.poiName,p.note]) if(val) info.append(make('p','',val));
+  if(p.takenAt) info.append(make('time','',p.takenAt.slice(0,16).replace('T','  ').replaceAll('-','.')));
+  caption.append(info,make('span','',(p.j+1)+' / '+p.place.photos.length));
+  const zoom=button('全屏查看照片','zoom',fullscreen);
+  zoom.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>';
+  card.append(caption,zoom); stage.append(card); slides.set(i,card);return card;
+}
+function spacing() {return stage.clientWidth*(mode==='full'?1:.852);}
+function position(card,offset,animate) {
+  const scale = mode==='full'?1:1-.085*Math.min(1,Math.abs(offset));
+  card.style.transition=animate?'transform 220ms ease-out':'none';
+  card.style.transform='translateX('+offset*spacing()+'px) scale('+scale+')';
+}
+function paint(dx=0,animate=false) {
+  for (const [i,card] of slides) if(Math.abs(i-index)>1){card.remove();slides.delete(i);}
+  for(let i=Math.max(0,index-1);i<=Math.min(index+1,photos.length-1);i++){
+    const existing=slides.get(i), card=existing||newSlide(i);
+    position(card,i-index+dx/spacing(),animate&&!!existing);
+    card.inert=i!==index;
+  }
+  const p=photos[index];
+  $('total').textContent=(index+1)+' / '+photos.length;
+  [...$('mini').querySelectorAll('.stop')].forEach((s,i)=>s.setAttribute('aria-current',day.places[i]===p.place));
+}
+function select(i) {
+  const next=Math.max(0,Math.min(photos.length-1,i)), adjacent=Math.abs(index-next)<=1;
+  index=next;history.replaceState({...history.state,i:index},'');paint(0,adjacent);
+}
+stage.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0||e.target.closest('button'))return;
+  stage.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false,t:performance.now(),card:e.target.closest('.slide')};
+};
+stage.onpointermove=e=>{
+  if(drag?.id!==e.pointerId)return;
+  let dx=e.clientX-drag.x;
+  if(Math.hypot(dx,e.clientY-drag.y)>6)drag.moved=true;
+  if(index===0&&dx>0||index===photos.length-1&&dx<0)dx*=.22;
+  paint(Math.max(-spacing(),Math.min(spacing(),dx)));
+};
+stage.onpointerup=e=>{
+  if(drag?.id!==e.pointerId)return;
+  const d=drag;drag=null;
+  const dx=e.clientX-d.x;
+  if(Math.abs(dx)>Math.min(56,spacing()*.18)||(Math.abs(dx)>18&&performance.now()-d.t<250))select(index-Math.sign(dx));
+  else if(!d.moved&&d.card===slides.get(index)&&mode==='detail')fullscreen();
+  else paint(0,true);
+};
+stage.onpointercancel=()=>{drag=null;paint(0,true)};
+$('back').onclick=$('close').onclick=()=>history.back();
+window.onkeydown=e=>{
+  if(mode==='home')return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(index+(e.key==='ArrowRight'?1:-1));}
+  if(e.key==='Escape')history.back();
+};
+window.onresize=()=>{if(mode!=='home')paint()};
+window.onpopstate=e=>{
+  let state=e.state;
+  if(mode==='full'&&state?.mode==='detail'&&state.id===day.id){
+    state={...state,i:index};history.replaceState(state,'');
+  }
+  show(state);
+};
+try {
+  const response=await fetch('journeys.json');
+  if(!response.ok)throw Error();
+  days=await response.json();buildHome();history.scrollRestoration='manual';
+  if(!history.state?.mode)history.replaceState({mode:'home',y:0},'',location.pathname);
+  show(history.state);
+} catch { $('summary').textContent='旅程数据加载失败，请通过本地 HTTP 服务打开并刷新。'; }
