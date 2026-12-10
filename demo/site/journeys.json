@@ -343,8 +343,8 @@
     "places": [
       {
         "id": "v1",
-        "name": "上野公园",
-        "cover": "IMG_1176",
+        "name": "特纳特展",
+        "cover": "IMG_1052",
         "photos": [
           {
             "id": "IMG_1046",
@@ -353,7 +353,7 @@
             "ratio": 1.333,
             "town": "上野公園",
             "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆"
+            "poiName": "国立西洋美术馆 · 特纳特展"
           },
           {
             "id": "IMG_1052",
@@ -362,7 +362,7 @@
             "ratio": 1.333,
             "town": "上野公園",
             "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆"
+            "poiName": "国立西洋美术馆 · 特纳特展"
           },
           {
             "id": "IMG_1071",
@@ -371,7 +371,7 @@
             "ratio": 0.75,
             "town": "上野公園",
             "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆"
+            "poiName": "国立西洋美术馆 · 特纳特展"
           },
           {
             "id": "IMG_1085",
@@ -380,31 +380,48 @@
             "ratio": 1.333,
             "town": "上野公園",
             "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆"
-          },
+            "poiName": "国立西洋美术馆 · 特纳特展"
+          }
+        ]
+      },
+      {
+        "id": "v2",
+        "name": "中庭咖啡厅",
+        "cover": "IMG_1113",
+        "photos": [
           {
-            "id": "IMG_1110",
-            "src": "assets/IMG_1110.jpg",
-            "takenAt": "2026-12-02T12:35:43+09:00",
-            "ratio": 0.75,
-            "town": "上野公園",
-            "district": "东京 · 台东区"
-          },
-          {
-            "id": "IMG_1111",
-            "src": "assets/IMG_1111.jpg",
-            "takenAt": "2026-12-02T13:02:57+09:00",
-            "ratio": 0.75,
-            "town": "上野公園",
-            "district": "东京 · 台东区"
-          },
-          {
-            "id": "IMG_1118",
-            "src": "assets/IMG_1118.jpg",
-            "takenAt": "2026-12-02T13:28:05+09:00",
+            "id": "IMG_1112",
+            "src": "assets/IMG_1112.jpg",
+            "takenAt": "2026-12-02T13:04:38+09:00",
             "ratio": 1.333,
             "town": "上野公園",
-            "district": "东京 · 台东区"
+            "district": "东京 · 上野公園",
+            "poiName": "Café すいれん · 中庭侧"
+          },
+          {
+            "id": "IMG_1113",
+            "src": "assets/IMG_1113.jpg",
+            "takenAt": "2026-12-02T13:07:22+09:00",
+            "ratio": 1.333,
+            "town": "上野公園",
+            "district": "东京 · 上野公園",
+            "poiName": "Café すいれん · 中庭侧"
+          }
+        ]
+      },
+      {
+        "id": "v3",
+        "name": "常设展区",
+        "cover": "IMG_1176",
+        "photos": [
+          {
+            "id": "IMG_1126",
+            "src": "assets/IMG_1126.jpg",
+            "takenAt": "2026-12-02T13:37:49+09:00",
+            "ratio": 1.333,
+            "town": "上野公園",
+            "district": "东京 · 上野公園",
+            "poiName": "国立西洋美术馆 · 常设展区"
           },
           {
             "id": "IMG_1176",
@@ -412,7 +429,17 @@
             "takenAt": "2026-12-02T14:24:13+09:00",
             "ratio": 0.75,
             "town": "上野公園",
-            "district": "东京 · 台东区"
+            "district": "东京 · 上野公園",
+            "poiName": "国立西洋美术馆 · 常设展区"
+          },
+          {
+            "id": "IMG_1182",
+            "src": "assets/IMG_1182.jpg",
+            "takenAt": "2026-12-02T14:30:53+09:00",
+            "ratio": 1.333,
+            "town": "上野公園",
+            "district": "东京 · 上野公園",
+            "poiName": "国立西洋美术馆 · 常设展区"
           },
           {
             "id": "IMG_1188",
@@ -420,15 +447,8 @@
             "takenAt": "2026-12-02T14:38:28+09:00",
             "ratio": 1.333,
             "town": "上野公園",
-            "district": "东京 · 台东区"
-          },
-          {
-            "id": "IMG_1206",
-            "src": "assets/IMG_1206.jpg",
-            "takenAt": "2026-12-02T15:01:47+09:00",
-            "ratio": 0.75,
-            "town": "上野公園",
-            "district": "东京 · 台东区"
+            "district": "东京 · 上野公園",
+            "poiName": "国立西洋美术馆 · 常设展区"
           }
         ]
       }

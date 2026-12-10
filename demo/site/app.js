@@ -8,7 +8,7 @@ const make = (tag, cls, value) => {
 };
 let days, day, photos = [], index = 0, mode = 'home', drag;
 const slides = new Map();
-const homeSpots = [[17,74],[48,67],[82,76],[81,28],[51,23],[19,30]];
+const homeSpots = [[18,73],[50,67],[82,74],[82,29],[51,22],[18,30]];
 const miniSpots = [[9,64],[25,61],[42,55],[58,47],[75,48],[91,38]];
 function button(label, cls, action) {
   const el = make('button', cls);
@@ -19,7 +19,14 @@ function button(label, cls, action) {
 function map(el, trip, small) {
   el.replaceChildren();
   el.className = 'map ' + (small ? 'navigation' : 'overview') + (trip.places.length === 1 ? ' solo' : '');
-  const points = trip.places.map((_, i) => trip.places.length === 1 ? [50,50] : (small ? miniSpots : homeSpots)[i]);
+  const count = trip.places.length;
+  const compact = count <= 3;
+  if (compact) el.classList.add('compact');
+  const points = trip.places.map((_,i) => {
+    if (count === 1) return [50,small ? 50 : 44];
+    if (compact) return [17+i*66/(count-1), small ? 56-i*4 : (i%2 ? 37 : 50)];
+    return (small ? miniSpots : homeSpots)[i];
+  });
   if (!small) el.append(button('打开'+trip.title, 'blank', () => openDay(trip,0)));
   if (points.length > 1) {
     const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns,'svg');
@@ -56,19 +63,17 @@ function map(el, trip, small) {
 }
 function buildHome() {
   $('days').replaceChildren();
-  let count = 0;
   for (const trip of days) {
     const n = trip.places.reduce((sum,p) => sum+p.photos.length,0);
-    count += n;
     const box = make('article','day'), head = button('浏览'+trip.title,'dayinfo',()=>openDay(trip,0));
     const date = make('div','calendar');
-    date.append(make('b','',trip.date.slice(-2)),make('span','',Number(trip.date.slice(5,7))+'月'));
+    date.textContent = Number(trip.date.slice(5,7))+'月'+trip.date.slice(-2)+'日';
     const label = make('div');
     label.append(make('strong','',trip.title),make('small','',trip.date.slice(0,4)+' 年 · '+trip.places.length+' 次到访 · '+n+' 张照片'));
     head.append(date,label,make('span','go','›'));
     const overview = make('div'); map(overview,trip,false); box.append(head,overview); $('days').append(box);
   }
-  $('summary').textContent = days.length+' 段旅程 · '+count+' 张照片';
+  $('summary').textContent = '';
 }
 function openDay(trip,i) {
   history.replaceState({mode:'home',y:window.scrollY},'');
