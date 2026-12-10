@@ -9,7 +9,7 @@ const make = (tag, cls, value) => {
 let days, day, photos = [], index = 0, mode = 'home', drag;
 const slides = new Map();
 const homeSpots = [[17,74],[48,67],[82,76],[81,28],[51,23],[19,30]];
-const miniSpots = [[10,60],[26,43],[42,67],[58,36],[74,54],[90,32]];
+const miniSpots = [[9,64],[25,61],[42,55],[58,47],[75,48],[91,38]];
 function button(label, cls, action) {
   const el = make('button', cls);
   el.setAttribute('aria-label', label);
@@ -25,8 +25,15 @@ function map(el, trip, small) {
     const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns,'svg');
     svg.setAttribute('class','route'); svg.setAttribute('viewBox','0 0 100 100');
     svg.setAttribute('preserveAspectRatio','none');
-    const line = document.createElementNS(ns,'polyline');
-    line.setAttribute('points',points.map(([x,y]) => [x,small ? y-5 : y].join(',')).join(' '));
+    const line = document.createElementNS(ns, small ? 'path' : 'polyline');
+    if (small) {
+      let curve = 'M' + points[0].join(' ');
+      points.slice(1).forEach(([x,y],i) => {
+        const [prevX,prevY] = points[i], mid = (prevX+x)/2;
+        curve += ' C' + [mid,prevY+3,mid,y-2,x,y].join(' ');
+      });
+      line.setAttribute('d',curve);
+    } else line.setAttribute('points',points.map(point=>point.join(',')).join(' '));
     svg.append(line); el.append(svg);
   }
   let start = 0;
@@ -95,19 +102,32 @@ function newSlide(i) {
   const p = photos[i], card = make('div','slide'+(p.ratio>1.15?' wide':''));
   const image = make('img'); image.src=p.src; image.alt=day.title+'，'+p.place.name+'第 '+(p.j+1)+' 张照片';
   card.append(image);
-  const caption=make('div','caption'), info=make('div');
-  for (const val of [p.poiName,p.note]) if(val) info.append(make('p','',val));
-  if(p.takenAt) info.append(make('time','',p.takenAt.slice(0,16).replace('T','  ').replaceAll('-','.')));
-  caption.append(info,make('span','',(p.j+1)+' / '+p.place.photos.length));
+  const caption = make('div','caption'), meta = make('div','photo-meta');
+  if (p.poiName || p.town) caption.append(make('strong','photo-name',p.poiName || p.town));
+  if (p.district) {
+    const location = make('div','photo-location');
+    location.innerHTML = '<svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 18s6-6 6-11a6 6 0 1 0-12 0c0 5 6 11 6 11Z"/><circle cx="10" cy="7" r="2"/></svg>';
+    location.append(document.createTextNode(p.district));
+    caption.append(location);
+  }
+  if (p.note) caption.append(make('p','',p.note));
+  if (p.takenAt) meta.append(make('time','',p.takenAt.slice(0,16).replace('T','  ').replaceAll('-','.')));
+  meta.append(make('span','',(p.j+1)+' / '+p.place.photos.length));
+  caption.append(meta);
   const zoom=button('全屏查看照片','zoom',fullscreen);
   zoom.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6m0 6 7-7"/></svg>';
   card.append(caption,zoom); stage.append(card); slides.set(i,card);return card;
 }
 function spacing() {return stage.clientWidth*(mode==='full'?1:.852);}
 function position(card,offset,animate) {
-  const scale = mode==='full'?1:1-.085*Math.min(1,Math.abs(offset));
-  card.style.transition=animate?'transform 220ms ease-out':'none';
-  card.style.transform='translateX('+offset*spacing()+'px) scale('+scale+')';
+  const depth = Math.min(1,Math.abs(offset));
+  const full = mode === 'full';
+  const scale = full ? 1 : 1 - .23*depth;
+  const travel = stage.clientWidth * (full ? 1 : .166);
+  card.style.zIndex = String(Math.round(100*(1-depth)));
+  card.style.transition = animate ? 'transform 220ms ease-out' : 'none';
+  card.style.transform = 'translateX('+offset*travel+'px) scale('+scale+')';
+
 }
 function paint(dx=0,animate=false) {
   for (const [i,card] of slides) if(Math.abs(i-index)>1){card.remove();slides.delete(i);}
