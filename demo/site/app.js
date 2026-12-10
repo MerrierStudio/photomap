@@ -81,6 +81,7 @@ function fullscreen() {
   show(history.state);
 }
 function show(s) {
+  closingFull=false;
   drag=null;
   const trip = days.find(t=>t.id===s?.id);
   mode = trip ? s.mode : 'home';
@@ -148,31 +149,61 @@ function select(i) {
   const next=Math.max(0,Math.min(photos.length-1,i)), adjacent=Math.abs(index-next)<=1;
   index=next;rememberPhoto();paint(0,adjacent);
 }
+let closingFull = false;
+function dismissFull() {
+  if (mode !== 'full' || closingFull) return;
+  closingFull = true;
+  history.back();
+}
 stage.onpointerdown=e=>{
-  if(!e.isPrimary||e.button!==0||e.target.closest('button'))return;
-  stage.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false,t:performance.now(),card:e.target.closest('.slide')};
+  if (!e.isPrimary || e.button !== 0 || e.target.closest('button')) return;
+  stage.setPointerCapture(e.pointerId);
+  drag = {id:e.pointerId, x:e.clientX, y:e.clientY, axis:null, t:performance.now(),
+    card:e.target.closest('.slide'), backdrop:mode === 'full' && e.target.tagName !== 'IMG'};
 };
+function trackGesture(e) {
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!drag.axis && Math.hypot(dx,dy) > 7) {
+    drag.axis = Math.abs(dy) > Math.abs(dx) ? 'vertical' : 'horizontal';
+  }
+  return {dx,dy};
+}
 stage.onpointermove=e=>{
-  if(drag?.id!==e.pointerId)return;
-  let dx=e.clientX-drag.x;
-  if(Math.hypot(dx,e.clientY-drag.y)>6)drag.moved=true;
-  if(index===0&&dx>0||index===photos.length-1&&dx<0)dx*=.22;
-  paint(Math.max(-spacing(),Math.min(spacing(),dx)));
+  if (drag?.id !== e.pointerId) return;
+  const {dx,dy} = trackGesture(e);
+  if (drag.axis === 'vertical' && mode === 'full') {
+    const card = slides.get(index);
+    card.style.transition = 'none';
+    card.style.transform = 'translateY('+Math.max(0,dy)+'px)';
+  } else if (drag.axis === 'horizontal') {
+    const boundary = (index === 0 && dx > 0) || (index === photos.length-1 && dx < 0);
+    paint(Math.max(-spacing(),Math.min(spacing(),boundary ? dx*.22 : dx)));
+  }
 };
 stage.onpointerup=e=>{
-  if(drag?.id!==e.pointerId)return;
-  const d=drag;drag=null;
-  const dx=e.clientX-d.x;
-  if(Math.abs(dx)>Math.min(56,spacing()*.18)||(Math.abs(dx)>18&&performance.now()-d.t<250))select(index-Math.sign(dx));
-  else if(!d.moved&&d.card===slides.get(index)&&mode==='detail')fullscreen();
-  else paint(0,true);
+  if (drag?.id !== e.pointerId) return;
+  const {dx,dy} = trackGesture(e), d = drag;
+  drag = null;
+  if (mode === 'full' && ((!d.axis && d.backdrop) ||
+      (d.axis === 'vertical' && dy > Math.min(80,stage.clientHeight*.14)))) {
+    dismissFull();
+  } else if (d.axis === 'horizontal' && (Math.abs(dx)>Math.min(56,spacing()*.18) ||
+      (Math.abs(dx)>18 && performance.now()-d.t<250))) {
+    select(index-Math.sign(dx));
+  } else if (!d.axis && d.card === slides.get(index) && mode === 'detail') {
+    fullscreen();
+  } else paint(0,true);
 };
-stage.onpointercancel=()=>{drag=null;paint(0,true)};
-$('back').onclick=$('close').onclick=()=>history.back();
+stage.onpointercancel=e=>{
+  if (drag?.id !== e.pointerId) return;
+  drag=null;paint(0,true);
+};
+$('back').onclick=()=>history.back();
+$('close').onclick=dismissFull;
 window.onkeydown=e=>{
   if(mode==='home')return;
   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(index+(e.key==='ArrowRight'?1:-1));}
-  if(e.key==='Escape')history.back();
+  if(e.key==='Escape') { if(mode==='full') dismissFull(); else history.back(); }
 };
 window.onresize=()=>{if(mode!=='home')paint()};
 window.onpopstate=e=>{
