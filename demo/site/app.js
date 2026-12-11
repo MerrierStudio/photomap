@@ -22,10 +22,20 @@ function map(el, trip, small) {
   const count = trip.places.length;
   const compact = count <= 3;
   if (compact) el.classList.add('compact');
+  if (count > 6) {
+    el.classList.add('many-stops');
+    el.style.setProperty('--rows', Math.ceil(count / 3));
+  }
   const points = trip.places.map((_,i) => {
     if (count === 1) return [50,small ? 50 : 44];
     if (compact) return [17+i*66/(count-1), small ? 56-i*4 : (i%2 ? 37 : 50)];
-    return (small ? miniSpots : homeSpots)[i];
+    if (count <= 6) return (small ? miniSpots : homeSpots)[i];
+    const columns = small ? Math.ceil(count / 2) : 3;
+    const rows = Math.ceil(count / columns);
+    const row = Math.floor(i / columns);
+    const column = row % 2 ? columns - 1 - i % columns : i % columns;
+    return [(column + .5)*100/columns, (row + (small ? .35 : .45))*100/rows];
+
   });
   if (!small) el.append(button('打开'+trip.title, 'blank', () => openDay(trip,0)));
   if (points.length > 1) {
@@ -109,7 +119,7 @@ function newSlide(i) {
   const image = make('img'); image.src=p.src; image.alt=day.title+'，'+p.place.name+'第 '+(p.j+1)+' 张照片';
   card.append(image);
   const caption = make('div','caption'), meta = make('div','photo-meta');
-  if (p.poiName || p.town) caption.append(make('strong','photo-name',p.poiName || p.town));
+  if (p.town) caption.append(make('strong','photo-name',p.town));
   if (p.district) {
     const location = make('div','photo-location');
     location.innerHTML = '<svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 18s6-6 6-11a6 6 0 1 0-12 0c0 5 6 11 6 11Z"/><circle cx="10" cy="7" r="2"/></svg>';

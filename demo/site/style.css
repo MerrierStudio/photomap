@@ -40,3 +40,8 @@ body{background:#f0f1f5}h1,h2,p{margin:0}
 .stop[aria-current=true] i{background:#141619;border-color:white;outline:1.8px solid #141619;box-shadow:0 0 0 9px #9298a32b}
 .stop[aria-current=true] span{background:#dcdfe4;border-radius:18px;padding-inline:7px}
 .full#reader{max-width:none;background:#0a0b0c;padding:0}.full .bar,.full #mini,.full .caption,.full .zoom{display:none}.full .slide{display:flex;align-items:center;justify-content:center;width:100%;left:0;top:0;bottom:0;border-radius:0;box-shadow:none;background:transparent}.full .slide img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;pointer-events:auto;-webkit-user-drag:none}#total{pointer-events:none}#close{min-width:44px;min-height:44px;touch-action:manipulation}#close,#total{background:#27292ac9;color:white;z-index:4;top:max(16px,env(safe-area-inset-top))}#total{position:absolute;right:18px;border-radius:26px;padding:10px 15px;font-size:13px}.locked{overflow:hidden}@media(max-height:450px){.bar{height:44px}#mini{height:74px;margin:4px 12px}.bar button{height:38px;width:38px}}
+
+.overview.many-stops{height:calc(var(--rows) * clamp(100px,29vw,142px))}
+.many-stops .pin span{max-width:145%;overflow:hidden;text-overflow:ellipsis}
+#mini.many-stops{min-height:118px}
+.many-stops .stop span{max-width:clamp(40px,14vw,86px);overflow:hidden;text-overflow:ellipsis}

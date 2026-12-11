@@ -5,9 +5,9 @@
     "title": "京都闲逛",
     "places": [
       {
-        "id": "v1",
-        "name": "嵯峨岚山",
-        "cover": "IMG_1535",
+        "id": "visit-IMG_1524",
+        "name": "嵯峨天龍寺車道町",
+        "cover": "IMG_1524",
         "photos": [
           {
             "id": "IMG_1524",
@@ -16,7 +16,14 @@
             "ratio": 1.333,
             "town": "嵯峨天龍寺車道町",
             "district": "京都市 · 右京区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_1528",
+        "name": "嵯峨小倉山町",
+        "cover": "IMG_1534",
+        "photos": [
           {
             "id": "IMG_1528",
             "src": "assets/IMG_1528.jpg",
@@ -76,9 +83,9 @@
         ]
       },
       {
-        "id": "v2",
-        "name": "嵯峨野",
-        "cover": "IMG_1551",
+        "id": "visit-IMG_1541",
+        "name": "嵯峨鳥居本小坂町",
+        "cover": "IMG_1541",
         "photos": [
           {
             "id": "IMG_1541",
@@ -87,7 +94,14 @@
             "ratio": 1.333,
             "town": "嵯峨鳥居本小坂町",
             "district": "京都市 · 右京区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_1550",
+        "name": "嵯峨鳥居本一華表町",
+        "cover": "IMG_1552",
+        "photos": [
           {
             "id": "IMG_1550",
             "src": "assets/IMG_1550.jpg",
@@ -131,9 +145,9 @@
         ]
       },
       {
-        "id": "v3",
-        "name": "右京区",
-        "cover": "IMG_1563",
+        "id": "visit-IMG_1561",
+        "name": "嵯峨天龍寺造路町",
+        "cover": "IMG_1561",
         "photos": [
           {
             "id": "IMG_1561",
@@ -142,7 +156,14 @@
             "ratio": 0.75,
             "town": "嵯峨天龍寺造路町",
             "district": "京都市 · 右京区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_1562",
+        "name": "嵯峨野有栖川町",
+        "cover": "IMG_1562",
+        "photos": [
           {
             "id": "IMG_1562",
             "src": "assets/IMG_1562.jpg",
@@ -150,7 +171,14 @@
             "ratio": 1.333,
             "town": "嵯峨野有栖川町",
             "district": "京都市 · 右京区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_1563",
+        "name": "太秦下刑部町",
+        "cover": "IMG_1563",
+        "photos": [
           {
             "id": "IMG_1563",
             "src": "assets/IMG_1563.jpg",
@@ -170,9 +198,9 @@
         ]
       },
       {
-        "id": "v4",
-        "name": "御所南一带",
-        "cover": "IMG_1572",
+        "id": "visit-IMG_1570",
+        "name": "京都御苑",
+        "cover": "IMG_1576",
         "photos": [
           {
             "id": "IMG_1570",
@@ -229,14 +257,7 @@
             "ratio": 0.75,
             "town": "毘沙門町",
             "district": "京都市 · 中京区"
-          }
-        ]
-      },
-      {
-        "id": "v5",
-        "name": "鸭川一带",
-        "cover": "IMG_1587",
-        "photos": [
+          },
           {
             "id": "IMG_1583",
             "src": "assets/IMG_1583.jpg",
@@ -244,7 +265,14 @@
             "ratio": 0.75,
             "town": "下御霊前町",
             "district": "京都市 · 中京区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_1585",
+        "name": "俵屋町",
+        "cover": "IMG_1589",
+        "photos": [
           {
             "id": "IMG_1585",
             "src": "assets/IMG_1585.jpg",
@@ -312,9 +340,9 @@
         ]
       },
       {
-        "id": "v6",
-        "name": "四条一带",
-        "cover": "IMG_1615",
+        "id": "visit-IMG_1610",
+        "name": "西魚屋町",
+        "cover": "IMG_1610",
         "photos": [
           {
             "id": "IMG_1610",
@@ -323,7 +351,14 @@
             "ratio": 0.75,
             "town": "西魚屋町",
             "district": "京都市 · 中京区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_1615",
+        "name": "御旅宮本町",
+        "cover": "IMG_1615",
+        "photos": [
           {
             "id": "IMG_1615",
             "src": "assets/IMG_1615.jpg",
@@ -342,9 +377,9 @@
     "title": "上野公园",
     "places": [
       {
-        "id": "v1",
-        "name": "特纳特展",
-        "cover": "IMG_1052",
+        "id": "visit-IMG_1046",
+        "name": "上野公园",
+        "cover": "IMG_1110",
         "photos": [
           {
             "id": "IMG_1046",
@@ -352,8 +387,7 @@
             "takenAt": "2026-12-02T10:33:44+09:00",
             "ratio": 1.333,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 特纳特展"
+            "district": "东京 · 台东区"
           },
           {
             "id": "IMG_1052",
@@ -361,8 +395,7 @@
             "takenAt": "2026-12-02T11:10:20+09:00",
             "ratio": 1.333,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 特纳特展"
+            "district": "东京 · 台东区"
           },
           {
             "id": "IMG_1071",
@@ -370,8 +403,7 @@
             "takenAt": "2026-12-02T11:33:05+09:00",
             "ratio": 0.75,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 特纳特展"
+            "district": "东京 · 台东区"
           },
           {
             "id": "IMG_1085",
@@ -379,49 +411,31 @@
             "takenAt": "2026-12-02T12:04:25+09:00",
             "ratio": 1.333,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 特纳特展"
-          }
-        ]
-      },
-      {
-        "id": "v2",
-        "name": "中庭咖啡厅",
-        "cover": "IMG_1113",
-        "photos": [
-          {
-            "id": "IMG_1112",
-            "src": "assets/IMG_1112.jpg",
-            "takenAt": "2026-12-02T13:04:38+09:00",
-            "ratio": 1.333,
-            "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "Café すいれん · 中庭侧"
+            "district": "东京 · 台东区"
           },
           {
-            "id": "IMG_1113",
-            "src": "assets/IMG_1113.jpg",
-            "takenAt": "2026-12-02T13:07:22+09:00",
-            "ratio": 1.333,
+            "id": "IMG_1110",
+            "src": "assets/IMG_1110.jpg",
+            "takenAt": "2026-12-02T12:35:43+09:00",
+            "ratio": 0.75,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "Café すいれん · 中庭侧"
-          }
-        ]
-      },
-      {
-        "id": "v3",
-        "name": "常设展区",
-        "cover": "IMG_1176",
-        "photos": [
+            "district": "东京 · 台东区"
+          },
           {
-            "id": "IMG_1126",
-            "src": "assets/IMG_1126.jpg",
-            "takenAt": "2026-12-02T13:37:49+09:00",
+            "id": "IMG_1111",
+            "src": "assets/IMG_1111.jpg",
+            "takenAt": "2026-12-02T13:02:57+09:00",
+            "ratio": 0.75,
+            "town": "上野公園",
+            "district": "东京 · 台东区"
+          },
+          {
+            "id": "IMG_1118",
+            "src": "assets/IMG_1118.jpg",
+            "takenAt": "2026-12-02T13:28:05+09:00",
             "ratio": 1.333,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 常设展区"
+            "district": "东京 · 台东区"
           },
           {
             "id": "IMG_1176",
@@ -429,17 +443,7 @@
             "takenAt": "2026-12-02T14:24:13+09:00",
             "ratio": 0.75,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 常设展区"
-          },
-          {
-            "id": "IMG_1182",
-            "src": "assets/IMG_1182.jpg",
-            "takenAt": "2026-12-02T14:30:53+09:00",
-            "ratio": 1.333,
-            "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 常设展区"
+            "district": "东京 · 台东区"
           },
           {
             "id": "IMG_1188",
@@ -447,8 +451,15 @@
             "takenAt": "2026-12-02T14:38:28+09:00",
             "ratio": 1.333,
             "town": "上野公園",
-            "district": "东京 · 上野公園",
-            "poiName": "国立西洋美术馆 · 常设展区"
+            "district": "东京 · 台东区"
+          },
+          {
+            "id": "IMG_1206",
+            "src": "assets/IMG_1206.jpg",
+            "takenAt": "2026-12-02T15:01:47+09:00",
+            "ratio": 0.75,
+            "town": "上野公園",
+            "district": "东京 · 台东区"
           }
         ]
       }
@@ -460,9 +471,9 @@
     "title": "东京商业建筑",
     "places": [
       {
-        "id": "v1",
-        "name": "上野",
-        "cover": "IMG_0639",
+        "id": "visit-IMG_0638",
+        "name": "上野六丁目",
+        "cover": "IMG_0641",
         "photos": [
           {
             "id": "IMG_0638",
@@ -507,9 +518,9 @@
         ]
       },
       {
-        "id": "v2",
-        "name": "代官山",
-        "cover": "IMG_0696",
+        "id": "visit-IMG_0646",
+        "name": "恵比寿西一丁目",
+        "cover": "IMG_0646",
         "photos": [
           {
             "id": "IMG_0646",
@@ -518,7 +529,14 @@
             "ratio": 0.75,
             "town": "恵比寿西一丁目",
             "district": "东京 · 涩谷区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_0664",
+        "name": "猿楽町",
+        "cover": "IMG_0691",
+        "photos": [
           {
             "id": "IMG_0664",
             "src": "assets/IMG_0664.jpg",
@@ -582,7 +600,14 @@
             "ratio": 0.75,
             "town": "代官山町",
             "district": "东京 · 涩谷区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_0749",
+        "name": "東二丁目",
+        "cover": "IMG_0749",
+        "photos": [
           {
             "id": "IMG_0749",
             "src": "assets/IMG_0749.jpg",
@@ -590,14 +615,7 @@
             "ratio": 1.333,
             "town": "東二丁目",
             "district": "东京 · 涩谷区"
-          }
-        ]
-      },
-      {
-        "id": "v3",
-        "name": "涩谷",
-        "cover": "IMG_0766",
-        "photos": [
+          },
           {
             "id": "IMG_0750",
             "src": "assets/IMG_0750.jpg",
@@ -605,7 +623,14 @@
             "ratio": 0.75,
             "town": "東一丁目",
             "district": "东京 · 涩谷区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_0758",
+        "name": "渋谷二丁目",
+        "cover": "IMG_0766",
+        "photos": [
           {
             "id": "IMG_0758",
             "src": "assets/IMG_0758.jpg",
@@ -669,7 +694,14 @@
             "ratio": 1.333,
             "town": "渋谷一丁目",
             "district": "东京 · 涩谷区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_0790",
+        "name": "神宮前六丁目",
+        "cover": "IMG_0790",
+        "photos": [
           {
             "id": "IMG_0790",
             "src": "assets/IMG_0790.jpg",
@@ -677,14 +709,7 @@
             "ratio": 1.333,
             "town": "神宮前六丁目",
             "district": "东京 · 涩谷区"
-          }
-        ]
-      },
-      {
-        "id": "v4",
-        "name": "神宫前一带",
-        "cover": "IMG_0805",
-        "photos": [
+          },
           {
             "id": "IMG_0792",
             "src": "assets/IMG_0792.jpg",
@@ -692,7 +717,14 @@
             "ratio": 0.75,
             "town": "神宮前六丁目",
             "district": "东京 · 涩谷区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_0801",
+        "name": "神宮前六丁目",
+        "cover": "IMG_0807",
+        "photos": [
           {
             "id": "IMG_0801",
             "src": "assets/IMG_0801.jpg",
@@ -740,7 +772,14 @@
             "ratio": 1.333,
             "town": "神宮前四丁目",
             "district": "东京 · 涩谷区"
-          },
+          }
+        ]
+      },
+      {
+        "id": "visit-IMG_0831",
+        "name": "北青山三丁目",
+        "cover": "IMG_0832",
+        "photos": [
           {
             "id": "IMG_0831",
             "src": "assets/IMG_0831.jpg",
@@ -768,8 +807,8 @@
         ]
       },
       {
-        "id": "v5",
-        "name": "六本木一带",
+        "id": "visit-IMG_0842",
+        "name": "赤坂九丁目",
         "cover": "IMG_0849",
         "photos": [
           {
@@ -855,8 +894,8 @@
         ]
       },
       {
-        "id": "v6",
-        "name": "上野",
+        "id": "visit-IMG_0855",
+        "name": "東上野三丁目",
         "cover": "IMG_0855",
         "photos": [
           {
