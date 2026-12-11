@@ -130,7 +130,7 @@ function newSlide(i) {
     location.append(document.createTextNode(p.locationLabel && p.town ? p.district+' · '+p.town : p.district));
     caption.append(location);
   }
-  if (p.note) caption.append(make('p','',p.note));
+  if (!language && p.note) caption.append(make('p','',p.note));
   if (p.takenAt) meta.append(make('time','',p.takenAt.slice(0,16).replace('T','  ').replaceAll('-','.')));
   meta.append(make('span','',(p.j+1)+' / '+p.place.photos.length));
   caption.append(meta);
