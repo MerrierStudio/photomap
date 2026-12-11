@@ -17,6 +17,20 @@ function button(label, cls, action) {
   el.onclick = action;
   return el;
 }
+function previewImage(jpeg, alt, lazy = false) {
+  const picture = make('picture'), source = make('source'), img = make('img');
+  picture.style.display = 'contents';
+  picture.style.borderRadius = 'inherit';
+  source.type = 'image/avif';
+  source.srcset = jpeg.replace('assets/', 'assets/previews/').replace(/\.jpg$/, '.avif');
+  img.alt = alt;
+  img.decoding = 'async';
+  if (lazy) img.loading = 'lazy';
+  picture.append(source, img);
+  img.addEventListener('error', () => source.remove(), {once:true});
+  img.src = jpeg;
+  return picture;
+}
 function map(el, trip, small) {
   el.replaceChildren();
   el.className = 'map ' + (small ? 'navigation' : 'overview') + (trip.places.length === 1 ? ' solo' : '');
@@ -66,7 +80,7 @@ function map(el, trip, small) {
     pin.style.left = points[i][0]+'%'; pin.style.top = points[i][1]+'%';
     if (small) pin.append(make('i'));
     else {
-      const img = make('img'); img.src='assets/thumbs/'+place.cover+'.jpg'; img.alt=''; img.loading='lazy';
+      const img = previewImage('assets/thumbs/'+place.cover+'.jpg','',true);
       pin.append(img,make('b','',i+1));
     }
     if (place.mapLabel) pin.classList.add('named-place');
@@ -119,8 +133,15 @@ function show(s) {
 }
 function newSlide(i) {
   const p = photos[i], card = make('div','slide'+(p.ratio>1.15?' wide':''));
-  const image = make('img'); image.src=p.src; image.alt=language ? [day.title,p.place.name,(p.j+1)+' / '+p.place.photos.length].join(' · ') : day.title+'，'+p.place.name+'第 '+(p.j+1)+' 张照片';
-  card.append(image);
+  const alt=language ? [day.title,p.place.name,(p.j+1)+' / '+p.place.photos.length].join(' · ') : day.title+'，'+p.place.name+'第 '+(p.j+1)+' 张照片';
+  if (mode === 'full') {
+    const image = make('img');
+    image.alt = alt;
+    image.src = p.src;
+    card.append(image);
+  } else {
+    card.append(previewImage(p.src, alt));
+  }
   const caption = make('div','caption'), meta = make('div','photo-meta');
   const title = p.locationLabel || p.town;
   if (title) caption.append(make('strong','photo-name',title));
