@@ -22,7 +22,9 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory demo/site
 
 旅程标题沿用源文件夹名称。对展示照片按当地拍摄时间排序，用 GPS 球面距离分组。当天首张开启第一站，后续照片与本站首张的距离超过 500 米时开启下一站。500 米是本版 Demo 的分组参数。返回之前的区域会产生新的到访编号。每站以上述照片中出现最多的町名标注，次数并列时取先出现者，封面取时间序列中间的一张。
 
-各张照片的町名来自 GPS 与 2020 年国势调查町丁目边界的本地匹配。上野 10 张照片属于同一站。页面仅包含行政地名；底图上的虚线表示先后顺序。[CODH / Geoshape 行政区边界](https://geoshape.ex.nii.ac.jp/ka/)
+各张照片的町名来自 GPS 与 2020 年国势调查町丁目边界的本地匹配。上野 10 张照片属于同一站。京都 11 组另有一版按 GPS、原片水平定位误差和公开地图比对的展示名称。组名保存在 `mapLabel`，单张照片可用 `locationLabel` 显示更具体的附近地点，仍保留原有町名。附近或周边表示拍摄位置，无法据此确认进入设施。第②组仅 11:02–11:07 的四张照片标注常寂光寺附近。[铁路数据](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html) · [京都市设施数据](https://data.city.kyoto.lg.jp/dataset/00003/) · [GeoNames](https://www.geonames.org/)
+
+底图上的虚线表示先后顺序。[CODH / Geoshape 行政区边界](https://geoshape.ex.nii.ac.jp/ka/)
 
 可以用离线脚本复算分组：
 

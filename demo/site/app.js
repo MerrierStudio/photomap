@@ -57,7 +57,8 @@ function map(el, trip, small) {
   trip.places.forEach((place,i) => {
     const first = start;
     start += place.photos.length;
-    const pin = button('第'+(i+1)+'站 '+place.name,small ? 'stop' : 'pin',() => {
+    const name = place.mapLabel || place.name;
+    const pin = button('第'+(i+1)+'站 '+name,small ? 'stop' : 'pin',() => {
       if (!small) openDay(trip,first);
       else if (photos[index].place !== place) select(first);
     });
@@ -67,7 +68,8 @@ function map(el, trip, small) {
       const img = make('img'); img.src='assets/thumbs/'+place.cover+'.jpg'; img.alt=''; img.loading='lazy';
       pin.append(img,make('b','',i+1));
     }
-    pin.append(make('span','',place.name)); el.append(pin);
+    if (place.mapLabel) pin.classList.add('named-place');
+    pin.append(make('span','',small && place.compactLabel ? place.compactLabel : name)); el.append(pin);
   });
   if (!small) el.append(make('span','legend','到访示意图'));
 }
@@ -119,11 +121,12 @@ function newSlide(i) {
   const image = make('img'); image.src=p.src; image.alt=day.title+'，'+p.place.name+'第 '+(p.j+1)+' 张照片';
   card.append(image);
   const caption = make('div','caption'), meta = make('div','photo-meta');
-  if (p.town) caption.append(make('strong','photo-name',p.town));
+  const title = p.locationLabel || p.town;
+  if (title) caption.append(make('strong','photo-name',title));
   if (p.district) {
     const location = make('div','photo-location');
     location.innerHTML = '<svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 18s6-6 6-11a6 6 0 1 0-12 0c0 5 6 11 6 11Z"/><circle cx="10" cy="7" r="2"/></svg>';
-    location.append(document.createTextNode(p.district));
+    location.append(document.createTextNode(p.locationLabel && p.town ? p.district+' · '+p.town : p.district));
     caption.append(location);
   }
   if (p.note) caption.append(make('p','',p.note));

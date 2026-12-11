@@ -45,3 +45,7 @@ body{background:#f0f1f5}h1,h2,p{margin:0}
 .many-stops .pin span{max-width:145%;overflow:hidden;text-overflow:ellipsis}
 #mini.many-stops{min-height:118px}
 .many-stops .stop span{max-width:clamp(40px,14vw,86px);overflow:hidden;text-overflow:ellipsis}
+
+.many-stops .pin.named-place span{width:148%;max-width:none;white-space:normal;line-height:1.2;text-wrap:balance}
+.many-stops .stop.named-place{width:16%;gap:6px}
+.many-stops .stop.named-place span{width:100%;max-width:none;padding:2px;white-space:normal;line-height:1.15;text-wrap:balance}

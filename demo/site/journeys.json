@@ -15,9 +15,11 @@
             "takenAt": "2026-12-04T10:17:05+09:00",
             "ratio": 1.333,
             "town": "嵯峨天龍寺車道町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "JR 嵯峨岚山站附近"
           }
-        ]
+        ],
+        "mapLabel": "JR 嵯峨岚山站附近"
       },
       {
         "id": "visit-IMG_1528",
@@ -46,7 +48,8 @@
             "takenAt": "2026-12-04T11:02:05+09:00",
             "ratio": 1.333,
             "town": "嵯峨小倉山町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "常寂光寺附近"
           },
           {
             "id": "IMG_1534",
@@ -54,7 +57,8 @@
             "takenAt": "2026-12-04T11:05:30+09:00",
             "ratio": 1.333,
             "town": "嵯峨小倉山町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "常寂光寺附近"
           },
           {
             "id": "IMG_1535",
@@ -62,7 +66,8 @@
             "takenAt": "2026-12-04T11:05:39+09:00",
             "ratio": 1.333,
             "town": "嵯峨小倉山町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "常寂光寺附近"
           },
           {
             "id": "IMG_1536",
@@ -70,7 +75,8 @@
             "takenAt": "2026-12-04T11:07:29+09:00",
             "ratio": 0.75,
             "town": "嵯峨小倉山町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "常寂光寺附近"
           },
           {
             "id": "IMG_1537",
@@ -80,7 +86,8 @@
             "town": "嵯峨小倉山町",
             "district": "京都市 · 右京区"
           }
-        ]
+        ],
+        "mapLabel": "嵯峨野散步"
       },
       {
         "id": "visit-IMG_1541",
@@ -93,9 +100,11 @@
             "takenAt": "2026-12-04T11:50:13+09:00",
             "ratio": 1.333,
             "town": "嵯峨鳥居本小坂町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "祇王寺附近"
           }
-        ]
+        ],
+        "mapLabel": "祇王寺附近"
       },
       {
         "id": "visit-IMG_1550",
@@ -108,7 +117,8 @@
             "takenAt": "2026-12-04T12:38:41+09:00",
             "ratio": 1.333,
             "town": "嵯峨鳥居本一華表町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "嵯峨鸟居本一带"
           },
           {
             "id": "IMG_1551",
@@ -116,7 +126,8 @@
             "takenAt": "2026-12-04T12:49:01+09:00",
             "ratio": 0.75,
             "town": "嵯峨鳥居本一華表町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "嵯峨鸟居本一带"
           },
           {
             "id": "IMG_1552",
@@ -124,7 +135,8 @@
             "takenAt": "2026-12-04T12:54:23+09:00",
             "ratio": 0.75,
             "town": "嵯峨鳥居本仙翁町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "嵯峨鸟居本一带"
           },
           {
             "id": "IMG_1553",
@@ -132,7 +144,8 @@
             "takenAt": "2026-12-04T13:07:11+09:00",
             "ratio": 0.75,
             "town": "嵯峨鳥居本一華表町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "嵯峨鸟居本一带"
           },
           {
             "id": "IMG_1555",
@@ -140,9 +153,11 @@
             "takenAt": "2026-12-04T13:11:08+09:00",
             "ratio": 0.75,
             "town": "嵯峨鳥居本一華表町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "嵯峨鸟居本一带"
           }
-        ]
+        ],
+        "mapLabel": "嵯峨鸟居本一带"
       },
       {
         "id": "visit-IMG_1561",
@@ -155,9 +170,11 @@
             "takenAt": "2026-12-04T14:45:12+09:00",
             "ratio": 0.75,
             "town": "嵯峨天龍寺造路町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "渡月桥附近"
           }
-        ]
+        ],
+        "mapLabel": "渡月桥附近"
       },
       {
         "id": "visit-IMG_1562",
@@ -170,9 +187,11 @@
             "takenAt": "2026-12-04T15:09:25+09:00",
             "ratio": 1.333,
             "town": "嵯峨野有栖川町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "有栖川站附近"
           }
-        ]
+        ],
+        "mapLabel": "有栖川站附近"
       },
       {
         "id": "visit-IMG_1563",
@@ -185,7 +204,8 @@
             "takenAt": "2026-12-04T15:18:05+09:00",
             "ratio": 0.75,
             "town": "太秦下刑部町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "岚电天神川站附近"
           },
           {
             "id": "IMG_1564",
@@ -193,9 +213,12 @@
             "takenAt": "2026-12-04T15:28:34+09:00",
             "ratio": 0.75,
             "town": "太秦下刑部町",
-            "district": "京都市 · 右京区"
+            "district": "京都市 · 右京区",
+            "locationLabel": "太秦天神川站一带"
           }
-        ]
+        ],
+        "mapLabel": "岚电天神川站／太秦天神川站一带",
+        "compactLabel": "天神川两站一带"
       },
       {
         "id": "visit-IMG_1570",
@@ -208,7 +231,8 @@
             "takenAt": "2026-12-04T16:00:14+09:00",
             "ratio": 1.333,
             "town": "京都御苑",
-            "district": "京都市 · 上京区"
+            "district": "京都市 · 上京区",
+            "locationLabel": "京都御苑周边"
           },
           {
             "id": "IMG_1571",
@@ -216,7 +240,8 @@
             "takenAt": "2026-12-04T16:00:59+09:00",
             "ratio": 0.75,
             "town": "京都御苑",
-            "district": "京都市 · 上京区"
+            "district": "京都市 · 上京区",
+            "locationLabel": "京都御苑周边"
           },
           {
             "id": "IMG_1572",
@@ -224,7 +249,8 @@
             "takenAt": "2026-12-04T16:01:47+09:00",
             "ratio": 1.333,
             "town": "京都御苑",
-            "district": "京都市 · 上京区"
+            "district": "京都市 · 上京区",
+            "locationLabel": "京都御苑周边"
           },
           {
             "id": "IMG_1576",
@@ -232,7 +258,8 @@
             "takenAt": "2026-12-04T16:30:33+09:00",
             "ratio": 0.75,
             "town": "京都御苑",
-            "district": "京都市 · 上京区"
+            "district": "京都市 · 上京区",
+            "locationLabel": "京都御苑周边"
           },
           {
             "id": "IMG_1578",
@@ -240,7 +267,8 @@
             "takenAt": "2026-12-04T16:37:16+09:00",
             "ratio": 1.333,
             "town": "京都御苑",
-            "district": "京都市 · 上京区"
+            "district": "京都市 · 上京区",
+            "locationLabel": "京都御苑周边"
           },
           {
             "id": "IMG_1580",
@@ -248,7 +276,8 @@
             "takenAt": "2026-12-04T16:46:59+09:00",
             "ratio": 0.75,
             "town": "京都御苑",
-            "district": "京都市 · 上京区"
+            "district": "京都市 · 上京区",
+            "locationLabel": "京都御苑周边"
           },
           {
             "id": "IMG_1582",
@@ -256,7 +285,8 @@
             "takenAt": "2026-12-04T16:50:00+09:00",
             "ratio": 0.75,
             "town": "毘沙門町",
-            "district": "京都市 · 中京区"
+            "district": "京都市 · 中京区",
+            "locationLabel": "京都御苑周边"
           },
           {
             "id": "IMG_1583",
@@ -264,9 +294,11 @@
             "takenAt": "2026-12-04T16:51:24+09:00",
             "ratio": 0.75,
             "town": "下御霊前町",
-            "district": "京都市 · 中京区"
+            "district": "京都市 · 中京区",
+            "locationLabel": "京都御苑周边"
           }
-        ]
+        ],
+        "mapLabel": "京都御苑周边"
       },
       {
         "id": "visit-IMG_1585",
@@ -337,7 +369,8 @@
             "town": "出水町",
             "district": "京都市 · 上京区"
           }
-        ]
+        ],
+        "mapLabel": "俵屋町一带"
       },
       {
         "id": "visit-IMG_1610",
@@ -350,9 +383,11 @@
             "takenAt": "2026-12-04T18:36:19+09:00",
             "ratio": 0.75,
             "town": "西魚屋町",
-            "district": "京都市 · 中京区"
+            "district": "京都市 · 中京区",
+            "locationLabel": "西鱼屋町一带"
           }
-        ]
+        ],
+        "mapLabel": "西鱼屋町一带"
       },
       {
         "id": "visit-IMG_1615",
@@ -365,9 +400,11 @@
             "takenAt": "2026-12-04T19:39:57+09:00",
             "ratio": 1.333,
             "town": "御旅宮本町",
-            "district": "京都市 · 下京区"
+            "district": "京都市 · 下京区",
+            "locationLabel": "四条河原町一带"
           }
-        ]
+        ],
+        "mapLabel": "四条河原町一带"
       }
     ]
   },

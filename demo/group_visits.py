@@ -40,5 +40,12 @@ if __name__ == '__main__':
     days = json.loads(args.manifest.read_text())
     coordinates = {Path(r['file']).stem: r for r in json.loads(args.metadata.read_text())}
     for day in days:
+        # A reviewed map label applies to the same ordered set of shooting locations.
+        reviewed = {tuple(p['id'] for p in v['photos']): v for v in day['places'] if v.get('mapLabel')}
         day['places'] = group_visits([p for v in day['places'] for p in v['photos']], coordinates)
+        for visit in day['places']:
+            original = reviewed.get(tuple(p['id'] for p in visit['photos']), {})
+            for key in ('mapLabel', 'compactLabel'):
+                if key in original:
+                    visit[key] = original[key]
     args.output.write_text(json.dumps(days, ensure_ascii=False, indent=2) + '\n')
