@@ -14,7 +14,7 @@
   };
   const c = copy[ui] || copy.en;
   document.documentElement.lang = copy[ui] ? locale.toString() : 'en';
-  document.title = document.querySelector('.mast h1').textContent = c[0];
+  document.querySelector('.mast h1').textContent = c[0];
   document.getElementById('summary').textContent = c[1];
   for (const [id,index] of [['back',2],['stage',3],['close',4]]) document.getElementById(id).setAttribute('aria-label',c[index]);
   const credits = document.querySelector('main > small');
