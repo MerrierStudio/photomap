@@ -1,0 +1,33 @@
+/* Long city walks need room for full stop names on a phone. */
+#mini:not(.many-stops):not(.compact) .stop {
+  width: 16%;
+}
+#mini:not(.many-stops):not(.compact) .stop span {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#mini:has(.stop:nth-of-type(13)) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-content: start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px;
+}
+#mini:has(.stop:nth-of-type(13)) .route { display: none; }
+#mini:has(.stop:nth-of-type(13)) .stop {
+  position: static;
+  transform: none;
+  width: 100%;
+  min-height: 56px;
+  height: auto;
+  gap: 2px;
+}
+#mini:has(.stop:nth-of-type(13)) .stop span {
+  max-width: 100%;
+  white-space: normal;
+  line-height: 1.2;
+}
+.full #mini:has(.stop:nth-of-type(13)) { display: none; }

@@ -1,0 +1,7889 @@
+{
+  "上野": {
+    "local": "上野",
+    "de": "Ueno",
+    "en": "Ueno",
+    "es": "Ueno",
+    "fr": "Ueno",
+    "it": "Ueno",
+    "ja": "上野",
+    "ja-Hira": "うえの",
+    "ja-Latn": "Ueno",
+    "ko": "우에노",
+    "ru": "Уэно",
+    "th": "อุเอโนะ",
+    "zh": "上野",
+    "id": "Ueno",
+    "zh-Hans": "上野",
+    "zh-Hant": "上野"
+  },
+  "渋谷": {
+    "local": "渋谷",
+    "zh": "涩谷",
+    "en": "Shibuya",
+    "es": "Shibuya",
+    "fr": "Shibuya",
+    "it": "Shibuya",
+    "ja": "渋谷",
+    "ja-Latn": "Shibuya",
+    "ko": "시부야",
+    "ru": "Сибуя",
+    "th": "ชิบูย่า",
+    "ja-Hira": "しぶや",
+    "ja_rm": "Shibuya",
+    "id": "Shibuya",
+    "etymology:wikidata": "Q11561748",
+    "zh-Hans": "涩谷",
+    "zh-Hant": "澀谷"
+  },
+  "中目黒": {
+    "local": "中目黒",
+    "en": "Naka-Meguro",
+    "es": "Naka-meguro",
+    "fr": "Naka-Meguro",
+    "ja": "中目黒",
+    "ja_rm": "Naka Meguro",
+    "ko": "나카메구로",
+    "ru": "Нака Мэгуро",
+    "id": "Naka-Meguro",
+    "ja-Hira": "なかめぐろ",
+    "ja-Latn": "Naka-Meguro"
+  },
+  "恵比寿": {
+    "local": "恵比寿",
+    "en": "Ebisu",
+    "es": "Ebisu",
+    "etymology": "ヱビスビール",
+    "etymology:wikidata": "Q2027249",
+    "fr": "Ebisu",
+    "id": "Ebisu",
+    "ja": "恵比寿",
+    "ja-Hira": "えびす",
+    "ja-Latn": "Ebisu",
+    "ko": "에비스",
+    "ru": "Эбису",
+    "ja_rm": "Ebisu",
+    "it": "Ebisu",
+    "th": "เอบิสึ"
+  },
+  "恵比寿神社": {
+    "local": "恵比寿神社",
+    "en": "Ebisu Shrine"
+  },
+  "上野の森美術館": {
+    "local": "上野の森美術館",
+    "en": "The Ueno Royal Museum",
+    "es": "Museo real Ueno",
+    "fr": "Le musée royal Ueno",
+    "ja": "上野の森美術館",
+    "ko": "우에노 모리 미술관",
+    "zh-Hans": "上野之森美术馆",
+    "zh": "上野之森美術館",
+    "zh-Hant": "上野之森美術館"
+  },
+  "清流寺": {
+    "local": "清流寺"
+  },
+  "東京バプテスト教会": {
+    "local": "東京バプテスト教会",
+    "en": "Tokyo Baptist Church",
+    "ja": "東京バプテスト教会"
+  },
+  "中渋谷教会": {
+    "local": "中渋谷教会",
+    "en": "Naka-Shibuya Church",
+    "ja": "中渋谷教会"
+  },
+  "幸福の科学渋谷精舎": {
+    "local": "幸福の科学渋谷精舎",
+    "en": "Happy Science"
+  },
+  "東京国際基督教教会": {
+    "local": "東京国際基督教教会",
+    "en": "Tokyo International Church"
+  },
+  "救世軍渋谷小隊": {
+    "local": "救世軍渋谷小隊",
+    "en": "Salvation Army"
+  },
+  "大盛堂書店": {
+    "local": "大盛堂書店",
+    "en": "Taiseido Bookstore"
+  },
+  "啓文堂書店": {
+    "local": "啓文堂書店",
+    "en": "Keibundo",
+    "ja": "啓文堂書店",
+    "ja_rm": "Keibundo Shoten"
+  },
+  "上野松竹デパート": {
+    "local": "上野松竹デパート",
+    "en": "Ueno Shochiku Department Store"
+  },
+  "商和稲荷神社": {
+    "local": "商和稲荷神社"
+  },
+  "東京藝術大学大学美術館": {
+    "local": "東京藝術大学大学美術館",
+    "en": "The University Art Museum, Tokyo University of the Arts",
+    "ja_rm": "Tokyo Geijutsu Daigaku, Daigaku Bijutsukan",
+    "zh": "东京艺术大学大学美术馆",
+    "zh-Hant": "東京藝術大學大學美術館",
+    "zh-Hans": "东京艺术大学大学美术馆"
+  },
+  "出雲大社東京分祀": {
+    "local": "出雲大社東京分祀",
+    "en": "Izumo Taisha Shrine Tokyo Branch",
+    "ja": "出雲大社 東京分祠"
+  },
+  "visionary arts": {
+    "local": "visionary arts"
+  },
+  "渋谷古書センター": {
+    "local": "渋谷古書センター"
+  },
+  "蔦屋書店": {
+    "local": "蔦屋書店",
+    "nonlatin": "蔦屋書店",
+    "en": "Tsutaya Bookstore",
+    "latin": "TSUTAYA Books",
+    "ja": "蔦屋書店"
+  },
+  "鈴本演芸場": {
+    "local": "鈴本演芸場",
+    "en": "Suzumoto Entertainment Hall",
+    "ja": "鈴本演芸場"
+  },
+  "俳優座劇場": {
+    "local": "俳優座劇場",
+    "en": "Haiyuzagekijou",
+    "es": "Haiyuzagekijou",
+    "ja": "俳優座劇場",
+    "ja_rm": "Haiyuzagekijou"
+  },
+  "聖徒教会": {
+    "local": "聖徒教会"
+  },
+  "大松稲荷神社": {
+    "local": "大松稲荷神社"
+  },
+  "Creative Space Akademeia 21 Harajuku": {
+    "local": "Creative Space Akademeia 21 Harajuku"
+  },
+  "BANK GALLERY": {
+    "local": "BANK GALLERY"
+  },
+  "御嶽神社": {
+    "local": "御嶽神社",
+    "en": "Mitake Shrine",
+    "ja": "宮益御嶽神社",
+    "ja_rm": "Ontakesan Jinja",
+    "ja-Hira": "みたけ じんじゃ",
+    "es": "Santuario Miyamasu Mitake",
+    "fr": "Sanctuaire Mitake",
+    "ja-Latn": "Mitake-jinja"
+  },
+  "玉造稲荷神社": {
+    "local": "玉造稲荷神社",
+    "en": "Tamatsukuri Inari Shrine"
+  },
+  "金王丸御影堂": {
+    "local": "金王丸御影堂",
+    "en": "Konnomaru Mieido",
+    "ja-Hira": "こんのうまるみえいどう"
+  },
+  "成覚寺": {
+    "local": "成覚寺",
+    "ja": "成覚寺",
+    "nonlatin": "成覚寺",
+    "en": "Jokakuji",
+    "es": "Jokakuji",
+    "ja-Hira": "じょうかくじ",
+    "ja-Latn": "Jōkakuji"
+  },
+  "乗泉寺": {
+    "local": "乗泉寺",
+    "en": "Josenji Temple"
+  },
+  "こもれび大和田図書館": {
+    "local": "こもれび大和田図書館",
+    "en": "Komorebi Owada Library"
+  },
+  "アート・フロント・ギャラリー": {
+    "local": "アート・フロント・ギャラリー",
+    "en": "Art Front Gallery"
+  },
+  "京成上野": {
+    "local": "京成上野",
+    "en": "Keisei-Ueno",
+    "es": "Keisei-Ueno",
+    "it": "Keisei Ueno",
+    "ja": "京成上野",
+    "ja-Latn": "Keisei-Ueno",
+    "ko": "게이세이우에노"
+  },
+  "渋谷マークシティ": {
+    "local": "渋谷マークシティ",
+    "en": "Shibuya Mark City",
+    "ja": "渋谷マークシティ",
+    "es": "Shibuya Mark City"
+  },
+  "オリエンタルバザール": {
+    "local": "オリエンタルバザール",
+    "en": "Oriental Bazaar"
+  },
+  "co-ba": {
+    "local": "co-ba"
+  },
+  "秋葉神社": {
+    "local": "秋葉神社",
+    "en": "Akiba Shrine",
+    "es": "Santuario Akiba"
+  },
+  "国際こども図書館": {
+    "local": "国際こども図書館",
+    "zh": "国际儿童图书馆",
+    "en": "International Library of Children's Literature",
+    "es": "Biblioteca Internacional de Literatura Infantil",
+    "zh-Hans": "国际儿童图书馆",
+    "zh-Hant": "國際兒童圖書館"
+  },
+  "山陽堂書店": {
+    "local": "山陽堂書店",
+    "en": "Sanyodo Bookstore",
+    "ja": "山陽堂書店"
+  },
+  "嶋田洋書": {
+    "local": "嶋田洋書"
+  },
+  "一客": {
+    "local": "一客"
+  },
+  "えびすストアー": {
+    "local": "えびすストアー"
+  },
+  "クレヨンハウス": {
+    "local": "クレヨンハウス",
+    "en": "crayonhouse",
+    "ja": "クレヨンハウス",
+    "ja-Hira": "くれよんはうす",
+    "ja_rm": "kureyonhausu"
+  },
+  "教運寺": {
+    "local": "教運寺",
+    "en": "Kyoun-ji Temple"
+  },
+  "代官山": {
+    "local": "代官山",
+    "en": "Daikan-yama",
+    "es": "Daikan-yama",
+    "fr": "Daikanyama",
+    "ja": "代官山",
+    "ja-Hira": "だいかんやま",
+    "ja_rm": "Daikan yama",
+    "ko": "다이칸야마",
+    "zh": "代官山",
+    "zh-Hans": "代官山",
+    "zh-Hant": "代官山"
+  },
+  "明治神宮前〈原宿〉": {
+    "local": "明治神宮前〈原宿〉",
+    "en": "Meiji-jingumae 'Harajuku'",
+    "es": "Meiji-jingumae 'Harajuku'",
+    "fr": "Meiji-jingumae 'Harajuku'",
+    "ja-Hira": "めいじじんぐうまえ〈はらじゅく〉",
+    "ja-Latn": "Meiji-jingūmae (Harajuku)",
+    "ko": "메이지진구마에(하라주쿠)",
+    "ru": "Мэйдзи-Дзингумаэ (Харадзюку)",
+    "ja_rm": "Meiji jingūmae Harajuku",
+    "ja": "明治神宮前〈原宿〉"
+  },
+  "Manboo": {
+    "local": "Manboo",
+    "ja": "ネットルーム マンボー"
+  },
+  "東京藝術大学奏楽堂": {
+    "local": "東京藝術大学奏楽堂",
+    "en": "Sogakudo Concert Hall"
+  },
+  "Watch Shibuya Crossing": {
+    "local": "Watch Shibuya Crossing",
+    "ja": "渋谷スクランブル交差点展望台"
+  },
+  "朝日神社": {
+    "local": "朝日神社"
+  },
+  "Bookmarc": {
+    "local": "Bookmarc"
+  },
+  "アメヤ横丁": {
+    "local": "アメヤ横丁",
+    "zh": "阿美橫町",
+    "en": "Ameya-Yokocho",
+    "es": "Ameya-Yokocho",
+    "fr": "Ameya-Yokochō",
+    "ja-Hira": "アメヤよこちょう",
+    "ja-Latn": "Ameya-Yokochō",
+    "zh-Hans": "阿美横町",
+    "zh-Hant": "阿美橫町"
+  },
+  "d47 MUSEUM": {
+    "local": "d47 MUSEUM",
+    "en": "d47 MUSEUM",
+    "es": "Museo D47"
+  },
+  "阿美橫丁": {
+    "local": "阿美橫丁",
+    "en": "Ami Yokocho",
+    "ja": "阿美橫丁"
+  },
+  "富士フィルム 写真歴史博物館": {
+    "local": "富士フィルム 写真歴史博物館",
+    "en": "Fujifilm Photo History Museum"
+  },
+  "La Porte Aoyama": {
+    "local": "La Porte Aoyama",
+    "ja": "La Porte Aoyama"
+  },
+  "サントリー美術館": {
+    "local": "サントリー美術館",
+    "zh": "三得利美術館",
+    "da": "Suntory kunstmuseet",
+    "en": "Suntory Museum of Art",
+    "es": "Museo de Arte Suntory",
+    "fr": "Musée d'art Suntory",
+    "ja": "サントリー美術館",
+    "ja-Hira": "サントリーびじゅつかん",
+    "ja-Latn": "Santorī-bijutsukan",
+    "ko": "산토리 미술관",
+    "zh-Hans": "三得利美术馆",
+    "zh-Hant": "三得利美術館"
+  },
+  "たいとうアートギャラリー": {
+    "local": "たいとうアートギャラリー"
+  },
+  "琵琶絵馬掛": {
+    "local": "琵琶絵馬掛"
+  },
+  "絵馬掛": {
+    "local": "絵馬掛"
+  },
+  "びわ湖長浜観音ハウス": {
+    "local": "びわ湖長浜観音ハウス"
+  },
+  "ハス": {
+    "local": "ハス",
+    "en": "Lotus flower"
+  },
+  "鳥たちのおうち2": {
+    "local": "鳥たちのおうち2",
+    "en": "Aviary 2"
+  },
+  "カワウ": {
+    "local": "カワウ"
+  },
+  "ちいさな動物たちのおうち": {
+    "local": "ちいさな動物たちのおうち"
+  },
+  "北谷稲荷": {
+    "local": "北谷稲荷",
+    "en": "KITAYA shrine",
+    "es": "KITAYA shrine"
+  },
+  "JPS Gallery": {
+    "local": "JPS Gallery"
+  },
+  "几号水準点": {
+    "local": "几号水準点",
+    "en": "Benchmark"
+  },
+  "吉祥院": {
+    "local": "吉祥院",
+    "nonlatin": "吉祥院"
+  },
+  "等覚院": {
+    "local": "等覚院"
+  },
+  "東漸院": {
+    "local": "東漸院"
+  },
+  "法典寺": {
+    "local": "法典寺"
+  },
+  "長耀寺": {
+    "local": "長耀寺"
+  },
+  "摺鉢山古墳": {
+    "local": "摺鉢山古墳",
+    "en": "Mount Suribachi Kofun"
+  },
+  "表参道画廊": {
+    "local": "表参道画廊",
+    "en": "Galerie Omotesando"
+  },
+  "てしまのいえ": {
+    "local": "てしまのいえ"
+  },
+  "表参道": {
+    "local": "表参道",
+    "zh": "表参道",
+    "ja": "表参道",
+    "nonlatin": "表参道",
+    "ja-Latn": "Omote-sandō",
+    "latin": "Omote-sandou",
+    "en": "Omote-sando",
+    "es": "Omote-sando",
+    "fr": "Omotesandō",
+    "ja-Hira": "おもてさんどう",
+    "ja_rm": "Omote Sandō",
+    "ru": "Омотэсандо",
+    "it": "Omotesandō",
+    "ko": "오모테산도",
+    "th": "โอโมเตะซันโด",
+    "zh-Hans": "表参道",
+    "zh-Hant": "表參道"
+  },
+  "渋谷駅 A0": {
+    "local": "渋谷駅 A0",
+    "en": "Exit A0"
+  },
+  "泉岳寺": {
+    "local": "泉岳寺",
+    "en": "Sengakuji",
+    "es": "Sengakuji",
+    "it": "Sengakuji",
+    "ja": "泉岳寺",
+    "ja-Hira": "せんがくじ",
+    "ja-Latn": "Sengakuji",
+    "ko": "센가쿠지",
+    "ru": "Сэнгакудзи"
+  },
+  "Harajuku Station": {
+    "local": "Harajuku Station"
+  },
+  "乃木坂": {
+    "local": "乃木坂",
+    "en": "Nogizaka",
+    "es": "Nogizaka",
+    "ja": "乃木坂",
+    "ja-Hira": "のぎざか",
+    "ja-Latn": "Nogizaka",
+    "ko": "노기자카",
+    "ru": "Ногидзака",
+    "fr": "Nogizaka"
+  },
+  "原宿": {
+    "local": "原宿",
+    "en": "Harajuku",
+    "es": "Harajuku",
+    "fr": "Harajuku",
+    "it": "Harajuku",
+    "ja": "原宿",
+    "ja-Hira": "はらじゅく",
+    "ja-Latn": "Harajuku",
+    "ru": "Харадзюку",
+    "th": "ฮาราจูกุ",
+    "zh": "原宿",
+    "id": "Harajuku",
+    "ko": "하라주쿠",
+    "zh-Hans": "原宿",
+    "zh-Hant": "原宿"
+  },
+  "Shibuya Sky": {
+    "local": "Shibuya Sky",
+    "en": "Shibuya Sky",
+    "fr": "Shibuya Sky",
+    "ja": "渋谷スカイ",
+    "ja-Hira": "しぶやスカイ",
+    "ja-Latn": "Shibuya-sukai",
+    "ko": "시부야 스카이"
+  },
+  "Books and Modern+Blue Sheep Gallery": {
+    "local": "Books and Modern+Blue Sheep Gallery"
+  },
+  "全日本郷土芸能協会": {
+    "local": "全日本郷土芸能協会",
+    "en": "Japan Folk performing art association"
+  },
+  "渋谷肉横丁": {
+    "local": "渋谷肉横丁",
+    "en": "Shibuya Niku Yokocho"
+  },
+  "Ameyoko Market Street": {
+    "local": "Ameyoko Market Street"
+  },
+  "Gallery 5610": {
+    "local": "Gallery 5610"
+  },
+  "六本木": {
+    "local": "六本木",
+    "en": "Roppongi",
+    "ja": "六本木",
+    "es": "Roppongi",
+    "fr": "Roppongi",
+    "ja-Hira": "ろっぽんぎ",
+    "ja_rm": "Roppongi",
+    "ko": "롯본기",
+    "ru": "Роппонги",
+    "id": "Roppongi",
+    "it": "Roppongi",
+    "ja-Latn": "Roppongi"
+  },
+  "Rayard Miyashita Park": {
+    "local": "Rayard Miyashita Park"
+  },
+  "アトレ恵比寿 西館": {
+    "local": "アトレ恵比寿 西館"
+  },
+  "HMV＆BOOKS": {
+    "local": "HMV＆BOOKS"
+  },
+  "東京文化会館": {
+    "local": "東京文化会館",
+    "en": "Tokyo Bunka Kaikan",
+    "es": "Tokyo Bunka Kaikan",
+    "fr": "Tokyo Bunka Kaikan",
+    "ja": "東京文化会館",
+    "ja-Hira": "とうきょうぶんかかいかん",
+    "ja_rm": "Tōkyō Bunka Kaikan",
+    "ko": "도쿄문화회관",
+    "ru": "Токийский дворец культуры"
+  },
+  "パルコ劇場": {
+    "local": "パルコ劇場",
+    "en": "PARCO Theatre",
+    "fr": "Théâtre Parco",
+    "ja-Hira": "パルコげきじょう",
+    "ja-Latn": "Paruko-gekijō"
+  },
+  "徳雲禅院": {
+    "local": "徳雲禅院"
+  },
+  "春性院": {
+    "local": "春性院"
+  },
+  "泉龍院": {
+    "local": "泉龍院"
+  },
+  "修禅院": {
+    "local": "修禅院"
+  },
+  "VERNU Japan 表参道": {
+    "local": "VERNU Japan 表参道"
+  },
+  "東京アニメセンター": {
+    "local": "東京アニメセンター",
+    "en": "Tokyo Anime Center",
+    "ja": "東京アニメセンター",
+    "zh": "東京動畫中心",
+    "zh-Hans": "东京动画中心",
+    "zh-Hant": "東京動畫中心"
+  },
+  "Aoyama Book Center": {
+    "local": "Aoyama Book Center",
+    "ja": "青山ブックセンター"
+  },
+  "タイトーステーション": {
+    "local": "タイトーステーション",
+    "en": "Taito Station",
+    "ja": "タイトーステーション",
+    "ko": "타이토 스테이션"
+  },
+  "WWW": {
+    "local": "WWW"
+  },
+  "TSUTAYA": {
+    "local": "TSUTAYA",
+    "latin": "TSUTAYA",
+    "en": "TSUTAYA",
+    "ja": "ツタヤ",
+    "ja_rm": "Tsutaya",
+    "es": "TSUTAYA",
+    "ja-Hira": "つたや",
+    "ja-Latn": "Tsutaya"
+  },
+  "Tokyo Comedy Bar": {
+    "local": "Tokyo Comedy Bar"
+  },
+  "TOTOギャラリー・間": {
+    "local": "TOTOギャラリー・間",
+    "en": "TOTO GALLERY · MA"
+  },
+  "BookshopTOTO": {
+    "local": "BookshopTOTO"
+  },
+  "表参道GROUND": {
+    "local": "表参道GROUND"
+  },
+  "東京山手教会": {
+    "local": "東京山手教会",
+    "en": "Tokyo Yamate Church",
+    "es": "Iglesia Yamate de Tokio",
+    "ja": "東京山手教会",
+    "ja-Hira": "とうきょうやまてきょうかい",
+    "ja-Latn": "Tōkyō Yamate Kyōkai"
+  },
+  "TKP": {
+    "local": "TKP"
+  },
+  "新建築書店": {
+    "local": "新建築書店"
+  },
+  "ギャラリー・ルデコ": {
+    "local": "ギャラリー・ルデコ",
+    "en": "LE DECO"
+  },
+  "Crossing View & Rooftop Lounge MAG8": {
+    "local": "Crossing View & Rooftop Lounge MAG8"
+  },
+  "hi-b.a. High School Bible Evangelism Association": {
+    "local": "hi-b.a. High School Bible Evangelism Association",
+    "ja": "hi-b.a.高校生聖書伝道協会"
+  },
+  "NEWoMan高輪 LUFTBAUM": {
+    "local": "NEWoMan高輪 LUFTBAUM"
+  },
+  "駅前ホール ベースオントップ": {
+    "local": "駅前ホール ベースオントップ",
+    "en": "Ueno Hall"
+  },
+  "JOYSOUND カラオケ": {
+    "local": "JOYSOUND カラオケ",
+    "en": "JOYSOUND Karaoke"
+  },
+  "はぐくみSTAGE": {
+    "local": "はぐくみSTAGE",
+    "en": "HAGUKUMI STAGE",
+    "ja": "はぐくみSTAGE"
+  },
+  "桜丘の森": {
+    "local": "桜丘の森"
+  },
+  "SHIBUYA ONE5": {
+    "local": "SHIBUYA ONE5"
+  },
+  "shibuya-san tourist information＆art center": {
+    "local": "shibuya-san tourist information＆art center"
+  },
+  "東急プラザ渋谷": {
+    "local": "東急プラザ渋谷"
+  },
+  "MIYASHITA PARK North": {
+    "local": "MIYASHITA PARK North",
+    "en": "Miyashita Park North",
+    "ja": "ミヤシタパークノース"
+  },
+  "MIYASHITA PARK South": {
+    "local": "MIYASHITA PARK South",
+    "en": "Miyashita Park south",
+    "ja": "ミヤシタパークサウス"
+  },
+  "上野広小路遺跡三橋遺構": {
+    "local": "上野広小路遺跡三橋遺構"
+  },
+  "Takeshita Street": {
+    "local": "Takeshita Street"
+  },
+  "View of trains at Ueno Station, and Ameyayokocho": {
+    "local": "View of trains at Ueno Station, and Ameyayokocho"
+  },
+  "Winter Illumination at Tokyo Midtown Garden": {
+    "local": "Winter Illumination at Tokyo Midtown Garden"
+  },
+  "Shinsakabashi Books": {
+    "local": "Shinsakabashi Books"
+  },
+  "渋谷駅の歩道橋から見た渋谷交差点": {
+    "local": "渋谷駅の歩道橋から見た渋谷交差点",
+    "zh": "从车站人行天桥俯瞰涩谷十字路口",
+    "en": "View of Shibuya Crossing from Station Walkway Bridge",
+    "es": "Vista del cruce de Shibuya desde el puente peatonal de la estación",
+    "fr": "Vue du carrefour de Shibuya depuis le pont piéton de la gare",
+    "ja": "渋谷駅の歩道橋から見た渋谷交差点",
+    "ko": "역 보행자 다리에서 바라본 시부야 교차로",
+    "zh-Hans": "从车站人行天桥俯瞰涩谷十字路口",
+    "zh-Hant": "從車站人行天橋俯瞰澀谷十字路口"
+  },
+  "Parco Museum Tokyo": {
+    "local": "Parco Museum Tokyo",
+    "en": "Parco Museum Tokyo",
+    "fr": "Parco Museum Tokyo"
+  },
+  "GALLERY X BY PARCO": {
+    "local": "GALLERY X BY PARCO",
+    "en": "Gallery X",
+    "fr": "Gallery X"
+  },
+  "原宿friend": {
+    "local": "原宿friend"
+  },
+  "Cute Cube Harajuku": {
+    "local": "Cute Cube Harajuku"
+  },
+  "PICNIC": {
+    "local": "PICNIC"
+  },
+  "猿楽塚": {
+    "local": "猿楽塚",
+    "en": "Sarugaku-tsuka Burial Mound"
+  },
+  "Pokemon Utility Hole Cover": {
+    "local": "Pokemon Utility Hole Cover"
+  },
+  "バラ園": {
+    "local": "バラ園",
+    "en": "Rose Garden",
+    "fr": "Roseraie",
+    "ja-Hira": "ばらえん",
+    "ja-Latn": "Bara-en"
+  },
+  "旧東京音楽学校奏楽堂": {
+    "local": "旧東京音楽学校奏楽堂",
+    "en": "Sogakudo of the Former Tokyo Music School"
+  },
+  "郷さくら美術館": {
+    "local": "郷さくら美術館",
+    "en": "Sato Sakura Museum"
+  },
+  "川本喜八郎人形ギャラリー": {
+    "local": "川本喜八郎人形ギャラリー",
+    "en": "Kihachiro Kawamoto Doll Gallery"
+  },
+  "NeWoMan": {
+    "local": "NeWoMan",
+    "en": "NEWoMan",
+    "ja": "ニュウマン"
+  },
+  "Japanese Art Gallery": {
+    "local": "Japanese Art Gallery"
+  },
+  "THE FIRST RAILWAY PROJECT GALLERY": {
+    "local": "THE FIRST RAILWAY PROJECT GALLERY"
+  },
+  "NEWoMan TAKANAWA MIMURE": {
+    "local": "NEWoMan TAKANAWA MIMURE"
+  },
+  "MoNライブラリー": {
+    "local": "MoNライブラリー"
+  },
+  "MoN Takanawa:The Museum of Narratives": {
+    "local": "MoN Takanawa:The Museum of Narratives",
+    "ja": "モン タカナワ:ザ ミュージアム オブ ナラティブス"
+  },
+  "Tsutaya Bookstore": {
+    "local": "Tsutaya Bookstore"
+  },
+  "青山通り": {
+    "local": "青山通り",
+    "en": "Aoyama Street",
+    "es": "Calle Aoyama",
+    "fr": "Rue Aoyama",
+    "ja": "青山通り",
+    "ja-Hira": "あおやまどおり",
+    "ja-Latn": "Aoyama-dōri",
+    "ko": "아오야마도리",
+    "pt": "Rua Aoyama"
+  },
+  "道玄坂": {
+    "local": "道玄坂",
+    "en": "Dōgenzaka",
+    "fr": "Dōgenzaka",
+    "id": "Dogenzaka",
+    "ja": "道玄坂",
+    "ja-Hira": "どうげんざか",
+    "ja-Latn": "Dōgenzaka",
+    "ko": "도겐자카",
+    "es": "Dogenzaka"
+  },
+  "玉川通り": {
+    "local": "玉川通り",
+    "en": "Tamagawa Street",
+    "es": "Calle Tamagawa",
+    "fr": "Rue Tamagawa",
+    "ja": "玉川通り",
+    "ja-Hira": "たまがわどおり",
+    "ja-Latn": "Tamagawa-dōri",
+    "ja_rm": "Tamagawa Dōri"
+  },
+  "外苑東通り": {
+    "local": "外苑東通り",
+    "en": "Gaien higashi dori",
+    "es": "Calle Gaien Higashi",
+    "fr": "Rue Gaien-Higashi",
+    "ja": "外苑東通り",
+    "ja-Latn": "Gaien Higashi dōri",
+    "ko": "가이엔 히가시도리",
+    "ja-Hira": "がいえんひがしどおり",
+    "ja_rm": "Gaien Higashi Dōri",
+    "pt": "Rua Gaien Higashi"
+  },
+  "六本木通り": {
+    "local": "六本木通り",
+    "en": "Roppongi-dori Avenue",
+    "es": "Calle Roppongi",
+    "fr": "Rue Roppongi",
+    "ja-Latn": "Roppongi-dōri",
+    "ja-Hira": "ろっぽんぎどおり",
+    "ko": "롯본기도리",
+    "ja_rm": "Roppongi Dōri",
+    "ja": "六本木通り"
+  },
+  "芝浦橋": {
+    "local": "芝浦橋",
+    "en": "Shibaura Bridge"
+  },
+  "高浜橋": {
+    "local": "高浜橋",
+    "en": "Takahama Brdg.",
+    "ja": "高浜橋"
+  },
+  "中央通り": {
+    "local": "中央通り",
+    "zh": "中央通",
+    "en": "Chūō-dōri Avenue",
+    "ja": "中央通り",
+    "ja-Hira": "ちゅうおうどおり",
+    "es": "Calle Chūō",
+    "ja-Latn": "Chūō-dōri",
+    "ja_rm": "Chūō Dōri",
+    "ko": "주오도리",
+    "fr": "Rue Chūō",
+    "zh-Hans": "中央通",
+    "zh-Hant": "中央通"
+  },
+  "御幸通り": {
+    "local": "御幸通り",
+    "en": "Miyuki-dori Street",
+    "fr": "Rue Miyuki",
+    "ja-Hira": "みゆきどおり",
+    "ja-Latn": "Miyuki-dōri",
+    "es": "Calle Miyuki"
+  },
+  "御徒町駅前通り": {
+    "local": "御徒町駅前通り",
+    "en": "Okachocho Station Boulevard",
+    "es": "Bulevar Estación Okachocho"
+  },
+  "昭和通り": {
+    "local": "昭和通り",
+    "en": "Showa-dori Avenue",
+    "ja": "昭和通り",
+    "ja_rm": "Shōwa Dōri",
+    "es": "Calle Showa",
+    "fr": "Rue Shōwa",
+    "ja-Hira": "しょうわどおり",
+    "ja-Latn": "Shōwa-dōri",
+    "ko": "쇼와도리"
+  },
+  "高輪麻布線": {
+    "local": "高輪麻布線",
+    "en": "Takanawa-Azabu Line",
+    "ja": "高輪麻布線",
+    "ko": "다카나와아자부선"
+  },
+  "竹下通り": {
+    "local": "竹下通り",
+    "zh": "竹下通",
+    "en": "Takeshita Street",
+    "es": "Calle Takeshita",
+    "fr": "Rue Takeshita",
+    "ja-Hira": "たけしたどおり",
+    "ja-Latn": "Takeshita-dōri",
+    "zh-Hans": "竹下通",
+    "zh-Hant": "竹下通"
+  },
+  "神宮通り": {
+    "local": "神宮通り",
+    "en": "Jingu-dori Street",
+    "ko": "진구도리",
+    "ja": "神宮通り"
+  },
+  "恵比寿一番街": {
+    "local": "恵比寿一番街",
+    "en": "Ebisu 1st Street",
+    "es": "Calle Ebisu 1ro"
+  },
+  "恵比寿銀座通り": {
+    "local": "恵比寿銀座通り",
+    "en": "Ebisu ginza-dori Street"
+  },
+  "恵比寿駅前通り商店街": {
+    "local": "恵比寿駅前通り商店街"
+  },
+  "いそっぷ橋": {
+    "local": "いそっぷ橋",
+    "zh": "伊索桥",
+    "en": "Aesop Bridge",
+    "es": "Puente Aesop",
+    "ja": "いそっぷ橋",
+    "ru": "мост Исоппубаси",
+    "zh-Hans": "伊索桥",
+    "zh-Hant": "伊索橋"
+  },
+  "渋谷中央通り": {
+    "local": "渋谷中央通り",
+    "en": "Shibuya Chuo-dori Street",
+    "es": "Calle Central de Shibuya",
+    "ja": "渋谷中央通り",
+    "ja-Hira": "しぶやちゅうおうどおり",
+    "ja-Latn": "Shibuya Chūō-dōri"
+  },
+  "小川坂": {
+    "local": "小川坂",
+    "ja": "小川坂"
+  },
+  "朝日橋": {
+    "local": "朝日橋",
+    "ja": "朝日橋"
+  },
+  "西郷山通り": {
+    "local": "西郷山通り"
+  },
+  "野沢通り": {
+    "local": "野沢通り"
+  },
+  "上野中通り商店街": {
+    "local": "上野中通り商店街",
+    "en": "Ueno Nakadōri Shopping Street",
+    "fr": "Rue commerçante Ueno Nakadōri",
+    "ja-Hira": "うえのなかどおり しょうてんがい",
+    "ja-Latn": "Ueno nakadōri shōten machi"
+  },
+  "セルリアンタワー通り": {
+    "local": "セルリアンタワー通り",
+    "en": "Cerulean Tower-dori Street",
+    "es": "Calle Cerulean Tower",
+    "ja": "セルリアンタワー通り",
+    "ja-Hira": "せるりあんたわーどおり",
+    "ja-Latn": "Serurian Tawā dōri"
+  },
+  "プラザ通り": {
+    "local": "プラザ通り",
+    "en": "Plaza-dori Street",
+    "ja": "プラザ通り",
+    "ja-Hira": "ぷらざどおり",
+    "ja-Latn": "Puraza-dōri"
+  },
+  "仲町通り": {
+    "local": "仲町通り",
+    "en": "Nakacho-dori",
+    "es": "Calle Nakacho",
+    "ja": "仲町通り"
+  },
+  "動物園通り": {
+    "local": "動物園通り",
+    "en": "Dōbutsuen Street",
+    "es": "Calle Dōbutsuen",
+    "etymology": "恩賜上野動物園",
+    "etymology:wikidata": "Q162722",
+    "fr": "Rue Dōbutsuen",
+    "ja": "動物園通り",
+    "ja-Hira": "どうぶつえんどおり",
+    "ja-Latn": "Dōbutsuen-dōri"
+  },
+  "浅草通り": {
+    "local": "浅草通り",
+    "en": "Asakusa-dori",
+    "es": "Calle Asakusa",
+    "fr": "Rue Asakusa",
+    "ja-Hira": "あさくさどおり",
+    "ja-Latn": "Asakusa-dōri",
+    "ja": "浅草通り",
+    "ja_rm": "Asakusa Dōri"
+  },
+  "饂飩坂": {
+    "local": "饂飩坂"
+  },
+  "代々木公園通り": {
+    "local": "代々木公園通り",
+    "en": "Yoyogi Pkwy.",
+    "fr": "Rue du parc de Yoyogi",
+    "ja": "代々木公園通り",
+    "ja-Hira": "よよぎこうえんどおり",
+    "ja-Latn": "Yoyogi-kōen dōri"
+  },
+  "五輪橋": {
+    "local": "五輪橋",
+    "en": "Gorin Bridge",
+    "etymology:wikidata": "Q1224195",
+    "fr": "Pont des Anneaux Olympiques",
+    "it": "Ponte Gorin",
+    "ja-Hira": "ごりんばし",
+    "ja-Latn": "Gorin-bashi",
+    "zh": "五輪橋",
+    "zh-Hans": "五轮桥",
+    "zh-Hant": "五輪橋"
+  },
+  "原二本通り": {
+    "local": "原二本通り",
+    "en": "Harani Hon-dori",
+    "es": "Calle Harani Hon"
+  },
+  "原宿通り": {
+    "local": "原宿通り",
+    "en": "Harajuku Street",
+    "es": "Calle Harajuku"
+  },
+  "美竹通り": {
+    "local": "美竹通り",
+    "en": "Mitake-dori Street",
+    "es": "Mitake-dori",
+    "ja": "美竹通り"
+  },
+  "イエローストリート": {
+    "local": "イエローストリート",
+    "en": "Yellow St."
+  },
+  "入谷口通り": {
+    "local": "入谷口通り",
+    "en": "Iriyaguchi-dori",
+    "es": "Calle Iriyaguchi",
+    "ko": "이리야구치도리"
+  },
+  "Uロード": {
+    "local": "Uロード",
+    "en": "U-Road",
+    "es": "Carretera U"
+  },
+  "首都高速3号渋谷線": {
+    "local": "首都高速3号渋谷線",
+    "en": "Route 3 Shibuya Line",
+    "es": "Ruta 3 Shibuya",
+    "ja": "首都高速3号渋谷線",
+    "ru": "Шоссе Сибуя",
+    "ko": "수도고속도로 시부야선",
+    "fr": "Ligne Shibuya de la route express métropolitaine 3",
+    "ja-Hira": "しゅとこうそくさんごうしぶやせん",
+    "ja-Latn": "Shutokōzoku san-gō Shibuya-sen"
+  },
+  "道玄坂小路": {
+    "local": "道玄坂小路"
+  },
+  "八幡通り": {
+    "local": "八幡通り",
+    "ja-Latn": "Yawata dōri",
+    "en": "Hachimandori-dori",
+    "ja": "八幡通り",
+    "es": "Calle Hachimandori",
+    "ja_rm": "Hachiman Dōri"
+  },
+  "渋谷区特別区道1076号線（補助18号線）": {
+    "local": "渋谷区特別区道1076号線（補助18号線）"
+  },
+  "補助18号線": {
+    "local": "補助18号線"
+  },
+  "猿楽橋": {
+    "local": "猿楽橋",
+    "en": "Sarugaku Bridge",
+    "ja-Latn": "Shitando Rikkyō"
+  },
+  "渋谷センター街": {
+    "local": "渋谷センター街",
+    "en": "Shibuya Center-gai Street",
+    "ja": "渋谷センター街"
+  },
+  "思い出通り": {
+    "local": "思い出通り",
+    "en": "Omoide-dori Street",
+    "ja": "思い出通り",
+    "ja-Hira": "おもいでどおり",
+    "ja-Latn": "Omoide-dōri"
+  },
+  "衆楽坂": {
+    "local": "衆楽坂"
+  },
+  "天狗坂": {
+    "local": "天狗坂",
+    "en": "Tenguzaka"
+  },
+  "駒沢通り": {
+    "local": "駒沢通り",
+    "en": "Komazawa ave.",
+    "es": "Avenida Komazawa",
+    "ja": "駒沢通り"
+  },
+  "西郷橋": {
+    "local": "西郷橋",
+    "en": "Saigobashi"
+  },
+  "旧潮見坂": {
+    "local": "旧潮見坂"
+  },
+  "山手通り": {
+    "local": "山手通り",
+    "en": "Yamate-Dori Ave.",
+    "ja": "山手通り",
+    "ja-Hira": "やまてどおり",
+    "ja-Latn": "Yamate Dōri",
+    "es": "Avenida Yamate",
+    "ja_rm": "Yamate Dōri"
+  },
+  "さいかち橋歩道橋": {
+    "local": "さいかち橋歩道橋"
+  },
+  "宝来橋": {
+    "local": "宝来橋",
+    "ja": "宝来橋"
+  },
+  "目黒川": {
+    "local": "目黒川",
+    "en": "Meguro River",
+    "es": "Río Meguro",
+    "fr": "Rivière Meguro",
+    "ja-Hira": "めぐろがわ",
+    "ja-Latn": "Meguro-gawa"
+  },
+  "紅葉橋": {
+    "local": "紅葉橋",
+    "en": "Momoji-bashi bridge",
+    "ja": "紅葉橋",
+    "ja-Latn": "Momiji Bashi",
+    "ja_rm": "Momiji Bashi"
+  },
+  "日の出橋": {
+    "local": "日の出橋",
+    "en": "Hinode Bridge",
+    "ja": "日の出橋",
+    "ja-Hira": "ひのでばし"
+  },
+  "別所橋": {
+    "local": "別所橋",
+    "ja": "別所橋"
+  },
+  "桜橋": {
+    "local": "桜橋",
+    "nonlatin": "桜橋",
+    "ja-Latn": "Sakura-bashi",
+    "ja-Hira": "さくらばし",
+    "fr": "Pont Sakura",
+    "en": "Sakura Bridge",
+    "latin": "Sakura Bridge",
+    "ja": "桜橋",
+    "es": "Puente Sakura",
+    "zh": "櫻橋",
+    "zh-Hans": "樱桥",
+    "zh-Hant": "櫻橋"
+  },
+  "宿山橋": {
+    "local": "宿山橋",
+    "ja": "宿山橋"
+  },
+  "緑橋": {
+    "local": "緑橋",
+    "en": "Midoribashi",
+    "es": "Midoribashi",
+    "ja": "緑橋"
+  },
+  "天神橋": {
+    "local": "天神橋",
+    "en": "Tenjin Bridge",
+    "ja": "天神橋",
+    "fr": "Pont Tenjin",
+    "ja-Hira": "てんじんばし",
+    "ja-Latn": "Tenjin-bashi"
+  },
+  "千歳橋": {
+    "local": "千歳橋",
+    "nonlatin": "千歳橋",
+    "ja": "千歳橋"
+  },
+  "代官坂": {
+    "local": "代官坂"
+  },
+  "渋谷区特別区道870号線（野沢通り）": {
+    "local": "渋谷区特別区道870号線（野沢通り）"
+  },
+  "並木橋": {
+    "local": "並木橋",
+    "en": "Namiki Bridge",
+    "ja": "並木橋",
+    "ja-Hira": "なみきばし",
+    "ja-Latn": "Namiki bashi",
+    "es": "Puente Namiki"
+  },
+  "比丘橋": {
+    "local": "比丘橋"
+  },
+  "金王橋": {
+    "local": "金王橋"
+  },
+  "稲荷橋": {
+    "local": "稲荷橋",
+    "nonlatin": "稲荷橋",
+    "en": "Inari bridge",
+    "es": "Puente Inari"
+  },
+  "乃木坂トンネル": {
+    "local": "乃木坂トンネル",
+    "zh": "乃木坂隧道",
+    "en": "Nogizaka Tunnel",
+    "es": "Túnel Nogizaka",
+    "fr": "Tunnel de Nogizaka",
+    "ja": "乃木坂トンネル",
+    "ja-Hira": "のぎざかトンネル",
+    "ja-Latn": "Nogizaka-toneru",
+    "zh-Hans": "乃木坂隧道",
+    "zh-Hant": "乃木阪隧道"
+  },
+  "ミッドタウンガーデン": {
+    "local": "ミッドタウンガーデン",
+    "en": "Midtown Garden",
+    "es": "Midtown Garden",
+    "fr": "Midtwon Garden"
+  },
+  "東京国立博物館": {
+    "local": "東京国立博物館",
+    "de": "Nationalmuseum Tokio",
+    "en": "Tokyo National Museum",
+    "es": "Museo Nacional de Tokio",
+    "et": "Tōkyō Rahvusmuuseum",
+    "fr": "Musée national de Tokyo",
+    "it": "Museo Nazionale di Tokyo",
+    "ja-Hira": "とうきょうこくりつはくぶつかん",
+    "ja-Latn": "Tōkyō Kokuritsu-hakubutsukan",
+    "ko": "도쿄국립박물관",
+    "oc": "Musèu Nacional de Tòquio",
+    "ru": "Токийский национальный музей",
+    "zh-Hans": "东京国立博物馆",
+    "zh": "東京國立博物館",
+    "zh-Hant": "東京國立博物館"
+  },
+  "東京都美術館": {
+    "local": "東京都美術館",
+    "en": "Tokyo Metropolitan Art Museum",
+    "es": "Museo Metropolitano de Tokyo",
+    "fr": "Musée d'art de la ville de Tokyo",
+    "ja": "東京都美術館",
+    "ja-Hira": "とうきょうとびじゅつかん",
+    "ja_rm": "Tōkyōto Bijutsukan",
+    "ko": "도쿄도미술관",
+    "ru": "Токийский художественный музей",
+    "zh": "東京都美術館",
+    "zh-Hans": "东京都美术馆",
+    "zh-Hant": "東京都美術館"
+  },
+  "鶯谷児童遊園": {
+    "local": "鶯谷児童遊園",
+    "en": "Uguisudani Children's Playground"
+  },
+  "Shibuya 109": {
+    "local": "Shibuya 109",
+    "zh": "澀谷109",
+    "en": "Shibuya 109",
+    "es": "Shibuya 109",
+    "ja": "SHIBUYA 109",
+    "zh-Hans": "涩谷109",
+    "zh-Hant": "澀谷109"
+  },
+  "並木橋児童遊園地": {
+    "local": "並木橋児童遊園地",
+    "ja": "並木橋児童遊園地"
+  },
+  "代官山 T-SITE": {
+    "local": "代官山 T-SITE",
+    "zh": "代官山T-SITE",
+    "en": "Daikanyama T-SITE",
+    "ja": "代官山 T-SITE",
+    "es": "Daikanyama T-SITE",
+    "zh-Hans": "代官山T-SITE",
+    "zh-Hant": "代官山T-SITE"
+  },
+  "猿楽町住居跡公園": {
+    "local": "猿楽町住居跡公園",
+    "en": "Sarugakucho Park"
+  },
+  "鉢山公園": {
+    "local": "鉢山公園"
+  },
+  "日本基督教団本多記念教会": {
+    "local": "日本基督教団本多記念教会"
+  },
+  "シアター代官山": {
+    "local": "シアター代官山",
+    "en": "Theater Daikanyama",
+    "es": "Teatro Daikanyama"
+  },
+  "日本恩寵教会": {
+    "local": "日本恩寵教会",
+    "en": "Tokyo Oncho Reformed Church"
+  },
+  "いなり坂": {
+    "local": "いなり坂",
+    "en": "Inari-saka Hill"
+  },
+  "渋谷さくら坂": {
+    "local": "渋谷さくら坂"
+  },
+  "神宮橋": {
+    "local": "神宮橋",
+    "en": "Jingu Bridge",
+    "fr": "Pont du Jingu",
+    "it": "Ponte Jingu",
+    "ja-Hira": "じゅいんぐうばし",
+    "ja-Latn": "Jingū-bashi",
+    "zh": "神宮橋",
+    "zh-Hans": "神宫桥",
+    "zh-Hant": "神宮橋"
+  },
+  "スペイン坂": {
+    "local": "スペイン坂",
+    "en": "Spain-zaka Street",
+    "es": "Bajada España"
+  },
+  "間坂": {
+    "local": "間坂",
+    "en": "Masaka St."
+  },
+  "ペンギン通り": {
+    "local": "ペンギン通り",
+    "en": "Penguin Street",
+    "es": "Calle Penguin",
+    "fr": "Rue des Pingouins",
+    "ja-Hira": "ペンギン どうり",
+    "ja-Latn": "Pengin-dōri"
+  },
+  "プチ公園通り": {
+    "local": "プチ公園通り",
+    "en": "Park Ave."
+  },
+  "ウェーヴ通り": {
+    "local": "ウェーヴ通り",
+    "en": "Wave-dori Street",
+    "es": "Calle Wave",
+    "ja": "ウェーヴ通り",
+    "ja-Hira": "うぇーぶどおり",
+    "ja-Latn": "Wēbu dōri"
+  },
+  "SHIDAX Culture Village": {
+    "local": "SHIDAX Culture Village",
+    "ja": "シダックスカルチャービレッジ"
+  },
+  "龍土町美術館通り": {
+    "local": "龍土町美術館通り"
+  },
+  "首都高速1号上野線": {
+    "local": "首都高速1号上野線",
+    "en": "Route 1 Ueno Line",
+    "es": "Ruta 1 Ueno",
+    "ja": "首都高速1号上野線",
+    "ru": "Шоссе Уэно",
+    "ko": "수도고속도로 1호선 우에노선",
+    "ja-Hira": "しゅとこうそく1ごううえのせん"
+  },
+  "南青山陸橋": {
+    "local": "南青山陸橋",
+    "en": "Minami Aoyama Overpass",
+    "fr": "Passage supérieur de Minami Aoyama",
+    "ja-Hira": "みなあおやまりっきょう",
+    "ja-Latn": "Minami-Aoyama rikkyō"
+  },
+  "神田白山線": {
+    "local": "神田白山線",
+    "en": "Kanda-Hakusan Line",
+    "es": "Línea Kanda-Hakusan",
+    "fr": "Ligne Kanda-Hakusan",
+    "ja": "神田白山線",
+    "ja-Hira": "かんだはくせさんせん",
+    "ja-Latn": "Kanda Hakusan sen",
+    "ko": "료다이시바시"
+  },
+  "三分坂": {
+    "local": "三分坂",
+    "en": "Sanpun-zaka",
+    "es": "Sanpun-zaka",
+    "ja": "三分坂"
+  },
+  "教会通り": {
+    "local": "教会通り"
+  },
+  "熊": {
+    "local": "熊",
+    "en": "Bears",
+    "es": "Osos",
+    "ja": "熊",
+    "ja-Hira": "くま",
+    "ja_rm": "Kuma",
+    "ru": "Медведи"
+  },
+  "東洋館": {
+    "local": "東洋館",
+    "en": "Toyokan (Asian Gallery)",
+    "es": "Toyokan (Galería de Asia)",
+    "fr": "Galerie asiatique",
+    "ja-Hira": "とうようかん",
+    "ja_rm": "Tōyō-kan",
+    "ko": "동양관"
+  },
+  "不忍池弁天堂": {
+    "local": "不忍池弁天堂",
+    "en": "Shinobazu no ike Bentendo",
+    "es": "Pabellón Benten del Estanque Shinobazu",
+    "fr": "Pavillon de Benten de l'étang Shinobazu",
+    "ja": "不忍池弁天堂",
+    "ja-Hira": "しのばずのいけべんてんどう",
+    "ja-Latn": "Shinobazu-no-Ike Bentendō",
+    "ru": "Храм Бэнтэн"
+  },
+  "大黒天堂": {
+    "local": "大黒天堂",
+    "en": "Daikokuten Temple",
+    "es": "Pabellón de Daikokuten",
+    "ja": "大黒天堂",
+    "ja-Hira": "だいこくてんどう",
+    "ja-Latn": "Daikokuten-dō",
+    "ja_rm": "Daikokuten-dō",
+    "ru": "храм Дайкокутэна"
+  },
+  "ジュエリーブリッジ": {
+    "local": "ジュエリーブリッジ",
+    "en": "Jewelry Bridge",
+    "ja": "ジュエリーブリッジ"
+  },
+  "環状三号線": {
+    "local": "環状三号線",
+    "en": "Circular Route 3",
+    "fr": "Route circulaire 3",
+    "ja-Hira": "かんじょうさんごうせん",
+    "ja-Latn": "Kanjō san-gōsen",
+    "ja": "環状三号線",
+    "es": "Calle Gaien Higashi"
+  },
+  "First church of christ, scientist, Tokyo": {
+    "local": "First church of christ, scientist, Tokyo"
+  },
+  "ガレリア": {
+    "local": "ガレリア",
+    "en": "Gareria",
+    "fr": "Galleria",
+    "ja": "ガレリア",
+    "ja-Latn": "Gareriya",
+    "ko": "갤러리아",
+    "es": "Gareria"
+  },
+  "都立青山公園 南地区": {
+    "local": "都立青山公園 南地区",
+    "en": "Aoyama Park South",
+    "es": "Parque Aoyama Sur",
+    "fr": "Parc Sud d'Aoyama",
+    "ja-Hira": "とりつあおやまこうえんみなみちく",
+    "ja-Latn": "Toritsu Aoyama-kōen Minami-chiku",
+    "ko": "도립 아오야마공원 남지구"
+  },
+  "国立新美術館": {
+    "local": "国立新美術館",
+    "zh": "國立新美術館",
+    "en": "National Art Center Tokyo",
+    "es": "Centro nacional de arte en Tokio",
+    "fr": "Centre national des Arts de Tokyo",
+    "ja": "国立新美術館",
+    "ja-Hira": "しんこくりつびじゅつかん",
+    "ja-Latn": "Kokuritsu Shin-Bijutsukan",
+    "ko": "국립신미술관",
+    "zh-Hans": "国立新美术馆",
+    "zh-Hant": "國立新美術館"
+  },
+  "21_21 Design Sight": {
+    "local": "21_21 Design Sight",
+    "en": "21_21 Design Sight",
+    "fr": "21_21 Design Sight",
+    "ja-Hira": "トゥーワン・トゥーワン・デザインサイト",
+    "ja-Latn": "tū wan tū wan dezain saito",
+    "zh": "21 21 Design Sight美術館",
+    "zh-Hans": "21 21 Design Sight美术馆",
+    "zh-Hant": "21 21 Design Sight美術館"
+  },
+  "THE PRIME": {
+    "local": "THE PRIME",
+    "zh": "澀谷PRIME",
+    "en": "Shibuya PRIME",
+    "ja": "渋谷プライム",
+    "zh-Hans": "涩谷PRIME",
+    "zh-Hant": "澀谷PRIME"
+  },
+  "宮下公園": {
+    "local": "宮下公園",
+    "en": "Miyashita Park",
+    "ja": "宮下公園",
+    "es": "Parque Miyashita",
+    "fr": "Parc Miyashita",
+    "ja-Hira": "みやしたこうえん",
+    "ja-Latn": "Miyashita Kōen"
+  },
+  "北谷公園": {
+    "local": "北谷公園",
+    "en": "Shibuya Kitaya Park",
+    "ja": "渋谷区立北谷公園",
+    "zh": "北谷公園",
+    "zh-Hans": "北谷公园",
+    "zh-Hant": "北谷公園"
+  },
+  "清水観音堂": {
+    "local": "清水観音堂",
+    "en": "Kiyomizu Kannon-dō",
+    "es": "Pabellón Kannon de Kiyomizu",
+    "ja": "清水観音堂",
+    "ja-Hira": "きよみずかんのんどう",
+    "ja-Latn": "Kiyomizu Kannon-dō",
+    "ja_rm": "Kiyomizu Kannon-dō"
+  },
+  "メトロプラザ": {
+    "local": "メトロプラザ",
+    "en": "Metro Plaza",
+    "es": "Metro Plaza",
+    "ja": "メトロプラザ",
+    "ja-Hira": "メトロプラザ"
+  },
+  "キャットストリート": {
+    "local": "キャットストリート",
+    "zh": "貓街",
+    "en": "Cat Street",
+    "es": "Calle de los gatos",
+    "ja": "キャットストリート",
+    "zh-Hans": "猫街",
+    "zh-Hant": "貓街"
+  },
+  "旧渋谷川遊歩道路（キャットストリート）": {
+    "local": "旧渋谷川遊歩道路（キャットストリート）"
+  },
+  "美竹教会": {
+    "local": "美竹教会",
+    "en": "Mitake Church",
+    "ja": "美竹教会",
+    "ja-Hira": "みたけきょうかい",
+    "ja-Latn": "Mitakekyoukai"
+  },
+  "cocoti": {
+    "local": "cocoti",
+    "en": "cocoti",
+    "es": "cocoti",
+    "ja": "ココチ",
+    "ja-Hira": "ココチ"
+  },
+  "長泉寺": {
+    "local": "長泉寺",
+    "nonlatin": "長泉寺",
+    "en": "Chōsen-ji",
+    "es": "Templo Chosen",
+    "ja_rm": "Chōsen-ji"
+  },
+  "神宮通公園": {
+    "local": "神宮通公園",
+    "en": "Jingudori Park",
+    "es": "Parque Jingudori",
+    "fr": "Parc de Jingū-dōri",
+    "ja-Hira": "じんぐうどおり こうえん",
+    "ja-Latn": "Jingūdōri kōen"
+  },
+  "穏田神社": {
+    "local": "穏田神社"
+  },
+  "東京中央教会": {
+    "local": "東京中央教会",
+    "en": "SDA Tokyo Central Church",
+    "ja": "東京中央教会",
+    "es": "Iglesia central de SDA Tokyo",
+    "fr": "IASD Central de Tokyo"
+  },
+  "東急プラザ表参道「オモカド」": {
+    "local": "東急プラザ表参道「オモカド」",
+    "en": "Tokyu Plaza Omotesando \"Omokado\"",
+    "es": "Tokyu Plaza Omotesando \"Omokado\"",
+    "fr": "Tokyu Plaza Omotesando « Omokado »",
+    "ja-Hira": "とうきゅう ぷらざ おもてさんどう \"おもかど\""
+  },
+  "ラフォーレ原宿": {
+    "local": "ラフォーレ原宿",
+    "zh": "Laforet原宿",
+    "en": "Laforet Harajuku",
+    "es": "Laforet Harajuku",
+    "ja": "ラフォーレ原宿",
+    "zh-Hans": "Laforet原宿",
+    "zh-Hant": "Laforet原宿"
+  },
+  "太田記念美術館": {
+    "local": "太田記念美術館",
+    "en": "Ota Memorial Museum of Art",
+    "es": "Museo de arte conmemorativo de Ota",
+    "ja": "太田記念美術館",
+    "zh": "浮世繪 太田紀念美術館",
+    "zh-Hans": "浮世绘 太田纪念美术馆",
+    "zh-Hant": "浮世繪 太田紀念美術館"
+  },
+  "gyre": {
+    "local": "gyre",
+    "ja": "ジャイル"
+  },
+  "表参道ヒルズ": {
+    "local": "表参道ヒルズ",
+    "zh": "表參道之丘",
+    "en": "Omotesando Hills",
+    "ja": "表参道ヒルズ",
+    "es": "Omotesando Hills",
+    "zh-Hans": "表参道之丘",
+    "zh-Hant": "表參道之丘"
+  },
+  "原宿アルタ": {
+    "local": "原宿アルタ",
+    "en": "ALTA"
+  },
+  "善光寺": {
+    "local": "善光寺",
+    "nonlatin": "善光寺",
+    "en": "Zenko-ji",
+    "ja": "善光寺",
+    "ja-Latn": "Zenkōji"
+  },
+  "金王八幡宮": {
+    "local": "金王八幡宮",
+    "en": "Konno Hachimangu",
+    "ja": "金王八幡宮",
+    "ja-Hira": "こんのうはちまんぐう"
+  },
+  "東福寺": {
+    "local": "東福寺",
+    "ja": "東福寺",
+    "nonlatin": "東福寺",
+    "ja-Latn": "Tōfuku-ji",
+    "ja-Hira": "とうふくじ",
+    "ur": "ٹوفوکوجی اسٹیشن",
+    "nl": "station Tofukuji",
+    "tr": "Tōfuku-ji",
+    "ko": "도후쿠지",
+    "it": "Tōfuku-ji",
+    "fr": "Tōfuku-ji",
+    "en": "Tōfuku-ji",
+    "eo": "Stacio Tōfukuji",
+    "es": "Tofukuji",
+    "latin": "Tōfuku-ji",
+    "zh": "東福寺",
+    "uk": "Тофуку-дзі",
+    "id": "Tōfuku-ji",
+    "ca": "Tōfuku-ji",
+    "el": "Τοφούκου-τζι",
+    "pnb": "ٹوفوکو-جی",
+    "cs": "Tófukudži",
+    "th": "วัดโทฟุกุจิ",
+    "ar": "توفوكو-جي",
+    "fa": "توفوکو-جی",
+    "pl": "Tōfuku-ji",
+    "da": "Tōfuku-ji",
+    "be": "Тофуку-дзі",
+    "ru": "Тофуку-дзи",
+    "de": "Tōfuku-ji",
+    "zh-Hans": "东福寺",
+    "zh-Hant": "東福寺"
+  },
+  "上村坂": {
+    "local": "上村坂",
+    "ja": "上村坂"
+  },
+  "駒沢通り 新道坂": {
+    "local": "駒沢通り 新道坂",
+    "en": "Komazawa-dori",
+    "ja": "駒沢通り",
+    "es": "Calle Komazawa"
+  },
+  "明治通り": {
+    "local": "明治通り",
+    "zh": "明治通",
+    "en": "Meiji-dori Avenue",
+    "es": "Calle Meiji",
+    "ja": "明治通り",
+    "ko": "메이지대로",
+    "fr": "Rue Meiji",
+    "ja-Hira": "めいじどおり",
+    "ja-Latn": "Meiji-dōri",
+    "zh-Hans": "明治通",
+    "zh-Hant": "明治通"
+  },
+  "氷川橋": {
+    "local": "氷川橋",
+    "ja": "氷川橋"
+  },
+  "上智橋": {
+    "local": "上智橋"
+  },
+  "代官山駅": {
+    "local": "代官山駅",
+    "en": "Daikan-yama",
+    "es": "Daikan-yama"
+  },
+  "渋谷区ふれあい植物センター": {
+    "local": "渋谷区ふれあい植物センター"
+  },
+  "法隆寺宝物館": {
+    "local": "法隆寺宝物館",
+    "zh": "法隆寺宝物馆",
+    "en": "The Gallery of Horyuji Treasures",
+    "es": "Galería de tesoros de Horyuji",
+    "etymology:wikidata": "Q261932",
+    "etymology:wikipedia": "ja:法隆寺",
+    "fr": "Galerie des trésors du temple Hōryū",
+    "ja-Hira": "ほうりゅうじほうもつかん",
+    "ja-Latn": "Hōryūji hōmotsu-kan",
+    "ko": "호류지 보물관",
+    "zh-Hans": "法隆寺宝物馆",
+    "zh-Hant": "法隆寺寶物館"
+  },
+  "上野東照宮": {
+    "local": "上野東照宮",
+    "en": "Ueno Toshogu",
+    "es": "Santuario Tōshō-gū de Ueno",
+    "fr": "Sanctuaire Tosho-gu d'Ueno",
+    "ja": "上野東照宮",
+    "ja-Latn": "Ueno Tōshōgū",
+    "ru": "Уэноское святилище Тосёгу",
+    "zh": "上野東照宮",
+    "zh-Hans": "上野东照宫",
+    "zh-Hant": "上野東照宮"
+  },
+  "奏樂堂": {
+    "local": "奏樂堂",
+    "en": "Sogakudo Concert Hall",
+    "es": "Sala de conciertos Sogakudo",
+    "ja": "奏樂堂",
+    "ja-Hira": "そうがくどう",
+    "ja_rm": "Sōgaku-dō",
+    "ru": "концертный зал Согакудо"
+  },
+  "表慶館": {
+    "local": "表慶館",
+    "en": "Hyokeikan",
+    "es": "Hyokeikan",
+    "fr": "Hyōkeikan",
+    "ja-Hira": "ひょうけいかん",
+    "ja-Latn": "Hyōkei-kan",
+    "ko": "효케이관"
+  },
+  "したまちミュージアム": {
+    "local": "したまちミュージアム",
+    "en": "Shitamachi Museum",
+    "es": "Museo de Shitamachi",
+    "fr": "Musée Shitamachi",
+    "ja-Hira": "したまちミュージアム",
+    "ja_rm": "Shitamachi Museum",
+    "ru": "Этнографический музей Ситамати"
+  },
+  "開山堂": {
+    "local": "開山堂",
+    "nonlatin": "開山堂",
+    "en": "Founder Hall",
+    "fr": "Pavillon du fondateur",
+    "ja-Hira": "かいさんどう",
+    "ja-Latn": "Kaizan-dō"
+  },
+  "檜坂": {
+    "local": "檜坂",
+    "en": "Hinoki-zaka",
+    "es": "Hinoki-zaka",
+    "fr": "Pente Hinoki",
+    "ja-Hira": "ひのきざか",
+    "ja-Latn": "Hinoki-zaka"
+  },
+  "天祖神社": {
+    "local": "天祖神社",
+    "en": "Tenso Shrine",
+    "ja": "天祖神社"
+  },
+  "桑田記念児童遊園": {
+    "local": "桑田記念児童遊園"
+  },
+  "星条旗通り": {
+    "local": "星条旗通り",
+    "en": "Stars And Stripes Street",
+    "es": "Calle Stars And Stripes"
+  },
+  "文化村通り": {
+    "local": "文化村通り",
+    "en": "Bunkamura-dori Street"
+  },
+  "ファイアー通り": {
+    "local": "ファイアー通り",
+    "en": "Fire-dori Street"
+  },
+  "黒田記念館": {
+    "local": "黒田記念館",
+    "en": "Kuroda Memorial Hall"
+  },
+  "日本の鳥": {
+    "local": "日本の鳥",
+    "zh": "日本的鸟I",
+    "en": "Japanese Birds I",
+    "es": "Aves japonesas I",
+    "zh-Hans": "日本的鸟I",
+    "zh-Hant": "日本的鳥I"
+  },
+  "天龍橋": {
+    "local": "天龍橋",
+    "es": "Puente Tenryu",
+    "ja": "天龍橋",
+    "ja-Hira": "てんりゅうばし",
+    "ja-Latn": "Tenryū-bashi"
+  },
+  "寛永寺": {
+    "local": "寛永寺",
+    "en": "Kan'eiji Temple",
+    "es": "Templo Kan'ei-ji",
+    "fr": "Temple Kan'ei",
+    "ja-Hira": "かんえいじ",
+    "ja-Latn": "Kan'ei-ji"
+  },
+  "目切坂（暗闇坂）": {
+    "local": "目切坂（暗闇坂）",
+    "ja": "目切坂（暗闇坂）"
+  },
+  "庚申橋": {
+    "local": "庚申橋"
+  },
+  "下谷教会": {
+    "local": "下谷教会",
+    "en": "Shitaya Church"
+  },
+  "ブラームスの小径": {
+    "local": "ブラームスの小径",
+    "en": "Brahms Trail"
+  },
+  "上野マルイ": {
+    "local": "上野マルイ",
+    "en": "Ueno Marui",
+    "ja": "上野マルイ"
+  },
+  "赤坂通り": {
+    "local": "赤坂通り",
+    "zh": "赤坂通",
+    "en": "Akasaka-dori",
+    "es": "Calle Akasaka",
+    "fr": "Rue Akasaka",
+    "ja": "赤坂通り",
+    "ja-Hira": "あかさかどうり",
+    "ja-Latn": "Akasaka-dōri",
+    "ko": "아카사카도리",
+    "zh-Hans": "赤坂通",
+    "zh-Hant": "赤阪通"
+  },
+  "青山通り(金王坂)": {
+    "local": "青山通り(金王坂)",
+    "en": "Kanno-zaka Avenue",
+    "ja": "金王坂"
+  },
+  "旧朝倉家住宅": {
+    "local": "旧朝倉家住宅",
+    "en": "Former Asakura Estate",
+    "es": "Antiguo palacio Asakura",
+    "fr": "Ancienne résidence de la famille Asakura",
+    "ja-Hira": "きゅうあさくらけじゅうたく",
+    "ja-Latn": "Kyū Asakura-ke jūtaku"
+  },
+  "東郷神社": {
+    "local": "東郷神社",
+    "zh": "东乡神社",
+    "en": "Togo-jinja Shrine",
+    "ja": "東郷神社",
+    "ja-Hira": "とうごうじんじゃ",
+    "es": "Santuario Togo-jinja",
+    "fr": "Sanctuaire Tōgō",
+    "ja-Latn": "Tōgō-jinja",
+    "ru": "Храм Того",
+    "zh-Hans": "东乡神社",
+    "zh-Hant": "東鄉神社"
+  },
+  "中目黒駅": {
+    "local": "中目黒駅",
+    "en": "Nakameguro Sta.",
+    "es": "Nakameguro Sta."
+  },
+  "六本木トンネル": {
+    "local": "六本木トンネル",
+    "en": "Roppongi Tunnel",
+    "es": "Túnel Roppongi"
+  },
+  "別所坂": {
+    "local": "別所坂",
+    "ja": "別所坂"
+  },
+  "目黒三田通り": {
+    "local": "目黒三田通り",
+    "en": "Meguro Mita Street",
+    "es": "Calle Meguro Mita"
+  },
+  "法庵寺": {
+    "local": "法庵寺"
+  },
+  "渋谷川": {
+    "local": "渋谷川",
+    "en": "Shibuya River",
+    "es": "Río Shibuya",
+    "ko": "시부야강",
+    "ru": "Сибуя",
+    "ja": "渋谷川"
+  },
+  "昭和通り(Showa-dori)": {
+    "local": "昭和通り(Showa-dori)",
+    "en": "Showa-dori Avenue",
+    "ja": "昭和通り",
+    "ja-Hira": "しょうわどおり",
+    "ja-Latn": "Shōwa Dōri"
+  },
+  "上野入口": {
+    "local": "上野入口"
+  },
+  "西郷山公園": {
+    "local": "西郷山公園",
+    "en": "Saigoyama Park",
+    "ja": "西郷山公園"
+  },
+  "宇田川暗渠（宇田川幹線）": {
+    "local": "宇田川暗渠（宇田川幹線）",
+    "en": "Udagawa Culvert",
+    "es": "Alcantarilla de Udagawa",
+    "fr": "Ponceau de la rivière Uda",
+    "ja-Hira": "うだがわあんきょ",
+    "ja-Latn": "Uda-gawa ankyo",
+    "ru": "Водопропускная труба Удагава"
+  },
+  "オルガン坂": {
+    "local": "オルガン坂",
+    "en": "Organ-zaka",
+    "es": "Organ-zaka",
+    "fr": "Pente Organ",
+    "ja-Hira": "オルガンざか",
+    "ja-Latn": "Orugan-zaka"
+  },
+  "井ノ頭通り": {
+    "local": "井ノ頭通り",
+    "en": "Inokashira Street",
+    "es": "Calle Inokashira",
+    "ja": "井ノ頭通り",
+    "etymology": "井の頭",
+    "etymology:wikidata": "Q11372745",
+    "fr": "Rue Inokashira",
+    "ja-Hira": "いのかしらどおり",
+    "ja-Latn": "Inokashira-dōri"
+  },
+  "(六本木六丁目)": {
+    "local": "(六本木六丁目)"
+  },
+  "麻布トンネル": {
+    "local": "麻布トンネル",
+    "en": "Mafu Tunnel",
+    "es": "Túnel Mafu"
+  },
+  "旧寛永寺五重塔": {
+    "local": "旧寛永寺五重塔",
+    "zh": "五重塔",
+    "en": "Five Storied Pagoda of Kan’ei-ji",
+    "ja": "五重塔",
+    "ja-Hira": "ごじゅうのとう",
+    "ja_rm": "Gojū no tō",
+    "ru": "Пятиэтажная пагода",
+    "zh-Hans": "五重塔",
+    "zh-Hant": "五重塔"
+  },
+  "国立科学博物館": {
+    "local": "国立科学博物館",
+    "de": "Nationalmuseum der Naturwissenschaften",
+    "en": "National Museum of Nature and Science",
+    "es": "Museo Nacional de Ciencia de Japón",
+    "fr": "Musée national de la nature et des sciences de Tokyo",
+    "ja": "国立科学博物館",
+    "ja-Hira": "こくりつかがくはくぶつかん",
+    "ja_rm": "Kokuritsu Kagaku Hakubutsukan",
+    "ko": "국립과학박물관",
+    "ru": "Национальный музей природы и науки",
+    "zh": "国立科学博物馆",
+    "zh-Hans": "国立科学博物馆",
+    "zh-Hant": "國立科學博物館"
+  },
+  "国立西洋美術館": {
+    "local": "国立西洋美術館",
+    "zh": "日本國立西洋美術館",
+    "de": "Nationalmuseum für westliche Kunst",
+    "en": "The National Museum of Western Art",
+    "es": "Museo nacional de arte occidental",
+    "fr": "Musée national de l'art occidental",
+    "id": "Museum Nasional Seni Barat",
+    "it": "Museo nazionale d'arte occidentale",
+    "ja": "国立西洋美術館",
+    "ja-Hira": "こくりつせいようびじゅつかん",
+    "ja-Latn": "Kokuritsu seiyō bijutsukan",
+    "ko": "국립서양미술관",
+    "ru": "Национальный музей западного искусства",
+    "zh-Hans": "日本国立西洋美术馆",
+    "zh-Hant": "日本國立西洋美術館"
+  },
+  "本館": {
+    "local": "本館",
+    "nonlatin": "本館",
+    "en": "Main Building",
+    "es": "Honkan (Galería Japonesa",
+    "fr": "Bâtiment principal",
+    "ja-Hira": "ほんかん",
+    "ja-Latn": "Hon-kan",
+    "de": "Honkan",
+    "et": "Honkan",
+    "ko": "국립국회도서관 본관",
+    "ja": "本館"
+  },
+  "渋谷ヒカリエ": {
+    "local": "渋谷ヒカリエ",
+    "zh": "澀谷Hikarie",
+    "en": "Shibuya Hikarie",
+    "es": "Shibuya Hikarie",
+    "ja": "渋谷ヒカリエ",
+    "ko": "시부야 히카리에",
+    "ja-Hira": "しぶやひかりえ",
+    "zh-Hans": "涩谷Hikarie",
+    "zh-Hant": "澀谷Hikarie"
+  },
+  "東叡山寛永寺 圓珠院": {
+    "local": "東叡山寛永寺 圓珠院",
+    "en": "Kan'ei-ji Enju-in"
+  },
+  "Ao": {
+    "local": "Ao"
+  },
+  "神宮前五丁目児童遊園地": {
+    "local": "神宮前五丁目児童遊園地"
+  },
+  "Portofino": {
+    "local": "Portofino"
+  },
+  "旧海岸通り": {
+    "local": "旧海岸通り",
+    "en": "Kyu Kaigan-dori",
+    "es": "Calle Kyu Kaigan",
+    "ja": "旧海岸通り",
+    "ja-Hira": "きゅうかいがんどおり"
+  },
+  "宮益坂": {
+    "local": "宮益坂",
+    "en": "Miyamasu-zaka Street",
+    "ja": "宮益坂",
+    "ja-Hira": "みやますざか",
+    "ja-Latn": "Miyamasu-zaka"
+  },
+  "旧大山街道": {
+    "local": "旧大山街道",
+    "en": "Old Daxian Street",
+    "ja": "旧大山街道",
+    "ja-Latn": "Kyū Ōyama Kaidō"
+  },
+  "願生寺": {
+    "local": "願生寺",
+    "nonlatin": "願生寺"
+  },
+  "清水坂": {
+    "local": "清水坂",
+    "nonlatin": "清水坂",
+    "ja-Latn": "Shimizu Zaka",
+    "fr": "Pente Shimizu",
+    "en": "Shimizu Slope",
+    "ja-Hira": "しみずざか",
+    "latin": "Kiyomizu Slope",
+    "es": "Calle Shimizu"
+  },
+  "乃木坂陸橋": {
+    "local": "乃木坂陸橋",
+    "en": "Nogizaka Footbridge",
+    "es": "Puente peatonal Nogizaka",
+    "ja": "乃木坂陸橋",
+    "zh": "乃木坂陸橋",
+    "zh-Hans": "乃木坂陆桥",
+    "zh-Hant": "乃木阪陸橋"
+  },
+  "氷川の社公園": {
+    "local": "氷川の社公園",
+    "en": "Hikawa no sha Park",
+    "es": "Parque Hikawa no sha"
+  },
+  "乃木公園": {
+    "local": "乃木公園",
+    "ja": "乃木公園",
+    "en": "Nogi Park (Former General Nogi's Estate)"
+  },
+  "上中": {
+    "local": "上中",
+    "es": "Uechun",
+    "ja": "上中",
+    "ja-Hira": "うえちゅん",
+    "ja-Latn": "Uechun",
+    "en": "Uechun"
+  },
+  "五條天神社": {
+    "local": "五條天神社",
+    "en": "Gojo Tenjinsha Shrine",
+    "es": "Santuario Gojo Tenjinsha"
+  },
+  "花園稲荷神社": {
+    "local": "花園稲荷神社",
+    "en": "Hanazono Inari-jinja Shrine"
+  },
+  "猿楽神社(猿楽塚古墳)": {
+    "local": "猿楽神社(猿楽塚古墳)",
+    "en": "Sarugaku Shrine"
+  },
+  "旧山手通り": {
+    "local": "旧山手通り",
+    "en": "Kyuyamate-dori",
+    "es": "Calle Kyuyamate",
+    "ja": "旧山手通り",
+    "ja_rm": "Kyū Yamate Dōri"
+  },
+  "恵比寿通り": {
+    "local": "恵比寿通り",
+    "en": "Ebisu-dori Street",
+    "fr": "Rue Ebisu",
+    "ja-Hira": "えびすどおり",
+    "ja-Latn": "Ebisu-dōri"
+  },
+  "閻魔坂": {
+    "local": "閻魔坂"
+  },
+  "六本木通り(六本木六丁目)": {
+    "local": "六本木通り(六本木六丁目)",
+    "en": "Roppongi-dori",
+    "ja_rm": "Roppongi Dōri",
+    "es": "Calle Roppongi"
+  },
+  "芋洗坂": {
+    "local": "芋洗坂"
+  },
+  "恵比寿南二公園": {
+    "local": "恵比寿南二公園"
+  },
+  "第一京浜": {
+    "local": "第一京浜",
+    "en": "Daiichi Keihin",
+    "es": "Daiichi Keihin",
+    "etymology:wikidata": "Q1197661",
+    "fr": "Route 1 du Keihin",
+    "ja": "第一京浜",
+    "ja-Hira": "だいいちけいひん",
+    "ja-Latn": "Daiichi Keihin",
+    "zh": "第一京濱",
+    "ja_rm": "Daiichi Keihin",
+    "zh-Hans": "第一京滨",
+    "zh-Hant": "第一京濱"
+  },
+  "伊皿子坂": {
+    "local": "伊皿子坂",
+    "en": "Isarago-Zaka Ave."
+  },
+  "ロハス通り": {
+    "local": "ロハス通り",
+    "en": "LOHAS Street",
+    "es": "Calle Rohasu"
+  },
+  "芝浦運河通り": {
+    "local": "芝浦運河通り",
+    "en": "Shibaura Unga-dori",
+    "es": "Calle Shibaura Unga"
+  },
+  "LOG ROAD DAIKANYAMA": {
+    "local": "LOG ROAD DAIKANYAMA",
+    "zh": "Log Road代官山",
+    "en": "Log Road Daikanyama",
+    "ja": "ログロード代官山",
+    "zh-Hans": "Log Road代官山",
+    "zh-Hant": "Log Road代官山"
+  },
+  "代官山坂": {
+    "local": "代官山坂"
+  },
+  "渋谷駅東口地下自転車駐輪場": {
+    "local": "渋谷駅東口地下自転車駐輪場"
+  },
+  "宇田川通り": {
+    "local": "宇田川通り",
+    "en": "Udagawa-dori Street",
+    "ja": "宇田川通り",
+    "ja-Hira": "うだがわどおり",
+    "ja-Latn": "Bunkamura‑dōri"
+  },
+  "公徳公園": {
+    "local": "公徳公園"
+  },
+  "渋谷区立代官山公園": {
+    "local": "渋谷区立代官山公園",
+    "ja": "渋谷区立代官山公園",
+    "ja-Hira": "しぶやくりつだいかんやまこうえん"
+  },
+  "不忍通り": {
+    "local": "不忍通り",
+    "en": "Shinobazu Street",
+    "es": "Calle Shinobazu",
+    "fr": "Rue Shinobazu",
+    "ja": "不忍通り",
+    "ja-Hira": "しのばずどおり",
+    "ja-Latn": "Shinobazu-dōri"
+  },
+  "メトロ通り": {
+    "local": "メトロ通り",
+    "ja": "メトロ通り",
+    "ja-Hira": "めとろどおり",
+    "ja-Latn": "Metoro dōri"
+  },
+  "フランス坂": {
+    "local": "フランス坂"
+  },
+  "弁天橋": {
+    "local": "弁天橋",
+    "nonlatin": "弁天橋",
+    "en": "Benten Bridge",
+    "es": "Puente Benten",
+    "ja": "弁天橋",
+    "ja-Hira": "ばんてんばし",
+    "ja-Latn": "Benten-bashi",
+    "ko": "벤텐교",
+    "ru": "мост Бентенбаси"
+  },
+  "パンダ橋": {
+    "local": "パンダ橋",
+    "en": "Panda Bridge",
+    "es": "Puente Panda",
+    "ja": "パンダ橋",
+    "ja-Latn": "Panda-bashi"
+  },
+  "上野出口": {
+    "local": "上野出口"
+  },
+  "公園通り": {
+    "local": "公園通り",
+    "en": "Koen-dori Pkwy.",
+    "ja": "公園通り",
+    "it": "VIA PARCO",
+    "fr": "Rue du Parc",
+    "ja-Hira": "こうえんどりう",
+    "ja-Latn": "Kōen-dōri",
+    "es": "Hoppy-dori"
+  },
+  "蓮観察ゾーン": {
+    "local": "蓮観察ゾーン",
+    "en": "Lotus observation zone",
+    "es": "Zona de observación de loto"
+  },
+  "バードハウス": {
+    "local": "バードハウス",
+    "en": "Bird House",
+    "es": "Casa de los pájaros"
+  },
+  "ペリカンと鵜科": {
+    "local": "ペリカンと鵜科",
+    "en": "Pelicans & Cormorants",
+    "es": "Pelícanos y cormoranes",
+    "ja": "ペリカンとウ科",
+    "ja-Hira": "ペリカンとうぞく",
+    "ja_rm": "Rerikan to Uzoku",
+    "ru": "Пеликаны и баклановые"
+  },
+  "氷川みかん公園": {
+    "local": "氷川みかん公園"
+  },
+  "本殿": {
+    "local": "本殿",
+    "nonlatin": "本殿",
+    "ja": "本殿",
+    "ja-Latn": "Honden",
+    "ja-Hira": "ほんでん",
+    "fr": "Sanctuaire principal",
+    "en": "Main Shrine",
+    "latin": "Fushimi Inari Taisha",
+    "es": "Santuario principal",
+    "it": "Sala principale",
+    "zh": "本殿",
+    "zh-Hans": "本殿",
+    "zh-Hant": "本殿"
+  },
+  "渋谷出口": {
+    "local": "渋谷出口",
+    "en": "Shibuya Exit",
+    "ja": "渋谷出口",
+    "ja-Hira": "しぶやでぐち",
+    "es": "Salida Shibuya"
+  },
+  "高樹町通り": {
+    "local": "高樹町通り",
+    "en": "Kotto Dori street"
+  },
+  "菊水通り": {
+    "local": "菊水通り",
+    "en": "Kikusui-dori",
+    "es": "Calle Kikusui"
+  },
+  "渋谷公会堂": {
+    "local": "渋谷公会堂",
+    "en": "LINE CUBE SHIBUYA"
+  },
+  "合流点遊び場": {
+    "local": "合流点遊び場"
+  },
+  "SL D51 231": {
+    "local": "SL D51 231"
+  },
+  "ラムダ・ロケット用ランチャ": {
+    "local": "ラムダ・ロケット用ランチャ"
+  },
+  "生長の家 赤坂 いのちの樹林": {
+    "local": "生長の家 赤坂 いのちの樹林"
+  },
+  "首都高速中央環状線": {
+    "local": "首都高速中央環状線",
+    "en": "Central Circular Route",
+    "es": "Anillo circular C2",
+    "ja": "首都高速中央環状線",
+    "ru": "Центральная кольцевая дорога",
+    "ko": "수도고속 중앙환상선",
+    "fr": "Boucle centrale de l'autoroute métropolitaine",
+    "ja-Hira": "しゅとこうそくちゅうおうかんじょうせん",
+    "ja-Latn": "Shutokōsoku Chūō Kanjō sen"
+  },
+  "南参道": {
+    "local": "南参道",
+    "en": "Minami Path",
+    "es": "Sendero Sur",
+    "fr": "Approche Sud",
+    "ja-Hira": "みなみさどお",
+    "ja-Latn": "Minami-sandō"
+  },
+  "乃木神社": {
+    "local": "乃木神社",
+    "en": "Nogi Shrine",
+    "es": "Santuario Nogi",
+    "ja": "乃木神社",
+    "zh": "乃木神社",
+    "zh-Hans": "乃木神社",
+    "zh-Hant": "乃木神社"
+  },
+  "渋谷Parco": {
+    "local": "渋谷Parco",
+    "en": "Shibuya Parco",
+    "es": "Shibuya Parco",
+    "fr": "Shibuya Parco",
+    "ja": "渋谷Parco",
+    "ja-Hira": "しぶやぱるこ",
+    "ja-Latn": "Shibuya Paruko",
+    "ko": "시부야 파르코"
+  },
+  "上野御徒町中央通り": {
+    "local": "上野御徒町中央通り",
+    "en": "Ueno Okachimachi Central Street",
+    "es": "Avenida Ueno Okachimachi",
+    "ja": "上野御徒町中央通り"
+  },
+  "明治神宮": {
+    "local": "明治神宮",
+    "en": "Meiji Jingu Main Shrine",
+    "es": "Santuario Meiji",
+    "fr": "Sanctuaire Meiji",
+    "it": "Meiji Jingu",
+    "ja": "明治神宮",
+    "ja-Hira": "めいじじんぐう",
+    "ja-Latn": "Meiji Jingū",
+    "ko": "메이지 신궁",
+    "ru": "Храм Мэйдзи",
+    "zh": "明治神宮",
+    "zh-Hans": "明治神宫",
+    "zh-Hant": "明治神宮"
+  },
+  "アメ横通り": {
+    "local": "アメ横通り",
+    "en": "Ameyoko Street",
+    "es": "Calle Ameyoko",
+    "fr": "Rue Ameyoko",
+    "ja": "アメ横通り",
+    "ja-Hira": "あめよこどおり",
+    "ja-Latn": "Ameyoko-dōri",
+    "ko": "아메요코도리"
+  },
+  "閑二橋": {
+    "local": "閑二橋"
+  },
+  "こもれびの小径": {
+    "local": "こもれびの小径"
+  },
+  "水と氷の回廊": {
+    "local": "水と氷の回廊",
+    "en": "Ice house"
+  },
+  "子供動物園すてっぷ": {
+    "local": "子供動物園すてっぷ",
+    "zh": "儿童动物园",
+    "en": "Children's Zoo STEP",
+    "es": "Children's Zoo STEP",
+    "zh-Hans": "儿童动物园",
+    "zh-Hant": "兒童動物園"
+  },
+  "ふたば牧場": {
+    "local": "ふたば牧場",
+    "en": "Futaba Ranch"
+  },
+  "豐榮稲荷神社": {
+    "local": "豐榮稲荷神社",
+    "en": "Toyosaka Inari"
+  },
+  "徳大寺": {
+    "local": "徳大寺",
+    "en": "Tokudai-ji",
+    "fr": "Temple Tokudai",
+    "ja-Hira": "とくだいじ",
+    "ja-Latn": "Tokudai-ji"
+  },
+  "原宿駅竹下口": {
+    "local": "原宿駅竹下口",
+    "en": "Takeshita Exit of Harajuku Sta.",
+    "ja": "原宿駅竹下口",
+    "es": "Harajuku",
+    "it": "Harajuku (uscita Takeshita)"
+  },
+  "原宿駅臨時口（明治神宮口）": {
+    "local": "原宿駅臨時口（明治神宮口）",
+    "en": "Harajuku station temporary entrance (Meiji Jingu Exit)",
+    "es": "Harajuku"
+  },
+  "AMEYOKO PLAZA中央通路": {
+    "local": "AMEYOKO PLAZA中央通路",
+    "en": "Ameyoko Plaza central corridor",
+    "es": "Pasillo central de Ameyoko Plaza",
+    "ja": "AMEYOKO PLAZA中央通路"
+  },
+  "ぼたん苑": {
+    "local": "ぼたん苑",
+    "en": "Peony Garden",
+    "es": "Jardín Peonía",
+    "ja": "ぼたん苑"
+  },
+  "芝浦中央公園(B面)": {
+    "local": "芝浦中央公園(B面)"
+  },
+  "六本木ヒルズ": {
+    "local": "六本木ヒルズ",
+    "zh": "六本木新城",
+    "en": "Roppongi Hills",
+    "ja": "六本木ヒルズ",
+    "de": "Roppongi Hills",
+    "es": "Roppongi Hills",
+    "fr": "Roppongi Hills",
+    "it": "Roppongi Hills",
+    "ja-Latn": "Roppongi Hiruzu",
+    "ko": "롯본기 힐스",
+    "zh-Hans": "六本木新城",
+    "zh-Hant": "六本木新城"
+  },
+  "東京ミッドタウン": {
+    "local": "東京ミッドタウン",
+    "zh": "東京中城",
+    "en": "Tokyo Midtown",
+    "es": "Tokyo Midtown",
+    "fr": "Tokyo Midtown",
+    "ja-Hira": "とうきょうミッドタウン",
+    "ja-Latn": "Tōkyō-middotaun",
+    "ko": "도쿄 미드타운",
+    "ja": "東京ミッドタウン",
+    "zh-Hans": "东京中城",
+    "zh-Hant": "東京中城"
+  },
+  "フォンテーヌ通り": {
+    "local": "フォンテーヌ通り",
+    "en": "Fontenu Street",
+    "es": "Calle Fontenu"
+  },
+  "金王橋広場": {
+    "local": "金王橋広場"
+  },
+  "稲荷橋広場": {
+    "local": "稲荷橋広場"
+  },
+  "菅刈公園": {
+    "local": "菅刈公園",
+    "en": "Sugekari Park",
+    "ja": "菅刈公園",
+    "ja_rm": "Sugekari Kōen"
+  },
+  "檜町公園": {
+    "local": "檜町公園",
+    "en": "Hinokicho Park",
+    "es": "Parque Hinokicho",
+    "fr": "Parc Hinokichō",
+    "ja": "檜町公園",
+    "ja-Hira": "ひのきちょうこうえん",
+    "ja-Latn": "Hinokichō-kōen",
+    "ko": "히노기초 공원",
+    "zh": "檜町公園",
+    "zh-Hans": "桧町公园",
+    "zh-Hant": "檜町公園"
+  },
+  "言問通り": {
+    "local": "言問通り",
+    "en": "Kototoi-dori Avenue",
+    "es": "Calle Kototoi",
+    "fr": "Rue Kototoi",
+    "ja": "言問通り",
+    "ja-Hira": "ことといどおり",
+    "ja-Latn": "Kototoi-dōri",
+    "etymology:wikidata": "Q11630974",
+    "ko": "코토토이도리"
+  },
+  "1 & 2": {
+    "local": "1 & 2"
+  },
+  "3 & 4": {
+    "local": "3 & 4"
+  },
+  "上野駅": {
+    "local": "上野駅",
+    "en": "Ueno Station",
+    "ja": "上野駅",
+    "es": "Estación Ueno",
+    "ko": "우에노역"
+  },
+  "JR線への道": {
+    "local": "JR線への道",
+    "en": "JR Line Passage",
+    "es": "Pasaje JR Line",
+    "ja": "JR線への道"
+  },
+  "B2F": {
+    "local": "B2F"
+  },
+  "B4F": {
+    "local": "B4F"
+  },
+  "B3F": {
+    "local": "B3F"
+  },
+  "Interchange between Hazomon and Fukutoshin lines": {
+    "local": "Interchange between Hazomon and Fukutoshin lines"
+  },
+  "Interchanging footway": {
+    "local": "Interchanging footway",
+    "en": "Interchanging footway",
+    "es": "Pasillo de intercambio"
+  },
+  "恵比寿スカイウォーク": {
+    "local": "恵比寿スカイウォーク",
+    "en": "Ebisu Sky Walk",
+    "es": "Ebisu Sky Walk"
+  },
+  "フィンガーアベニュー": {
+    "local": "フィンガーアベニュー",
+    "en": "Finger Avenue"
+  },
+  "サンドイッチロード": {
+    "local": "サンドイッチロード",
+    "en": "Sandwich Rd.",
+    "es": "Calle de los Sándwiches",
+    "fr": "Route des Sandwichs",
+    "ja-Latn": "Sandoitchi rōdo"
+  },
+  "Atré": {
+    "local": "Atré",
+    "ja": "アトレ"
+  },
+  "Roppongi dori": {
+    "local": "Roppongi dori",
+    "en": "Roppongi-dori",
+    "es": "Calle Roppongi",
+    "fr": "Rue Roppongi",
+    "ja": "六本木通り",
+    "ja-Hira": "ろっぽんぎどおり",
+    "ja-Latn": "Roppongi-dōri"
+  },
+  "車坂通り": {
+    "local": "車坂通り"
+  },
+  "宋雲院": {
+    "local": "宋雲院"
+  },
+  "JR上野駅;不忍口": {
+    "local": "JR上野駅;不忍口"
+  },
+  "Ueno underground bypass": {
+    "local": "Ueno underground bypass"
+  },
+  "上野地下バイパス": {
+    "local": "上野地下バイパス",
+    "en": "Ueno underground bypass",
+    "es": "Baipás subterráneo de Ueno",
+    "ja": "上野地下バイパス"
+  },
+  "TRUNK": {
+    "local": "TRUNK"
+  },
+  "市三坂": {
+    "local": "市三坂",
+    "en": "Ichimi-zaka Street"
+  },
+  "芝浦中央公園": {
+    "local": "芝浦中央公園",
+    "en": "Shibaura Chuo Park",
+    "es": "Parque Shibaura Chuo"
+  },
+  "芝浦中央公園(A面)": {
+    "local": "芝浦中央公園(A面)"
+  },
+  "ネッコ坂": {
+    "local": "ネッコ坂"
+  },
+  "渋谷入口": {
+    "local": "渋谷入口",
+    "en": "Shibuya Entrance",
+    "es": "Entrada Shibuya"
+  },
+  "内記坂": {
+    "local": "内記坂"
+  },
+  "夕やけ坂": {
+    "local": "夕やけ坂"
+  },
+  "新富士坂": {
+    "local": "新富士坂"
+  },
+  "蛇崩川": {
+    "local": "蛇崩川",
+    "en": "Jakuzure River",
+    "ja": "蛇崩川",
+    "ja-Hira": "じゃくずれがわ",
+    "ja_rm": "Jakuzure-gawa"
+  },
+  "蛇崩川暗渠": {
+    "local": "蛇崩川暗渠"
+  },
+  "赤坂通り／乃木坂": {
+    "local": "赤坂通り／乃木坂",
+    "zh": "赤坂通",
+    "en": "Akasaka-dori",
+    "es": "Calle Akasaka",
+    "fr": "Rue Akasaka",
+    "ja": "赤坂通り",
+    "ja-Hira": "あかさかどうり",
+    "ja-Latn": "Akasaka-dōri",
+    "ko": "아카사카도리",
+    "zh-Hans": "赤坂通",
+    "zh-Hant": "赤阪通"
+  },
+  "渋谷リバーストリート": {
+    "local": "渋谷リバーストリート"
+  },
+  "ローズガーデン": {
+    "local": "ローズガーデン"
+  },
+  "JR乗り換え": {
+    "local": "JR乗り換え",
+    "en": "JR Transferting",
+    "es": "Transferencia JR"
+  },
+  "両大師橋": {
+    "local": "両大師橋",
+    "en": "Ryodaishi Bridge",
+    "es": "Puente Ryodaishi",
+    "ja": "両大師橋",
+    "ko": "료다이시바시"
+  },
+  "アトレ": {
+    "local": "アトレ",
+    "en": "Atré",
+    "es": "Atré",
+    "ja": "アトレ"
+  },
+  "高輪ゲートウェイ": {
+    "local": "高輪ゲートウェイ",
+    "zh": "高轮Gateway",
+    "en": "Takanawa Gateway",
+    "fr": "Takanawa Gateway",
+    "it": "Takanawa Gateway",
+    "ja": "高輪ゲートウェイ",
+    "ko": "다카나와게이트웨이",
+    "th": "ทาคานาวะ เกตเวย์",
+    "zh-Hans": "高轮Gateway",
+    "zh-Hant": "高輪Gateway",
+    "es": "Takanawa Gateway"
+  },
+  "SAKURAストリート": {
+    "local": "SAKURAストリート"
+  },
+  "JR原宿駅": {
+    "local": "JR原宿駅"
+  },
+  "表参道の石灯籠": {
+    "local": "表参道の石灯籠",
+    "en": "Stone Lanterns on Omotesando",
+    "ja": "表参道の石灯籠",
+    "ja-Latn": "Omotesandō no ishidōrō"
+  },
+  "原宿駅": {
+    "local": "原宿駅",
+    "ja": "原宿駅",
+    "en": "Harajuku Station",
+    "es": "Harajuku",
+    "fr": "Gare de Harajuku",
+    "ja-Hira": "はらじゅくえき",
+    "ja-Latn": "Harajuku-eki"
+  },
+  "渋谷区特別区道870号線": {
+    "local": "渋谷区特別区道870号線"
+  },
+  "渋谷駅西口歩道橋": {
+    "local": "渋谷駅西口歩道橋"
+  },
+  "しぶにしデッキ": {
+    "local": "しぶにしデッキ",
+    "en": "Shibuya Deck",
+    "ja": "しぶにしデッキ"
+  },
+  "渋⾕フクラス接続デッキ": {
+    "local": "渋⾕フクラス接続デッキ",
+    "en": "Shibuya Fukuras Connection Deck"
+  },
+  "希望通り": {
+    "local": "希望通り",
+    "ja": "希望通り",
+    "ja-Hira": "きぼうどおり",
+    "ja-Latn": "Kibō dōri"
+  },
+  "parameter": {
+    "local": "parameter"
+  },
+  "神宮前第2歩道橋": {
+    "local": "神宮前第2歩道橋"
+  },
+  "皀樹橋": {
+    "local": "皀樹橋",
+    "ja": "皀樹橋"
+  },
+  "モーツァルト通り": {
+    "local": "モーツァルト通り"
+  },
+  "渋谷区特別区道893号線（補助18号線）": {
+    "local": "渋谷区特別区道893号線（補助18号線）"
+  },
+  "氷川の杜公園": {
+    "local": "氷川の杜公園"
+  },
+  "JR 渋谷駅": {
+    "local": "JR 渋谷駅",
+    "en": "JR Shibuya Station",
+    "ja": "JR 渋谷駅"
+  },
+  "恵比寿駅西口タクシー乗り場": {
+    "local": "恵比寿駅西口タクシー乗り場"
+  },
+  "連絡通路": {
+    "local": "連絡通路"
+  },
+  "オルガン坂(勤労福祉会館前)": {
+    "local": "オルガン坂(勤労福祉会館前)",
+    "en": "Organ-zaka",
+    "es": "Organ-zaka",
+    "fr": "Pente Organ",
+    "ja-Hira": "オルガンざか",
+    "ja-Latn": "Orugan-zaka"
+  },
+  "公園通り(勤労福祉会館前)": {
+    "local": "公園通り(勤労福祉会館前)",
+    "en": "Shibuya Pkwy.",
+    "it": "VIA PARCO"
+  },
+  "日本の動物": {
+    "local": "日本の動物",
+    "zh": "日本的动物",
+    "en": "Japanese Animals",
+    "zh-Hans": "日本的动物",
+    "zh-Hant": "日本的動物"
+  },
+  "YOYOGI Park 都立代々木公園": {
+    "local": "YOYOGI Park 都立代々木公園"
+  },
+  "TAKANAWA GATEWAY CITY": {
+    "local": "TAKANAWA GATEWAY CITY",
+    "zh": "高轮枢纽城",
+    "en": "TAKANAWA GATEWAY CITY",
+    "ja": "高輪ゲートウェイシティ",
+    "ja-Hira": "たかなわげーとうぇいしてぃ",
+    "zh-Hans": "高轮枢纽城",
+    "zh-Hant": "高輪樞紐城"
+  },
+  "青山通り(進路変更禁止)": {
+    "local": "青山通り(進路変更禁止)",
+    "en": "Aoyama-dori",
+    "es": "Calle Aoyama",
+    "ja": "青山通り"
+  },
+  "恩賜上野動物園": {
+    "local": "恩賜上野動物園",
+    "zh": "上野动物园",
+    "en": "Ueno Zoological Gardens",
+    "es": "Zoológico Imperial de Ueno",
+    "fr": "Zoo de Ueno",
+    "ja-Hira": "おんしうえのどうぶつえん",
+    "ja-Latn": "Onshi-Ueno-dōbutsuen",
+    "ko": "우에노 동물원",
+    "ru": "Высочайше пожалованный зоосад Уэно",
+    "ja": "恩賜上野動物園",
+    "zh-Hans": "上野动物园",
+    "zh-Hant": "上野動物園"
+  },
+  "恩賜上野動物園（東園）": {
+    "local": "恩賜上野動物園（東園）",
+    "en": "Ueno Zoological Gardens (East Garden)",
+    "es": "Zoológico Imperial de Ueno (Jardín Este)",
+    "fr": "Zoo d'Onshi-Ueno (Jardin Est)",
+    "ja": "恩賜上野動物園（東園）",
+    "ja-Hira": "おんしうえのどうぶつえん（ひがしえん）",
+    "ja-Latn": "Onshi Ueno Dōbutsuen (Higashien)",
+    "ko": "우에노 동물원 (동원)",
+    "ru": "Высочайше пожалованный зоосад Уэно (Восточный сад)"
+  },
+  "恩賜上野動物園（西園）": {
+    "local": "恩賜上野動物園（西園）",
+    "en": "Ueno Zoological Gardens (West Garden)",
+    "es": "Zoológico Imperial de Ueno (Jardín Oeste)",
+    "fr": "Zoo d'Onshi-Ueno (Jardin Ouest)",
+    "ja": "恩賜上野動物園（西園）",
+    "ja-Hira": "おんしうえのどうぶつえん（にしえん）",
+    "ja-Latn": "Onshi Ueno Dōbutsuen (Nishien)",
+    "ko": "우에노 동물원 (서원)",
+    "ru": "Высочайше пожалованный зоосад Уэно (Западный сад)"
+  },
+  "輪王寺": {
+    "local": "輪王寺",
+    "en": "Rinnoji Temple"
+  },
+  "上野公園": {
+    "local": "上野公園",
+    "zh": "上野恩赐公园",
+    "en": "Ueno Park",
+    "ja": "上野公園",
+    "fr": "Parc de Ueno",
+    "id": "Taman Ueno",
+    "ja-Hira": "うえのこうえん",
+    "ja-Latn": "Ueno-kōen",
+    "de": "Ueno Kaisergeschenkpark",
+    "es": "Gran Parque Imperial Ueno",
+    "fa": "پارک اوئنو",
+    "he": "פארק אואנו",
+    "it": "Parco di Ueno",
+    "ko": "우에노공원",
+    "pt": "Parque Ueno",
+    "th": "สวนอูเอโนะ",
+    "tr": "Ueno Parkı",
+    "uk": "Парк Уено",
+    "vi": "Công viên Ueno",
+    "zh-Hans": "上野恩赐公园",
+    "zh-Hant": "上野恩賜公園"
+  },
+  "日出橋": {
+    "local": "日出橋",
+    "ja": "日出橋"
+  },
+  "東急プラザ原宿": {
+    "local": "東急プラザ原宿",
+    "en": "Tokyu Plaza Harajuku",
+    "fr": "Tokyū Plaza Harajuku",
+    "ja-Hira": "とうきゅう プラザ はらじゅく",
+    "ja-Latn": "Tokyū Plaza Harajuku"
+  },
+  "新並木橋": {
+    "local": "新並木橋"
+  },
+  "徒歩橋": {
+    "local": "徒歩橋"
+  },
+  "八幡橋": {
+    "local": "八幡橋",
+    "en": "Hachiman Bridge",
+    "ja-Hira": "はちまんばし",
+    "ja-Latn": "Hachiman Bashi",
+    "ja": "八幡橋"
+  },
+  "表参道駅;A1出入口": {
+    "local": "表参道駅;A1出入口"
+  },
+  "エレベーター32;2階": {
+    "local": "エレベーター32;2階"
+  },
+  "のんべい横丁": {
+    "local": "のんべい横丁",
+    "en": "Drunkard’s Alley",
+    "ja-Latn": "Nonbei Yokochō"
+  },
+  "BINGO モディ": {
+    "local": "BINGO モディ",
+    "en": "BINGO Shibuya MODI"
+  },
+  "補助第332号線": {
+    "local": "補助第332号線"
+  },
+  "鶯谷緑地": {
+    "local": "鶯谷緑地"
+  },
+  "大学18号館・マクレイ記念館": {
+    "local": "大学18号館・マクレイ記念館",
+    "en": "Maclay Memorial Hall",
+    "ja": "大学18号館・マクレイ記念館"
+  },
+  "根本中堂": {
+    "local": "根本中堂",
+    "nonlatin": "根本中堂",
+    "en": "Konponchū-dō",
+    "latin": "Konponchudo",
+    "ja-Hira": "こんぽんちゅうどう",
+    "ja-Latn": "Konponchū-dō"
+  },
+  "セブン-イレブン": {
+    "local": "セブン-イレブン",
+    "ja": "セブン-イレブン",
+    "nonlatin": "セブン-イレブン",
+    "ja-Latn": "Sebun-Irebun",
+    "ja-Hira": "せぶん-いれぶん",
+    "ko": "세븐일레븐",
+    "en": "7-Eleven",
+    "latin": "7-Eleven",
+    "zh": "7-Eleven",
+    "ja_rm": "Sebun Irebun",
+    "fr": "7-Eleven",
+    "es": "7-Eleven",
+    "it": "7-Eleven",
+    "zh-Hans": "7-Eleven",
+    "zh-Hant": "7-Eleven"
+  },
+  "WES表参道ビル": {
+    "local": "WES表参道ビル"
+  },
+  "表参道駅;A2出入口": {
+    "local": "表参道駅;A2出入口"
+  },
+  "アップルストア 表参道": {
+    "local": "アップルストア 表参道"
+  },
+  "伊藤病院": {
+    "local": "伊藤病院",
+    "en": "Ito Hospital",
+    "es": "Hospital Ito"
+  },
+  "補助第18号線": {
+    "local": "補助第18号線"
+  },
+  "Tokyo Plaza Harajuku 5F": {
+    "local": "Tokyo Plaza Harajuku 5F"
+  },
+  "Tokyo Plaza Harajuku 6F": {
+    "local": "Tokyo Plaza Harajuku 6F"
+  },
+  "Tokyo Plaza Harajuku 7F": {
+    "local": "Tokyo Plaza Harajuku 7F"
+  },
+  "中目黒一丁目児童遊園": {
+    "local": "中目黒一丁目児童遊園"
+  },
+  "原町公園": {
+    "local": "原町公園"
+  },
+  "渋谷駅新南口": {
+    "local": "渋谷駅新南口"
+  },
+  "護国院": {
+    "local": "護国院",
+    "en": "Gokokuin",
+    "es": "Gokoku-in",
+    "fr": "Gokoku-in",
+    "ja-Hira": "ごこくいん",
+    "ja-Latn": "Gokoku-in"
+  },
+  "西口地下歩道": {
+    "local": "西口地下歩道",
+    "en": "West Side Underground Walkway",
+    "ja": "西口地下歩道"
+  },
+  "水無橋": {
+    "local": "水無橋"
+  },
+  "SHIBUYA CAST. GARDEN": {
+    "local": "SHIBUYA CAST. GARDEN"
+  },
+  "渋谷警察署": {
+    "local": "渋谷警察署",
+    "en": "Shibuya Police Station",
+    "es": "Estación de policía Shibuya"
+  },
+  "TOUCH TO GO": {
+    "local": "TOUCH TO GO"
+  },
+  "渋谷マークシティ駐車場": {
+    "local": "渋谷マークシティ駐車場"
+  },
+  "STATION WORK": {
+    "local": "STATION WORK"
+  },
+  "氷川つるかめ公園": {
+    "local": "氷川つるかめ公園"
+  },
+  "THE LINKPILLAR 1 NORTH;1階": {
+    "local": "THE LINKPILLAR 1 NORTH;1階"
+  },
+  "THE LINKPILLAR 1 NORTH": {
+    "local": "THE LINKPILLAR 1 NORTH",
+    "ja": "THE LINKPILLAR 1 NORTH"
+  },
+  "THE LINKPILLAR 1 NORTH;2階": {
+    "local": "THE LINKPILLAR 1 NORTH;2階"
+  },
+  "Eki Park": {
+    "local": "Eki Park"
+  },
+  "代々木公園": {
+    "local": "代々木公園",
+    "zh": "代代木公園",
+    "en": "Yoyogi Park",
+    "es": "Parque Yoyogi",
+    "it": "Parco Yoyogi",
+    "fr": "Parc Yoyogi",
+    "ja": "代々木公園",
+    "ja-Hira": "よよぎこうえん",
+    "ja-Latn": "Yoyogi-kōen",
+    "ko": "요요기 공원",
+    "ru": "Парк Ёёги",
+    "zh-Hans": "代代木公园",
+    "zh-Hant": "代代木公園"
+  },
+  "下丹町ガード (猿楽)": {
+    "local": "下丹町ガード (猿楽)",
+    "en": "Shitancho Guardrail (Shitanmachi Tunnel)"
+  },
+  "男子トイレ": {
+    "local": "男子トイレ"
+  },
+  "女子トイレ": {
+    "local": "女子トイレ"
+  },
+  "多機能トイレ": {
+    "local": "多機能トイレ"
+  },
+  "港区立南青山三丁目第二緑地": {
+    "local": "港区立南青山三丁目第二緑地",
+    "en": "Minato City Minami-aoyama 3-chome Dai 2 Green Space",
+    "ja-Hira": "みなとくりつあおやまさんちょうめだいにりょくち"
+  },
+  "JR原宿駅;2番線": {
+    "local": "JR原宿駅;2番線"
+  },
+  "NewDays": {
+    "local": "NewDays",
+    "ja": "ニューデイズ",
+    "it": "New Days",
+    "en": "NewDays"
+  },
+  "JR原宿駅;1番線": {
+    "local": "JR原宿駅;1番線"
+  },
+  "門神社": {
+    "local": "門神社"
+  },
+  "京王 渋谷駅;2番線": {
+    "local": "京王 渋谷駅;2番線"
+  },
+  "京王 渋谷駅;1番線(乗車可)": {
+    "local": "京王 渋谷駅;1番線(乗車可)"
+  },
+  "京王 渋谷駅;1番線(降車専用)": {
+    "local": "京王 渋谷駅;1番線(降車専用)"
+  },
+  "JR渋谷駅;1番線": {
+    "local": "JR渋谷駅;1番線"
+  },
+  "JR渋谷駅;2番線": {
+    "local": "JR渋谷駅;2番線"
+  },
+  "JR渋谷駅": {
+    "local": "JR渋谷駅"
+  },
+  "JR渋谷駅;3番線": {
+    "local": "JR渋谷駅;3番線"
+  },
+  "JR渋谷駅;4番線": {
+    "local": "JR渋谷駅;4番線"
+  },
+  "赤坂通り;乃木坂": {
+    "local": "赤坂通り;乃木坂",
+    "zh": "赤坂通",
+    "en": "Akasaka-dori",
+    "es": "Calle Akasaka",
+    "fr": "Rue Akasaka",
+    "ja": "赤坂通り",
+    "ja-Hira": "あかさかどうり",
+    "ja-Latn": "Akasaka-dōri",
+    "ko": "아카사카도리",
+    "zh-Hans": "赤坂通",
+    "zh-Hant": "赤阪通"
+  },
+  "渋谷ストリーム": {
+    "local": "渋谷ストリーム",
+    "en": "Shibuya Stream",
+    "ja": "渋谷ストリーム",
+    "ko": "시부야 스트림"
+  },
+  "渋谷サクラステージ": {
+    "local": "渋谷サクラステージ"
+  },
+  "トロッコ嵯峨": {
+    "local": "トロッコ嵯峨",
+    "zh": "小火車嵯峨車站",
+    "ja": "トロッコ嵯峨駅",
+    "nonlatin": "トロッコ嵯峨",
+    "uk": "Торокко-Саґа",
+    "nl": "Torokko Saga station",
+    "ko": "도롯코사가",
+    "fr": "Torokko Saga",
+    "en": "Torokko Saga",
+    "eo": "Stacio Torokko-Saga",
+    "latin": "Torokko Saga",
+    "zh-Hans": "小火车嵯峨车站",
+    "zh-Hant": "小火車嵯峨車站"
+  },
+  "嵐山": {
+    "local": "嵐山",
+    "nonlatin": "嵐山",
+    "ja-Latn": "Arashiyama",
+    "ja-Hira": "あらしやま",
+    "ko": "아라시야마",
+    "fr": "Arashiyama (Hankyu)",
+    "en": "Arashiyama",
+    "latin": "Arashiyama",
+    "ja": "嵐山",
+    "uk": "Арашіяма",
+    "ur": "اراشییاما اسٹیشن (ہانکیو)",
+    "nl": "station Arashiyama (Hankyu)",
+    "de": "Bahnhof Arashiyama",
+    "it": "Arashiyama",
+    "eo": "Stacio Arashiyama",
+    "zh": "嵐山車站",
+    "zh-Hans": "岚山车站",
+    "zh-Hant": "嵐山車站"
+  },
+  "嵯峨鳥居本": {
+    "local": "嵯峨鳥居本",
+    "nonlatin": "嵯峨鳥居本",
+    "en": "Saga Toriimoto Preserved Street",
+    "latin": "Saga Toriimoto Preserved Street"
+  },
+  "ジオラマ京都JAPAN": {
+    "local": "ジオラマ京都JAPAN",
+    "zh": "立体模型·京都·日本",
+    "ja": "ジオラマ・京都・JAPAN",
+    "nonlatin": "ジオラマ京都",
+    "en": "Diorama Kyoto Japan",
+    "zh-Hans": "立体模型·京都·日本",
+    "zh-Hant": "立體模型·京都·日本"
+  },
+  "Sagano Romantic Train": {
+    "local": "Sagano Romantic Train",
+    "zh": "嵯峨野觀光鐵道",
+    "ja": "嵯峨野観光鉄道",
+    "ru": "Туристическая железная дорога Сагано",
+    "ko": "사가노 관광철도",
+    "de": "Sagano Kankō Tetsudō",
+    "it": "Ferrovia panoramica di Sagano",
+    "fr": "Sagano Scenic Railway",
+    "en": "Sagano Scenic Railway",
+    "latin": "Sagano Romantic Train",
+    "zh-Hans": "嵯峨野观光铁道",
+    "zh-Hant": "嵯峨野觀光鐵道"
+  },
+  "渡月橋": {
+    "local": "渡月橋",
+    "ja": "渡月橋",
+    "nonlatin": "渡月橋",
+    "ja-Latn": "Togetsu-kyō",
+    "ja-Hira": "とげつきょ",
+    "ca": "Togetsu-kyō",
+    "nl": "Togetsu-kyō",
+    "ko": "도게쓰교",
+    "de": "Togetsu Brücke",
+    "it": "Ponte Togetsukyō",
+    "fr": "Pont Togetsu",
+    "en": "Togetsu Bridge",
+    "cs": "Togecukjó",
+    "latin": "Togetsu Bridge",
+    "zh": "渡月橋",
+    "zh-Hans": "渡月桥",
+    "zh-Hant": "渡月橋"
+  },
+  "キモノフォレスト": {
+    "local": "キモノフォレスト",
+    "nonlatin": "キモノフォレスト",
+    "fr": "Fôret de Kimano",
+    "en": "Kimono Forest",
+    "latin": "Kimono Forest"
+  },
+  "嵯峨公園": {
+    "local": "嵯峨公園",
+    "nonlatin": "嵯峨公園"
+  },
+  "嵯峨天竜寺団地公園": {
+    "local": "嵯峨天竜寺団地公園",
+    "nonlatin": "嵯峨天竜寺団地公園"
+  },
+  "嵐山西一川公園": {
+    "local": "嵐山西一川公園",
+    "ja": "嵐山西一川公園",
+    "nonlatin": "嵐山西一川公園"
+  },
+  "昇竜苑": {
+    "local": "昇竜苑",
+    "nonlatin": "昇竜苑",
+    "en": "Shoryuen",
+    "latin": "Shoryuen"
+  },
+  "化野念仏寺": {
+    "local": "化野念仏寺",
+    "ja": "化野念仏寺",
+    "nonlatin": "化野念仏寺",
+    "id": "Wihara Adashino Nenbutsu-ji",
+    "nl": "Adashino Nenbutsu-ji",
+    "fr": "Adashino Nenbutsu-ji",
+    "en": "Adashino-Nenbutsudera Temple",
+    "hu": "Adasino Nenbucudzsi",
+    "latin": "Adashino-Nenbutsudera Temple"
+  },
+  "祇王寺": {
+    "local": "祇王寺",
+    "ja": "祇王寺",
+    "nonlatin": "祇王寺",
+    "ja-Latn": "Giō-ji",
+    "ja-Hira": "ぎおうじ",
+    "ru": "Гио-дзи",
+    "sv": "Giō-ji",
+    "fr": "Temple Giō",
+    "en": "Giō Temple",
+    "latin": "Giō Temple",
+    "zh": "祇王寺",
+    "zh-Hans": "祇王寺",
+    "zh-Hant": "祇王寺"
+  },
+  "滝口寺": {
+    "local": "滝口寺",
+    "zh": "瀧口寺",
+    "ja": "滝口寺",
+    "nonlatin": "滝口寺",
+    "id": "Wihara Takiguchi-dera",
+    "ja-Latn": "Takiguchi-dera",
+    "ja-Hira": "たきぐちでら",
+    "fr": "Temple Takiguchi",
+    "en": "Takiguchi Temple",
+    "latin": "Takiguchi Temple",
+    "zh-Hans": "泷口寺",
+    "zh-Hant": "瀧口寺"
+  },
+  "寛山美術館": {
+    "local": "寛山美術館",
+    "nonlatin": "寛山美術館",
+    "en": "KANZAN GALLERY",
+    "latin": "KANZAN GALLERY"
+  },
+  "二尊院": {
+    "local": "二尊院",
+    "ja": "二尊院",
+    "nonlatin": "二尊院",
+    "id": "Wihara Nison-in",
+    "az": "Nison-in",
+    "sv": "Nison-in",
+    "fr": "Nison-in",
+    "en": "Nison-in Temple",
+    "cs": "Nisonin",
+    "latin": "Nison-in Temple",
+    "zh": "二尊院",
+    "zh-Hans": "二尊院",
+    "zh-Hant": "二尊院"
+  },
+  "博物館さがの人形の家": {
+    "local": "博物館さがの人形の家",
+    "nonlatin": "博物館さがの人形の家",
+    "en": "Sagano Doll Museum",
+    "latin": "Sagano Doll Museum"
+  },
+  "壇林寺": {
+    "local": "壇林寺",
+    "ja": "壇林寺",
+    "nonlatin": "壇林寺",
+    "id": "Wihara Danrin-ji",
+    "nl": "Danrin-ji",
+    "fr": "Danrin-ji",
+    "en": "Danrinji Temple",
+    "latin": "Danrinji Temple"
+  },
+  "證安院": {
+    "local": "證安院",
+    "nonlatin": "證安院",
+    "en": "Shōan-in Temple",
+    "latin": "Shōan-in Temple"
+  },
+  "展示場": {
+    "local": "展示場",
+    "nonlatin": "展示場",
+    "ja-Latn": "Tenji-jō",
+    "ja-Hira": "てんじじょう",
+    "fr": "Salle d'exposition",
+    "en": "Gallery",
+    "latin": "Gallery"
+  },
+  "常寂光寺": {
+    "local": "常寂光寺",
+    "ja": "常寂光寺",
+    "nonlatin": "常寂光寺",
+    "id": "Wihara Jōjakkō-ji",
+    "ja-Latn": "Jōjakkō-ji",
+    "pl": "Jōjakkō-ji",
+    "ja-Hira": "じょうじゃっこうじ",
+    "fr": "Temple Jōjakkō",
+    "en": "Jōjakkō-ji",
+    "latin": "Jōjakkō-ji",
+    "zh": "常寂光寺",
+    "zh-Hans": "常寂光寺",
+    "zh-Hant": "常寂光寺"
+  },
+  "御髪神社": {
+    "local": "御髪神社",
+    "nonlatin": "御髪神社",
+    "en": "Mikami Jinja Shrine",
+    "latin": "Mikami Jinja Shrine"
+  },
+  "宝筐院": {
+    "local": "宝筐院",
+    "zh": "寶筐院",
+    "ja": "宝筐院",
+    "nonlatin": "宝筐院",
+    "id": "Wihara Hōkyō-in",
+    "fr": "Hōkyō-in",
+    "en": "Hokyoin Temple",
+    "latin": "Hokyoin Temple",
+    "zh-Hans": "宝筐院",
+    "zh-Hant": "寶筐院"
+  },
+  "慈眼堂": {
+    "local": "慈眼堂",
+    "nonlatin": "慈眼堂"
+  },
+  "落柿舎": {
+    "local": "落柿舎",
+    "nonlatin": "落柿舎",
+    "fr": "Rakushisha",
+    "en": "Rakushisha",
+    "latin": "Rakushisha"
+  },
+  "19世紀ホール": {
+    "local": "19世紀ホール",
+    "nonlatin": "19世紀ホール"
+  },
+  "京都嵐山オルゴール博物館": {
+    "local": "京都嵐山オルゴール博物館",
+    "nonlatin": "京都嵐山オルゴール博物館",
+    "en": "The Kyoto Arashiyama Orgel Museum",
+    "latin": "The Kyoto Arashiyama Orgel Museum"
+  },
+  "平成院": {
+    "local": "平成院",
+    "nonlatin": "平成院"
+  },
+  "UN MOMENT POOR SOI 矢田作十路記念館": {
+    "local": "UN MOMENT POOR SOI 矢田作十路記念館",
+    "nonlatin": "矢田作十路記念館",
+    "en": "Arashiyama Gyokurin The Yata sakujuro Memorial Museum",
+    "latin": "Arashiyama Gyokurin The Yata sakujuro Memorial Museum"
+  },
+  "開運毘沙門天": {
+    "local": "開運毘沙門天",
+    "nonlatin": "開運毘沙門天",
+    "en": "Vaisravana",
+    "latin": "Vaisravana"
+  },
+  "福田美術館": {
+    "local": "福田美術館",
+    "ja": "福田美術館",
+    "nonlatin": "福田美術館",
+    "ja-Latn": "Fukuda-bijutsukan",
+    "ja-Hira": "ふくだびじゅつかん",
+    "fr": "Musée d'art Fukuda",
+    "en": "Fukuda Art Museum",
+    "latin": "Fukuda Art Museum"
+  },
+  "寿寧院": {
+    "local": "寿寧院",
+    "ja": "寿寧院",
+    "nonlatin": "寿寧院",
+    "en": "Junei-in Temple",
+    "latin": "Junei-in Temple"
+  },
+  "妙智院": {
+    "local": "妙智院",
+    "ja": "妙智院",
+    "nonlatin": "妙智院",
+    "en": "Myochi-in Temple",
+    "latin": "Myochi-in Temple"
+  },
+  "車折神社 嵐山頓宮": {
+    "local": "車折神社 嵐山頓宮",
+    "nonlatin": "車折神社 嵐山頓宮",
+    "en": "Kurumazaki Shrine",
+    "latin": "Kurumazaki Shrine"
+  },
+  "櫟谷宗像神社社": {
+    "local": "櫟谷宗像神社社",
+    "ja": "櫟谷宗像神社",
+    "nonlatin": "櫟谷宗像神社社",
+    "id": "Kuil Ichitani Munakata",
+    "ja-Latn": "Ichitani Munakata jinja",
+    "ja-Hira": "いちたにむなかたじんじゃ",
+    "fr": "Sanctuaire Ichitani Munakata",
+    "en": "Ichitani Munakata Shrine",
+    "latin": "Ichitani Munakata Shrine"
+  },
+  "宗像神社": {
+    "local": "宗像神社",
+    "nonlatin": "宗像神社",
+    "en": "Munakata Shrine",
+    "latin": "Munakata Shrine",
+    "ja": "宗像神社",
+    "id": "Kuil Munakata",
+    "ja-Latn": "Munakata-jinja",
+    "ja-Hira": "むなかたじんじゃ",
+    "ru": "Мунаката-Дзиндзя",
+    "fr": "Sanctuaire de Munakata",
+    "zh": "宗像神社",
+    "zh-Hans": "宗像神社",
+    "zh-Hant": "宗像神社"
+  },
+  "電電宮": {
+    "local": "電電宮",
+    "ja": "電電宮",
+    "nonlatin": "電電宮",
+    "az": "Denden məbədi",
+    "en": "Denden-gū"
+  },
+  "電電塔": {
+    "local": "電電塔",
+    "nonlatin": "電電塔"
+  },
+  "法輪寺": {
+    "local": "法輪寺",
+    "ja": "法輪寺",
+    "nonlatin": "法輪寺",
+    "id": "Wihara Hōrin-ji",
+    "nl": "Hōrin-ji",
+    "fr": "Hōrin-ji",
+    "en": "Hōrin Temple",
+    "latin": "Hōrin Temple",
+    "tr": "Hōrin-ji",
+    "ja-Latn": "Hōrinji",
+    "ja-Hira": "ほうりんじ"
+  },
+  "櫟谷神社": {
+    "local": "櫟谷神社",
+    "nonlatin": "櫟谷神社",
+    "en": "Ichitani Shrine",
+    "latin": "Ichitani Shrine"
+  },
+  "風風の湯": {
+    "local": "風風の湯",
+    "nonlatin": "風風の湯",
+    "en": "Fufunoyu",
+    "ja-Hira": "ふふのゆ",
+    "latin": "Fufunoyu"
+  },
+  "末吉坂": {
+    "local": "末吉坂",
+    "nonlatin": "末吉坂",
+    "ja-Latn": "Sueyoshi-zaka",
+    "fr": "Pente Sueyoshi",
+    "en": "Sueyoshi slope",
+    "ja-Hira": "すえよしざか",
+    "latin": "Sueyoshi slope"
+  },
+  "竹林の道": {
+    "local": "竹林の道",
+    "nonlatin": "竹林の道",
+    "ja-Latn": "Chikurin-no-michi",
+    "fr": "Chemin forestier de bambous",
+    "en": "Bamboo Groves",
+    "latin": "Bamboo Groves"
+  },
+  "Bamboo Forest Walk": {
+    "local": "Bamboo Forest Walk",
+    "latin": "Bamboo Forest Walk"
+  },
+  "京都八幡木津自転車道線": {
+    "local": "京都八幡木津自転車道線",
+    "nonlatin": "京都八幡木津自転車道線",
+    "en": "Kyoto-Yawata-Kizu Cycle Path",
+    "latin": "Kyoto-Yawata-Kizu Cycle Path"
+  },
+  "嵐山高雄パークウェイ": {
+    "local": "嵐山高雄パークウェイ",
+    "nonlatin": "嵐山高雄パークウェイ",
+    "en": "Arashiyama Takao Parkway",
+    "latin": "Arashiyama Takao Parkway"
+  },
+  "二条停車場嵐山線": {
+    "local": "二条停車場嵐山線",
+    "ja": "二条停車場嵐山線",
+    "nonlatin": "二条停車場嵐山線",
+    "ja-Latn": "Nijō Teishajō Arashiyama-sen",
+    "ja-Hira": "にじょうていしゃじょうあらしやません",
+    "en": "Nijo Station Arashiyama Line",
+    "latin": "Nijo Station Arashiyama Line"
+  },
+  "清滝鳥居本線": {
+    "local": "清滝鳥居本線",
+    "ja": "清滝鳥居本線",
+    "nonlatin": "清滝鳥居本線",
+    "ja-Latn": "Kiyotaki Toriimoto-sen",
+    "ja-Hira": "きよたきとりいもとせん",
+    "fr": "Route principale Kiyotaki Torii",
+    "en": "Kiyotaki Toriimoto Line",
+    "latin": "Kiyotaki Toriimoto Line"
+  },
+  "宇多野嵐山山田線": {
+    "local": "宇多野嵐山山田線",
+    "ja": "宇多野嵐山山田線",
+    "nonlatin": "宇多野嵐山山田線",
+    "ja-Latn": "Utano Arashiyama Yamada-sen",
+    "ja-Hira": "うたのあらしやまやまだせん",
+    "en": "Utano Arashiyama Yamada Line",
+    "latin": "Utano Arashiyama Yamada Line",
+    "fr": "Route Utano-Arashiyama-Yamada"
+  },
+  "京都日吉美山線": {
+    "local": "京都日吉美山線",
+    "ja": "京都日吉美山線",
+    "nonlatin": "京都日吉美山線",
+    "ja-Latn": "Kyōto Hiyoshi Miyama-sen",
+    "ja-Hira": "きょうとひよしみやません",
+    "en": "Kyoto Hiyoshi Miyama Line",
+    "latin": "Kyoto Hiyoshi Miyama Line"
+  },
+  "丸太町通": {
+    "local": "丸太町通",
+    "ja": "丸太町通",
+    "nonlatin": "丸太町通",
+    "ja-Latn": "Marutamachi-dōri",
+    "ja-Hira": "まるたまちどおり",
+    "fr": "Rue Marutamachi",
+    "en": "Marutamachi Street",
+    "latin": "Marutamachi Street"
+  },
+  "中ノ島橋": {
+    "local": "中ノ島橋",
+    "nonlatin": "中ノ島橋",
+    "ja-Latn": "Nakanoshima-bashi",
+    "ja-Hira": "なかのしまばし",
+    "fr": "Pont de Nakanoshima",
+    "en": "Nakanoshima Bridge",
+    "latin": "Nakanoshima Bridge"
+  },
+  "上鳥羽公園": {
+    "local": "上鳥羽公園",
+    "nonlatin": "上鳥羽公園"
+  },
+  "祭祀遺構": {
+    "local": "祭祀遺構",
+    "nonlatin": "祭祀遺構"
+  },
+  "出町柳": {
+    "local": "出町柳",
+    "zh": "出町柳車站",
+    "ja": "出町柳",
+    "nonlatin": "出町柳",
+    "ja-Hira": "でまちやなぎ",
+    "ur": "دیماچی یاناگی اسٹیشن",
+    "nl": "station Demachiyanagi",
+    "tr": "Demachiyanagi İstasyonu",
+    "ko": "데마치야나기",
+    "de": "Bahnhof Demachiyanagi",
+    "it": "Stazione di Demachiyanagi",
+    "fr": "Demachiyanagi",
+    "en": "Demachiyanagi",
+    "eo": "Stacio Demachiyanagi",
+    "latin": "Demachiyanagi",
+    "ja-Latn": "Demachiyanagi",
+    "zh-Hans": "出町柳车站",
+    "zh-Hant": "出町柳車站"
+  },
+  "神宮丸太町": {
+    "local": "神宮丸太町",
+    "zh": "神宮丸太町站",
+    "ja": "神宮丸太町",
+    "nonlatin": "神宮丸太町",
+    "ja-Latn": "Jingū-Marutamachi",
+    "ja-Hira": "じんぐうまるたまち",
+    "ur": "جینگو-ماروٹاماچی اسٹیشن",
+    "nl": "station Jingu-Marutamachi",
+    "tr": "Jingū-Marutamachi İstasyonu",
+    "ko": "진구마루타마치",
+    "it": "stazione di Jingū-Marutamachi",
+    "fr": "Jingū-Marutamachi",
+    "en": "Jingu-marutamachi",
+    "eo": "Stacio Jingū-Marutamachi",
+    "latin": "Jingu-marutamachi",
+    "zh-Hans": "神宫丸太町站",
+    "zh-Hant": "神宮丸太町站"
+  },
+  "三条": {
+    "local": "三条",
+    "zh": "三條站 (京都府)",
+    "ja": "三条",
+    "nonlatin": "三条",
+    "ja-Latn": "Sanjō",
+    "ur": "سانجو اسٹیشن (کیوٹو)",
+    "nl": "station Sanjo",
+    "tr": "Sanjo İstasyonu",
+    "ko": "산조",
+    "it": "Stazione di Sanjo",
+    "fr": "Sanjō",
+    "en": "Sanjo",
+    "eo": "Stacio Sanjō",
+    "latin": "Sanjo",
+    "zh-Hans": "三条站 (京都府)",
+    "zh-Hant": "三條站 (京都府)"
+  },
+  "Sakura viewpoint": {
+    "local": "Sakura viewpoint",
+    "latin": "Sakura viewpoint"
+  },
+  "Turtle stepping stones": {
+    "local": "Turtle stepping stones",
+    "latin": "Turtle stepping stones"
+  },
+  "富小路広場": {
+    "local": "富小路広場",
+    "zh": "富小路广场",
+    "nonlatin": "富小路広場",
+    "zh-Hans": "富小路广场",
+    "zh-Hant": "富小路廣場"
+  },
+  "鴨川デルタ": {
+    "local": "鴨川デルタ",
+    "ja": "鴨川デルタ",
+    "nonlatin": "鴨川デルタ",
+    "en": "Kamo River Delta"
+  },
+  "鴨川公園": {
+    "local": "鴨川公園",
+    "nonlatin": "鴨川公園",
+    "ja-Latn": "Kamogawa-kōen",
+    "ja-Hira": "かもがわこうえん",
+    "fr": "Parc de la rivière Kamo",
+    "en": "Kamogawa Park",
+    "latin": "Kamogawa Park"
+  },
+  "自主管理公園": {
+    "local": "自主管理公園",
+    "nonlatin": "自主管理公園"
+  },
+  "平安神宮神苑": {
+    "local": "平安神宮神苑",
+    "ja": "平安神宮神苑",
+    "nonlatin": "平安神宮神苑",
+    "ja-Latn": "Heian-jingū shinen",
+    "sl": "Šinen",
+    "ja-Hira": "へいあん じんぐう しんえん",
+    "ca": "Shin'en",
+    "fr": "Jardin shinto du sanctuaire Heian",
+    "en": "Shin'en",
+    "latin": "Heian-jingū shinen"
+  },
+  "上海ラヂオ": {
+    "local": "上海ラヂオ",
+    "nonlatin": "上海ラヂオ"
+  },
+  "SAN PAOLO京都センター": {
+    "local": "SAN PAOLO京都センター",
+    "nonlatin": "京都センター"
+  },
+  "ブックオフ": {
+    "local": "ブックオフ",
+    "ja": "ブックオフ",
+    "nonlatin": "ブックオフ",
+    "en": "Book Off",
+    "latin": "Book Off",
+    "ja_rm": "Bukkuofu"
+  },
+  "守玄院": {
+    "local": "守玄院",
+    "nonlatin": "守玄院"
+  },
+  "一乗院": {
+    "local": "一乗院",
+    "nonlatin": "一乗院"
+  },
+  "実泉院": {
+    "local": "実泉院",
+    "nonlatin": "実泉院"
+  },
+  "佛陀寺": {
+    "local": "佛陀寺",
+    "nonlatin": "佛陀寺"
+  },
+  "本満寺": {
+    "local": "本満寺",
+    "ja": "本満寺",
+    "nonlatin": "本満寺",
+    "id": "Wihara Honman-ji",
+    "en": "Honman-ji Temple",
+    "tr": "Honman-ji"
+  },
+  "護浄院 (清荒神)": {
+    "local": "護浄院 (清荒神)",
+    "nonlatin": "護浄院 (清荒神)"
+  },
+  "日本基督教団 洛陽教会": {
+    "local": "日本基督教団 洛陽教会",
+    "nonlatin": "日本基督教団 洛陽教会"
+  },
+  "京都市歴史資料館": {
+    "local": "京都市歴史資料館",
+    "de": "Museum für Stadtgeschichte",
+    "ja": "京都市歴史資料館",
+    "nonlatin": "京都市歴史資料館",
+    "en": "Kyoto City Library of Historical Documents",
+    "latin": "Museum für Stadtgeschichte"
+  },
+  "行願寺": {
+    "local": "行願寺",
+    "ja": "第19番 霊麀山 行願寺(gyou gan ji)「革堂」",
+    "nonlatin": "行願寺",
+    "id": "Wihara Gyōgan-ji",
+    "tr": "Gyōgan-ji",
+    "de": "Gyōgan-ji",
+    "en": "Gyōgan-ji Temple",
+    "zh": "行願寺",
+    "zh-Hans": "行愿寺",
+    "zh-Hant": "行願寺"
+  },
+  "松本松栄堂": {
+    "local": "松本松栄堂",
+    "nonlatin": "松本松栄堂"
+  },
+  "京都府立鴨川公園": {
+    "local": "京都府立鴨川公園",
+    "nonlatin": "京都府立鴨川公園"
+  },
+  "鴨社資料館": {
+    "local": "鴨社資料館",
+    "nonlatin": "鴨社資料館"
+  },
+  "妙音辨財天": {
+    "local": "妙音辨財天",
+    "nonlatin": "妙音辨財天"
+  },
+  "聖ドミニコ会女子修道院": {
+    "local": "聖ドミニコ会女子修道院",
+    "nonlatin": "聖ドミニコ会女子修道院"
+  },
+  "北村美術館": {
+    "local": "北村美術館",
+    "ja": "北村美術館",
+    "nonlatin": "北村美術館",
+    "en": "Kitamura Museum",
+    "tr": "Kitamura Müzesi"
+  },
+  "常林寺": {
+    "local": "常林寺",
+    "ja": "常林寺 (京都市)",
+    "nonlatin": "常林寺",
+    "id": "Wihara Jōrin-ji",
+    "en": "Jorin-ji"
+  },
+  "長徳寺": {
+    "local": "長徳寺",
+    "nonlatin": "長徳寺",
+    "en": "Choutokuji Temple",
+    "ja": "長徳寺"
+  },
+  "四君子苑": {
+    "local": "四君子苑",
+    "nonlatin": "四君子苑"
+  },
+  "幸福の科学": {
+    "local": "幸福の科学",
+    "nonlatin": "幸福の科学"
+  },
+  "瑞泉寺": {
+    "local": "瑞泉寺",
+    "nonlatin": "瑞泉寺",
+    "en": "Zeisenji Temple",
+    "latin": "Zeisenji Temple"
+  },
+  "先斗町歌舞練場": {
+    "local": "先斗町歌舞練場",
+    "nonlatin": "先斗町歌舞練場"
+  },
+  "AMMON KYOTO": {
+    "local": "AMMON KYOTO",
+    "latin": "AMMON KYOTO"
+  },
+  "カトリック河原町教会": {
+    "local": "カトリック河原町教会",
+    "zh": "河原町教會",
+    "ja": "カトリック河原町教会",
+    "nonlatin": "カトリック河原町教会",
+    "id": "Katedral Kyoto",
+    "de": "Franz-Xavier-Kathedrale Kyoto",
+    "fr": "Cathédrale Catholique",
+    "en": "Kathredral of Saint Francis Xavier",
+    "es": "Catedral de San Francisco Javier",
+    "latin": "Kathredral of Saint Francis Xavier",
+    "zh-Hans": "河原町教会",
+    "zh-Hant": "河原町教會"
+  },
+  "nowaki": {
+    "local": "nowaki",
+    "latin": "nowaki"
+  },
+  "京都聖マリア協会": {
+    "local": "京都聖マリア協会",
+    "nonlatin": "京都聖マリア協会"
+  },
+  "ALC Gallery": {
+    "local": "ALC Gallery",
+    "latin": "ALC Gallery"
+  },
+  "善正寺": {
+    "local": "善正寺",
+    "nonlatin": "善正寺",
+    "ja": "善正寺"
+  },
+  "金光院": {
+    "local": "金光院",
+    "nonlatin": "金光院"
+  },
+  "西翁院": {
+    "local": "西翁院",
+    "ja": "西翁院",
+    "nonlatin": "西翁院",
+    "ja-Latn": "Saiō-in",
+    "ja-Hira": "さいおういん",
+    "fr": "Temple Saiō",
+    "en": "Saiō-in",
+    "latin": "Saiō-in"
+  },
+  "永運院": {
+    "local": "永運院",
+    "ja": "永運院",
+    "nonlatin": "永運院",
+    "ja-Latn": "Eiun-in",
+    "ja-Hira": "えいうんいん",
+    "fr": "Temple Eiun",
+    "en": "Eiun-in",
+    "latin": "Eiun-in"
+  },
+  "龍光院": {
+    "local": "龍光院",
+    "ja": "龍光院",
+    "nonlatin": "龍光院",
+    "en": "Ryukoin Temple",
+    "latin": "Ryuko-in temple",
+    "zh": "龍光院",
+    "ja-Latn": "Ryōkō-in",
+    "ja-Hira": "りょうこういん",
+    "fr": "Temple Ryōkō",
+    "zh-Hans": "龙光院",
+    "zh-Hant": "龍光院"
+  },
+  "御廟": {
+    "local": "御廟",
+    "nonlatin": "御廟"
+  },
+  "顕岑院": {
+    "local": "顕岑院",
+    "nonlatin": "顕岑院",
+    "ja-Latn": "Kenshin-in",
+    "ja-Hira": "けんしんいん",
+    "fr": "Temple Kenshi",
+    "en": "Kenshin Subtemple",
+    "latin": "Kenshin Subtemple"
+  },
+  "勢至院": {
+    "local": "勢至院",
+    "nonlatin": "勢至院",
+    "en": "Seishi-in Temple"
+  },
+  "常光院": {
+    "local": "常光院",
+    "ja": "常光院",
+    "nonlatin": "常光院",
+    "ja-Latn": "Jōkō-in",
+    "ja-Hira": "じょうこういん",
+    "fr": "Temple Jōkō",
+    "latin": "Jōkō-in",
+    "en": "Jōkō-in"
+  },
+  "蓮池院": {
+    "local": "蓮池院",
+    "nonlatin": "蓮池院"
+  },
+  "松樹院": {
+    "local": "松樹院",
+    "nonlatin": "松樹院"
+  },
+  "岡崎別院": {
+    "local": "岡崎別院",
+    "ja": "真宗大谷派岡崎別院",
+    "nonlatin": "岡崎別院",
+    "id": "Wihara Shinshū Ōtani-ha Okazaki Betsu-in",
+    "en": "Shinshū Ōtani-ha Okazaki Betsu-in Temple",
+    "tr": "Shinshu Otani Okulu Okazaki Şubesi"
+  },
+  "岡崎神社御旅所後": {
+    "local": "岡崎神社御旅所後",
+    "ja": "岡崎神社御旅所跡",
+    "nonlatin": "岡崎神社御旅所後"
+  },
+  "公安院": {
+    "local": "公安院",
+    "nonlatin": "公安院"
+  },
+  "栄摂院": {
+    "local": "栄摂院",
+    "nonlatin": "栄摂院"
+  },
+  "長安院": {
+    "local": "長安院",
+    "nonlatin": "長安院"
+  },
+  "西住院": {
+    "local": "西住院",
+    "nonlatin": "西住院"
+  },
+  "瑞泉院": {
+    "local": "瑞泉院",
+    "nonlatin": "瑞泉院"
+  },
+  "超覚院": {
+    "local": "超覚院",
+    "nonlatin": "超覚院"
+  },
+  "大豊神社": {
+    "local": "大豊神社",
+    "ja": "大豊神社",
+    "nonlatin": "大豊神社",
+    "id": "Kuil Ōtoyo",
+    "fr": "Sanctuaire Otoyo",
+    "en": "Otoyo Shrine",
+    "es": "Santuario Otoyo",
+    "latin": "Otoyo Shrine"
+  },
+  "東三本木通": {
+    "local": "東三本木通",
+    "ru": "Хибаси самбонги улица",
+    "ja": "東三本木通",
+    "nonlatin": "東三本木通",
+    "en": "Higashi Sambongi Dori",
+    "ja-Hira": "ひがしさんぼんぎどおり",
+    "latin": "Higashi Sambongi Dori"
+  },
+  "中町通": {
+    "local": "中町通",
+    "nonlatin": "中町通"
+  },
+  "出町桝形商店街": {
+    "local": "出町桝形商店街",
+    "nonlatin": "出町桝形商店街",
+    "en": "Demachi Masugata Shopping Street",
+    "latin": "Demachi Masugata Shopping Street"
+  },
+  "御霊図子通": {
+    "local": "御霊図子通",
+    "nonlatin": "御霊図子通"
+  },
+  "竹屋町通": {
+    "local": "竹屋町通",
+    "nonlatin": "竹屋町通",
+    "ja": "竹屋町通",
+    "en": "Takeya machi dōri",
+    "latin": "Takeya machi dōri"
+  },
+  "春日北通": {
+    "local": "春日北通",
+    "ja": "春日北通",
+    "nonlatin": "春日北通",
+    "ja-Latn": "Kasugakita-dōri",
+    "en": "Kasugakita-dori",
+    "ja-Hira": "かすがきたどおり",
+    "latin": "Kasugakita-dori"
+  },
+  "仁王門通": {
+    "local": "仁王門通",
+    "ja": "仁王門通",
+    "nonlatin": "仁王門通",
+    "ja-Latn": "Niōmon-dōri",
+    "fr": "Rue de la porte Niō",
+    "en": "Niō Gate Street",
+    "ja-Hira": "におうもんどおり",
+    "latin": "Niō Gate Street"
+  },
+  "新烏丸通": {
+    "local": "新烏丸通",
+    "ja": "新烏丸通",
+    "nonlatin": "新烏丸通",
+    "ja-Hira": "しんからすまどおり"
+  },
+  "新堪木町通": {
+    "local": "新堪木町通",
+    "nonlatin": "新堪木町通"
+  },
+  "荒神口通": {
+    "local": "荒神口通",
+    "ja": "荒神口通",
+    "nonlatin": "荒神口通",
+    "ja-Latn": "Kōjinguchi-dōri",
+    "fr": "Rue Kōjinguchi",
+    "en": "Kōjinguchi Street",
+    "ja-Hira": "こうじんぐちどおり",
+    "latin": "Kōjinguchi Street"
+  },
+  "三本木通": {
+    "local": "三本木通",
+    "ru": "Самбонги улица",
+    "ja": "三本木通",
+    "nonlatin": "三本木通",
+    "ja-Latn": "Sambongi Dōri",
+    "en": "Sambongi Dori",
+    "ja-Hira": "さんぼんぎどおり",
+    "latin": "Sambongi Dori"
+  },
+  "土手町通": {
+    "local": "土手町通",
+    "ru": "Дотэмати улица",
+    "ja": "土手町通",
+    "nonlatin": "土手町通",
+    "ja-Latn": "Dotemachi dōri",
+    "en": "Dotemachi street",
+    "ja-Hira": "どてまちどおり",
+    "latin": "Dotemachi street"
+  },
+  "中筋通": {
+    "local": "中筋通",
+    "ja": "中筋通",
+    "nonlatin": "中筋通",
+    "ja-Latn": "Nakasuji-dōri",
+    "ja-Hira": "なかすじどおり",
+    "latin": "Nakasuji-dōri",
+    "en": "Nakasuji-dori"
+  },
+  "石薬師通": {
+    "local": "石薬師通",
+    "ja": "石薬師通",
+    "nonlatin": "石薬師通",
+    "ja-Hira": "いしやくしどおり"
+  },
+  "木屋町通": {
+    "local": "木屋町通",
+    "nonlatin": "木屋町通",
+    "ja-Latn": "Kiyamachiè-dōri",
+    "ja-Hira": "きやまちどおり",
+    "ru": "Киямати улица",
+    "ko": "키야마치도리",
+    "fr": "Rue Kiyamachi",
+    "en": "Kiyamachi Street",
+    "latin": "Kiyamachi Street",
+    "ja": "木屋町通"
+  },
+  "西三本木通": {
+    "local": "西三本木通",
+    "ru": "Ниси самбонги улица",
+    "ja": "西三本木通",
+    "nonlatin": "西三本木通",
+    "en": "Nishi-Sambongi Dori",
+    "ja-Hira": "にしさんぼんぎどおり",
+    "latin": "Nishi-Sambongi Dori"
+  },
+  "下鴨東通": {
+    "local": "下鴨東通",
+    "nonlatin": "下鴨東通"
+  },
+  "川端通": {
+    "local": "川端通",
+    "ja": "川端通",
+    "nonlatin": "川端通",
+    "ja-Latn": "Kawabata-Dori",
+    "fr": "Rue Kawabata",
+    "en": "Kawabata-Dori Avenue",
+    "ja-Hira": "かわばたどおり",
+    "latin": "Kawabata-Dori Avenue",
+    "sv": "Kawabata dōri"
+  },
+  "岡崎道": {
+    "local": "岡崎道",
+    "nonlatin": "岡崎道",
+    "en": "Okazaki-michi",
+    "latin": "Okazaki-michi",
+    "ja-Latn": "Okazaki-dōri",
+    "fr": "Rue Okazaki",
+    "ja-Hira": "おかざきどおり"
+  },
+  "今出川通": {
+    "local": "今出川通",
+    "ja": "今出川通",
+    "nonlatin": "今出川通",
+    "ja-Latn": "Imaidegawa-dōri",
+    "ja-Hira": "いまでがわどおり",
+    "fr": "Rue Imaidegawa",
+    "en": "Imaidegawa Street",
+    "latin": "Imaidegawa Street"
+  },
+  "河原町通": {
+    "local": "河原町通",
+    "ja": "河原町通",
+    "nonlatin": "河原町通",
+    "ja-Latn": "Kawaramachi dōri",
+    "ja-Hira": "かわらまちどおり",
+    "ru": "Каварамати проспект",
+    "ko": "카와라마치도리",
+    "fr": "Rue Kawaramachi",
+    "en": "Kawaramachi Street",
+    "latin": "Kawaramachi Street"
+  },
+  "極楽橋": {
+    "local": "極楽橋",
+    "nonlatin": "極楽橋",
+    "ja-Latn": "Gokurakubashi",
+    "fr": "Pont Gokuraku<",
+    "en": "Gokuraku Bridge",
+    "ja-Hira": "ごくらくばし",
+    "latin": "Gokuraku Bridge"
+  },
+  "間ノ町口": {
+    "local": "間ノ町口",
+    "ja": "間ノ町口",
+    "nonlatin": "間ノ町口"
+  },
+  "竹間公園": {
+    "local": "竹間公園",
+    "nonlatin": "竹間公園"
+  },
+  "こもれび書店": {
+    "local": "こもれび書店",
+    "nonlatin": "こもれび書店"
+  },
+  "厳島神社": {
+    "local": "厳島神社",
+    "zh": "嚴島神社",
+    "nonlatin": "厳島神社",
+    "ja": "厳島神社",
+    "id": "Kuil Itsukushima",
+    "ja-Latn": "Itsukushima-jinja",
+    "ja-Hira": "いつくしまじんじゃ",
+    "tr": "Itsukushima Tapınağı",
+    "ru": "Ицукусима-Дзиндзя",
+    "fr": "Sanctuaire Itsukushima",
+    "en": "Itsukushima Shrine",
+    "latin": "Itsukushima Shrine",
+    "ja_rm": "Itsukushima Jinja",
+    "zh-Hans": "严岛神社",
+    "zh-Hant": "嚴島神社"
+  },
+  "大丸ヴィラ": {
+    "local": "大丸ヴィラ",
+    "nonlatin": "大丸ヴィラ",
+    "en": "Daimaru Villa",
+    "latin": "Daimaru Villa"
+  },
+  "菅原院天満宮神社": {
+    "local": "菅原院天満宮神社",
+    "zh": "菅原院天滿宮神社",
+    "ja": "菅原院天満宮神社",
+    "nonlatin": "菅原院天満宮神社",
+    "id": "Kuil Sugawara-in Tenman-gû",
+    "ja-Hira": "すがわらいんてんまんぐうじんじゃ",
+    "tr": "Sugawara-in Tenman-gū",
+    "ru": "Сугавараин-Тэммангу-Дзиндзя",
+    "fr": "sanctuaire de Sugawara-in Tenman-gû",
+    "en": "Sugawarain Tenmangu Shrine",
+    "latin": "Sugawarain Tenmangu Shrine",
+    "zh-Hans": "菅原院天满宫神社",
+    "zh-Hant": "菅原院天滿宮神社"
+  },
+  "花山稲荷大明神": {
+    "local": "花山稲荷大明神",
+    "zh": "花山稻荷大明神",
+    "ja": "花山稲荷大明神",
+    "nonlatin": "花山稲荷大明神",
+    "ja-Hira": "はなやまいなりだいみょうじん",
+    "ru": "Ханаяма-Инари-Даймёдзин",
+    "en": "Hanayama Inari Daimyojin",
+    "latin": "Hanayama Inari Daimyojin",
+    "zh-Hans": "花山稻荷大明神",
+    "zh-Hant": "花山稻荷大明神"
+  },
+  "寺町通": {
+    "local": "寺町通",
+    "ar": "شارع تيراماتشي",
+    "ja": "寺町通",
+    "nonlatin": "寺町通",
+    "fa": "خیابان تراماچی",
+    "ja-Latn": "Teramachi dōri",
+    "ja-Hira": "てらまちどおり",
+    "nl": "Teramachi-dōri Street",
+    "tr": "Teramachi-dōri",
+    "ru": "Тэрамати улица",
+    "ko": "데라마치 거리",
+    "fr": "Rue Teramachi",
+    "en": "Teramachi street",
+    "latin": "Teramachi street",
+    "zh": "寺町通",
+    "zh-Hans": "寺町通",
+    "zh-Hant": "寺町通"
+  },
+  "富小路通": {
+    "local": "富小路通",
+    "ja": "富小路通",
+    "nonlatin": "富小路通",
+    "ja-Latn": "Tominokōji dōri",
+    "ja-Hira": "とみのこうじどおり",
+    "ru": "Томинокоудз улица",
+    "fr": "Rue Tominokōji",
+    "en": "Tominokoji Street",
+    "latin": "Tominokoji Street"
+  },
+  "堺町通": {
+    "local": "堺町通",
+    "ru": "Сакаимати улица",
+    "ja": "堺町通",
+    "nonlatin": "堺町通",
+    "ja-Latn": "Sakaimachi dōri",
+    "en": "Sakaimachi Street",
+    "ja-Hira": "さかいまちどおり",
+    "latin": "Sakaimachi Street",
+    "fr": "Rue Sakaimachi"
+  },
+  "御幸町通": {
+    "local": "御幸町通",
+    "ja": "御幸町通",
+    "nonlatin": "御幸町通",
+    "ja-Latn": "Gokomachi dōri",
+    "ja-Hira": "ごこまちどおり",
+    "ru": "Улица Гокомати",
+    "fr": "Rue Gokomachi",
+    "en": "Gokomachi Street",
+    "latin": "Gokomachi Street"
+  },
+  "麩屋町通": {
+    "local": "麩屋町通",
+    "ja": "麩屋町通",
+    "nonlatin": "麩屋町通",
+    "ja-Latn": "Fuyachō dōri",
+    "ja-Hira": "ふやちょうどおり",
+    "ru": "Фуятё улица",
+    "fr": "Rue Fuyachō",
+    "en": "Fuyacho street",
+    "latin": "Fuyacho street"
+  },
+  "間之町通": {
+    "local": "間之町通",
+    "ja": "間之町通",
+    "nonlatin": "間之町通",
+    "ja-Latn": "Ainomachi-dōri",
+    "ja-Hira": "あいのまちどおり",
+    "ru": "Айномати улица",
+    "fr": "Rue Ainomachi",
+    "en": "Ainomachi Street",
+    "latin": "Ainomachi Street"
+  },
+  "夷川通": {
+    "local": "夷川通",
+    "nonlatin": "夷川通",
+    "en": "Ebisugawa-dori",
+    "latin": "Ebisugawa-dori",
+    "ja": "夷川通"
+  },
+  "椹木町通": {
+    "local": "椹木町通",
+    "ja": "椹木町通",
+    "nonlatin": "椹木町通",
+    "en": "Sawaragicho-dori",
+    "ja-Hira": "さわらぎちょうどおり",
+    "latin": "Sawaragicho-dori"
+  },
+  "下切通し": {
+    "local": "下切通し",
+    "nonlatin": "下切通し"
+  },
+  "上切通し": {
+    "local": "上切通し",
+    "nonlatin": "上切通し"
+  },
+  "車屋町通": {
+    "local": "車屋町通",
+    "ru": "Курумая тё улица",
+    "ja": "車屋町通",
+    "nonlatin": "車屋町通",
+    "ja-Latn": "Kurumayachō dōri",
+    "en": "Kurumayacho Street",
+    "ja-Hira": "くるまやちょうどおり",
+    "latin": "Kurumayacho Street",
+    "fr": "Rue Kurumayachō"
+  },
+  "高倉通": {
+    "local": "高倉通",
+    "ja": "高倉通",
+    "nonlatin": "高倉通",
+    "ja-Latn": "Takakura-dōri",
+    "ja-Hira": "たかくらどおり",
+    "ru": "Такакура улица",
+    "fr": "Rue Takakura",
+    "en": "Takakura Street",
+    "latin": "Takakura Street"
+  },
+  "東洞院通": {
+    "local": "東洞院通",
+    "ja": "東洞院通",
+    "nonlatin": "東洞院通",
+    "ja-Latn": "Higashinotōin dōri",
+    "ja-Hira": "ひがしのとういんどおり",
+    "ru": "Хигасинотойн улица",
+    "fr": "Rue Higashinotōin",
+    "en": "Higashinotoin street",
+    "latin": "Higashinotoin street"
+  },
+  "両替町通": {
+    "local": "両替町通",
+    "ja": "両替町通",
+    "nonlatin": "両替町通",
+    "ja-Latn": "Ryōgaemachi dōri",
+    "ja-Hira": "りょうがえまちどおり",
+    "ru": "Рёгаэмати улица",
+    "fr": "Rue Ryōgaemachi",
+    "en": "Ryogaemachi street",
+    "latin": "Ryogaemachi street"
+  },
+  "柳馬場通": {
+    "local": "柳馬場通",
+    "ja": "柳馬場通",
+    "nonlatin": "柳馬場通",
+    "ja-Latn": "Yanaginobamba-dōri",
+    "ja-Hira": "やなぎのばんばどおり",
+    "ru": "Янагинобамба улица",
+    "fr": "Rue Yanaginobanba",
+    "en": "Yanaginobamba Street",
+    "latin": "Yanaginobamba Street"
+  },
+  "京都河原町": {
+    "local": "京都河原町",
+    "zh": "京都河原町站",
+    "ja": "京都河原町",
+    "nonlatin": "京都河原町",
+    "uk": "Кіото-Каварамачі",
+    "ja-Latn": "Kyoto-Kawaramachi",
+    "ja-Hira": "きょうと かわらまち",
+    "ur": "کیوٹو-کاوارا ماچی اسٹیشن",
+    "nl": "Kawaramachi Station",
+    "tr": "Kyoto-Kawaramachi İstasyonu",
+    "ko": "교토 카와라마치",
+    "de": "Kioto Kawaramachi",
+    "it": "stazione di Kawaramachi",
+    "fr": "Kawaramachi",
+    "en": "Kyoto Kawaramachi",
+    "eo": "Stacio Kawaramachi",
+    "latin": "Kyoto Kawaramachi",
+    "zh-Hans": "京都河原町站",
+    "zh-Hant": "京都河原町站"
+  },
+  "PRIVATE KimonoTea Ceremony by MAIKOYA Karasuma Shijo": {
+    "local": "PRIVATE KimonoTea Ceremony by MAIKOYA Karasuma Shijo",
+    "latin": "PRIVATE KimonoTea Ceremony by MAIKOYA Karasuma Shijo"
+  },
+  "KYOTO SAMURAI NINJA MUSEUM With Experience (Experience Floor of the Kyoto Samurai Ninja Museum)": {
+    "local": "KYOTO SAMURAI NINJA MUSEUM With Experience (Experience Floor of the Kyoto Samurai Ninja Museum)",
+    "latin": "KYOTO SAMURAI NINJA MUSEUM With Experience (Experience Floor of the Kyoto Samurai Ninja Museum)"
+  },
+  "先斗町公園": {
+    "local": "先斗町公園",
+    "nonlatin": "先斗町公園",
+    "en": "Ponto-chō kōen",
+    "latin": "Ponto-chō kōen"
+  },
+  "京都市下京図書館": {
+    "local": "京都市下京図書館",
+    "nonlatin": "京都市下京図書館"
+  },
+  "大垣書店": {
+    "local": "大垣書店",
+    "nonlatin": "大垣書店",
+    "ja": "大垣書店"
+  },
+  "ブックオフプラス": {
+    "local": "ブックオフプラス",
+    "ja": "ブックオフプラス",
+    "nonlatin": "ブックオフプラス",
+    "en": "Book Off Plus",
+    "latin": "Book Off Plus"
+  },
+  "信長書店 四条河原町店": {
+    "local": "信長書店 四条河原町店",
+    "nonlatin": "信長書店 四条河原町店"
+  },
+  "ブックファースト": {
+    "local": "ブックファースト",
+    "ja": "ブックファースト",
+    "nonlatin": "ブックファースト",
+    "en": "Book1st",
+    "latin": "Book1st"
+  },
+  "藤井大丸": {
+    "local": "藤井大丸",
+    "ja": "藤井大丸",
+    "nonlatin": "藤井大丸",
+    "en": "Fujii Daimaru",
+    "tr": "Fujii Daimaru",
+    "zh": "藤井大丸",
+    "zh-Hans": "藤井大丸",
+    "zh-Hant": "藤井大丸"
+  },
+  "髙島屋": {
+    "local": "髙島屋",
+    "zh": "高岛屋",
+    "ja": "髙島屋",
+    "nonlatin": "髙島屋",
+    "ja-Latn": "Takashimaya",
+    "ja-Hira": "たかしまや",
+    "ko": "다카시마야 교토점",
+    "fr": "Takashimaya",
+    "en": "Takashimaya",
+    "latin": "Takashimaya",
+    "zh-Hans": "高岛屋",
+    "zh-Hant": "高島屋"
+  },
+  "OPA": {
+    "local": "OPA",
+    "ja": "OPA",
+    "latin": "OPA"
+  },
+  "Major shopping area": {
+    "local": "Major shopping area",
+    "latin": "Major shopping area"
+  },
+  "菅大臣神社": {
+    "local": "菅大臣神社",
+    "ja": "菅大臣神社",
+    "nonlatin": "菅大臣神社",
+    "id": "Kuil Kan Daijin",
+    "tr": "Kandaijin-jinja",
+    "fr": "sanctuaire de Kan Daijin",
+    "en": "Kan Daijin Shrine",
+    "zh": "菅大臣神社",
+    "zh-Hans": "菅大臣神社",
+    "zh-Hant": "菅大臣神社"
+  },
+  "道祖神社": {
+    "local": "道祖神社",
+    "nonlatin": "道祖神社",
+    "ja": "道祖神社",
+    "id": "Kuil Dōso",
+    "tr": "Dōso-jinja",
+    "fr": "sanctuaire de Dōso",
+    "en": "Dōso Shrine",
+    "latin": "Dōso Shrine"
+  },
+  "繁昌宮": {
+    "local": "繁昌宮",
+    "nonlatin": "繁昌宮"
+  },
+  "平等寺": {
+    "local": "平等寺",
+    "ja": "因幡薬師",
+    "nonlatin": "平等寺",
+    "id": "Wihara Byōdō-ji",
+    "tr": "Byōdō-ji",
+    "en": "Byodoji",
+    "latin": "Byodoji",
+    "zh": "平等寺",
+    "zh-Hans": "平等寺",
+    "zh-Hant": "平等寺"
+  },
+  "日吉神社": {
+    "local": "日吉神社",
+    "nonlatin": "日吉神社"
+  },
+  "匂天神社": {
+    "local": "匂天神社",
+    "nonlatin": "匂天神社"
+  },
+  "三ツ森稲荷": {
+    "local": "三ツ森稲荷",
+    "nonlatin": "三ツ森稲荷"
+  },
+  "染殿地蔵院": {
+    "local": "染殿地蔵院",
+    "ja": "染殿地蔵院",
+    "nonlatin": "染殿地蔵院",
+    "ja-Latn": "Somedono Jizōin",
+    "ja-Hira": "そめどのじぞういん",
+    "es": "Templo Somedono Jizoin",
+    "latin": "Somedono Jizōin"
+  },
+  "冠者殿": {
+    "local": "冠者殿",
+    "nonlatin": "冠者殿"
+  },
+  "八坂神社御旅所": {
+    "local": "八坂神社御旅所",
+    "nonlatin": "八坂神社御旅所"
+  },
+  "常楽寺": {
+    "local": "常楽寺",
+    "ja": "常楽寺",
+    "nonlatin": "常楽寺",
+    "id": "Wihara Jōraku-ji",
+    "en": "Jorakuji",
+    "ja-Latn": "Jōrakuji"
+  },
+  "善長寺": {
+    "local": "善長寺",
+    "nonlatin": "善長寺"
+  },
+  "醒ヶ井地蔵尊": {
+    "local": "醒ヶ井地蔵尊",
+    "nonlatin": "醒ヶ井地蔵尊"
+  },
+  "春長寺": {
+    "local": "春長寺",
+    "zh": "春长寺",
+    "nonlatin": "春長寺",
+    "zh-Hans": "春长寺",
+    "zh-Hant": "春長寺"
+  },
+  "錦天満宮": {
+    "local": "錦天満宮",
+    "zh": "锦天满宫",
+    "ja": "錦天満宮",
+    "nonlatin": "錦天満宮",
+    "ja-Latn": "Nishiki Tenman-gū",
+    "ja-Hira": "にしきてんまんぐう",
+    "fr": "Sanctuaire Tenman de Nishiki",
+    "en": "Nishiki Tenman Shrine",
+    "latin": "Nishiki Tenman Shrine",
+    "zh-Hans": "锦天满宫",
+    "zh-Hant": "錦天滿宮"
+  },
+  "蛸薬師堂 永福寺": {
+    "local": "蛸薬師堂 永福寺",
+    "ja": "永福寺",
+    "nonlatin": "蛸薬師堂 永福寺",
+    "id": "Wihara Eifuku-ji",
+    "tr": "Eifuku-ji",
+    "fr": "eifuku-ji",
+    "en": "Eifuku-ji Temple"
+  },
+  "西光寺 寅薬師": {
+    "local": "西光寺 寅薬師",
+    "nonlatin": "西光寺 寅薬師"
+  },
+  "安養寺(傾蓮華寺)": {
+    "local": "安養寺(傾蓮華寺)",
+    "nonlatin": "安養寺(傾蓮華寺)",
+    "en": "Anyoji Temple (Sakarengeji Temple)",
+    "latin": "Anyoji Temple (Sakarengeji Temple)"
+  },
+  "赤門正覚寺": {
+    "local": "赤門正覚寺",
+    "nonlatin": "赤門正覚寺"
+  },
+  "京都サムライ忍者体験ミュージアム": {
+    "local": "京都サムライ忍者体験ミュージアム",
+    "nonlatin": "京都サムライ忍者体験ミュージアム",
+    "en": "Samurai and Ninja Museum",
+    "latin": "Samurai and Ninja Museum"
+  },
+  "Mustard Seed クリスチャン教会 - 京都": {
+    "local": "Mustard Seed クリスチャン教会 - 京都",
+    "nonlatin": "クリスチャン教会 - 京都",
+    "en": "Mustard Seed Christian Church - Kyoto",
+    "latin": "Mustard Seed Christian Church - Kyoto"
+  },
+  "Salvation Army Kyoto Corps": {
+    "local": "Salvation Army Kyoto Corps",
+    "ja": "救世軍 京都小隊",
+    "nl": "korpszaal",
+    "sv": "Frälsningsarmékår",
+    "en": "Salvation Army corps",
+    "eo": "korpuso de la Savarmeo",
+    "latin": "Salvation Army Kyoto Corps"
+  },
+  "西導院": {
+    "local": "西導院",
+    "nonlatin": "西導院"
+  },
+  "京都大神宮": {
+    "local": "京都大神宮",
+    "nonlatin": "京都大神宮",
+    "en": "Kyoto Daijingu Shrine",
+    "latin": "Kyoto Daijingu Shrine"
+  },
+  "勝円寺 无玄来苑": {
+    "local": "勝円寺 无玄来苑",
+    "nonlatin": "勝円寺 无玄来苑"
+  },
+  "勝圓寺": {
+    "local": "勝圓寺",
+    "nonlatin": "勝圓寺",
+    "en": "shoen-ji Temple",
+    "latin": "shoen-ji Temple"
+  },
+  "透玄寺": {
+    "local": "透玄寺",
+    "nonlatin": "透玄寺"
+  },
+  "浄教寺": {
+    "local": "浄教寺",
+    "nonlatin": "浄教寺"
+  },
+  "聖光寺": {
+    "local": "聖光寺",
+    "nonlatin": "聖光寺",
+    "en": "Shoko-ji Temple",
+    "latin": "Shoko-ji Temple"
+  },
+  "乗願寺": {
+    "local": "乗願寺",
+    "nonlatin": "乗願寺",
+    "ja": "乗願寺"
+  },
+  "空也寺": {
+    "local": "空也寺",
+    "nonlatin": "空也寺"
+  },
+  "蛸薬師通 (Takoyakushi-dori)": {
+    "local": "蛸薬師通 (Takoyakushi-dori)",
+    "nonlatin": "蛸薬師通"
+  },
+  "新京極通": {
+    "local": "新京極通",
+    "zh": "新京极通",
+    "ja": "新京極通",
+    "nonlatin": "新京極通",
+    "ja-Latn": "Shinkyōgoku-dōri",
+    "ja-Hira": "しんきょうごくどおり",
+    "nl": "Shinkyōgoku-dōri Street",
+    "ru": "Синкёгоку улица",
+    "fr": "Rue Shinkyōgoku",
+    "en": "Shinkyogoku street",
+    "latin": "Shinkyogoku street",
+    "zh-Hans": "新京极通",
+    "zh-Hant": "新京極通"
+  },
+  "花遊小路": {
+    "local": "花遊小路",
+    "nonlatin": "花遊小路"
+  },
+  "錦小路通": {
+    "local": "錦小路通",
+    "nonlatin": "錦小路通",
+    "ja-Latn": "Nishikikōji-dōri",
+    "fr": "Rue Nishikikōji",
+    "en": "Nishikikōji Street",
+    "ja-Hira": "にしきこうじどおり",
+    "latin": "Nishikikōji Street",
+    "ja": "錦小路通"
+  },
+  "柳小路": {
+    "local": "柳小路",
+    "ja": "柳小路",
+    "nonlatin": "柳小路",
+    "en": "Yanagikoji",
+    "latin": "Yanagikoji"
+  },
+  "真橋通": {
+    "local": "真橋通",
+    "nonlatin": "真橋通",
+    "ko": "신바시도리",
+    "en": "Shinbashi-dori St.",
+    "latin": "Shinbashi-dori St."
+  },
+  "十軒町橋通": {
+    "local": "十軒町橋通",
+    "nonlatin": "十軒町橋通"
+  },
+  "蛸薬師通": {
+    "local": "蛸薬師通",
+    "nonlatin": "蛸薬師通",
+    "en": "Takoyakushi-dori",
+    "latin": "Takoyakushi-dori"
+  },
+  "西木屋町通 (Nishi Kiyamachi-dori)": {
+    "local": "西木屋町通 (Nishi Kiyamachi-dori)",
+    "ru": "Ниси Киямати улица",
+    "ja": "西木屋町通",
+    "nonlatin": "西木屋町通",
+    "ja-Latn": "Nishi Kiyamachi dōri",
+    "en": "Nishi Kiyamachi Street",
+    "ja-Hira": "にしきやまちどおり",
+    "latin": "Nishi Kiyamachi Street"
+  },
+  "裏寺町通": {
+    "local": "裏寺町通",
+    "ja": "裏寺町通",
+    "nonlatin": "裏寺町通",
+    "ja-Latn": "Ura teramachi dōri",
+    "ja-Hira": "うらてらまちどおり",
+    "ru": "Уратэрамати улица",
+    "en": "Ura teramachi street",
+    "latin": "Ura teramachi street"
+  },
+  "松原通": {
+    "local": "松原通",
+    "ja": "松原通",
+    "nonlatin": "松原通",
+    "ja-Latn": "Matsubara-dōri",
+    "ja-Hira": "まつばらどおり",
+    "ko": "마츠바라도리",
+    "fr": "Rue Matsubara",
+    "en": "Matsubara Street",
+    "latin": "Matsubara Street"
+  },
+  "万寿寺通": {
+    "local": "万寿寺通",
+    "nonlatin": "万寿寺通",
+    "en": "Manjuji-dori",
+    "latin": "Manjuji-dori",
+    "ja": "万寿寺通",
+    "ja-Latn": "Manjuji dōri",
+    "ja-Hira": "まんじゅじどおり"
+  },
+  "龍馬通": {
+    "local": "龍馬通",
+    "nonlatin": "龍馬通",
+    "en": "Ryoma Street",
+    "latin": "Ryoma Street",
+    "ja": "龍馬通",
+    "ja-Latn": "Ryoma dōri",
+    "ja-Hira": "りょうまどおり"
+  },
+  "綾小路通": {
+    "local": "綾小路通",
+    "ja": "綾小路通",
+    "nonlatin": "綾小路通",
+    "ja-Latn": "Ayanokōji dōri",
+    "en": "Ayanokoji dori",
+    "ja-Hira": "あやのこうじどおり",
+    "latin": "Ayanokoji dori",
+    "fr": "Rue Ayanokōji"
+  },
+  "仏光寺通": {
+    "local": "仏光寺通",
+    "nonlatin": "仏光寺通",
+    "en": "Bukkouji-dori",
+    "latin": "Bukkouji-dori",
+    "ja": "仏光寺通",
+    "ja-Latn": "Bukkōji dōri",
+    "ja-Hira": "ぶっこうじどおり"
+  },
+  "室町通": {
+    "local": "室町通",
+    "ru": "Муромати улица",
+    "ja": "室町通",
+    "nonlatin": "室町通",
+    "ja-Latn": "Muromachi dōri",
+    "en": "Muromachi street",
+    "ja-Hira": "むろまちどおり",
+    "latin": "Muromachi street",
+    "fr": "Rue Muromachi"
+  },
+  "若宮通": {
+    "local": "若宮通",
+    "ja": "若宮通",
+    "nonlatin": "若宮通",
+    "ja-Latn": "Wakamiya dōri",
+    "ja-Hira": "わかみやどおり",
+    "ru": "Вакамия улица",
+    "fr": "Rue Wakamiya",
+    "en": "Wakamiya Street",
+    "latin": "Wakamiya Street"
+  },
+  "諏訪町通": {
+    "local": "諏訪町通",
+    "ja": "諏訪町通",
+    "nonlatin": "諏訪町通",
+    "ja-Latn": "Suwanchō dōri",
+    "ja-Hira": "すわんちょうどおり",
+    "ru": "Суван тё улица",
+    "fr": "Rue Suwanchō",
+    "en": "Suwancho street",
+    "latin": "Suwancho street"
+  },
+  "新町通": {
+    "local": "新町通",
+    "ja": "新町通",
+    "nonlatin": "新町通",
+    "ja-Latn": "Shinmachi dōri",
+    "ja-Hira": "しんまちどおり",
+    "ru": "Синмати улица",
+    "fr": "Rue Shinmachi",
+    "en": "Shinmachi street",
+    "latin": "Shinmachi street"
+  },
+  "六角通": {
+    "local": "六角通",
+    "nonlatin": "六角通",
+    "en": "Rokkaku Street",
+    "latin": "Rokkaku dōri",
+    "ja": "六角通",
+    "ja-Latn": "Rokkaku dōri",
+    "ja-Hira": "ろっかくどおり",
+    "fr": "Rue Rokkaku",
+    "es": "Rokkaku Calle"
+  },
+  "八之船入通": {
+    "local": "八之船入通",
+    "nonlatin": "八之船入通",
+    "en": "Hachinofuneiri-dori St.",
+    "latin": "Hachinofuneiri-dori St."
+  },
+  "不明門通": {
+    "local": "不明門通",
+    "ja": "不明門通",
+    "nonlatin": "不明門通",
+    "ja-Latn": "Akezu-dōri",
+    "ja-Hira": "あけずどおり",
+    "ru": "Акэдзу Дори улица",
+    "fr": "Rue Akezu",
+    "en": "Akezu dori street",
+    "latin": "Akezu dori street"
+  },
+  "南大黒橋通": {
+    "local": "南大黒橋通",
+    "ja": "南大黒橋通",
+    "nonlatin": "南大黒橋通",
+    "ja-Latn": "Minami daikokubashi dōri",
+    "en": "Minami daikokubashi street",
+    "ja-Hira": "みなみだいこくばしどおり",
+    "latin": "Minami daikokubashi street"
+  },
+  "姉小路通": {
+    "local": "姉小路通",
+    "ja": "姉小路通",
+    "nonlatin": "姉小路通",
+    "ja-Latn": "Aneyakōji dōri",
+    "ja-Hira": "あねやこうじどおり",
+    "fr": "Rue Aneyakōji",
+    "en": "Aneyakoji dori",
+    "latin": "Aneyakoji dori"
+  },
+  "三条通": {
+    "local": "三条通",
+    "ja": "三条通",
+    "nonlatin": "三条通",
+    "ja-Latn": "Sanjō-dōri",
+    "ja-Hira": "さんじょうどおり",
+    "en": "Sanjo Street",
+    "latin": "Sanjo Street",
+    "fr": "Rue Sanjō"
+  },
+  "高辻通": {
+    "local": "高辻通",
+    "ja": "高辻通",
+    "nonlatin": "高辻通",
+    "en": "Takatsujidōri",
+    "latin": "Takatsujidōri",
+    "ja-Latn": "Takatsuji-dōri",
+    "fr": "Rue Takatsuji",
+    "ja-Hira": "たかつじどおり"
+  },
+  "御池通": {
+    "local": "御池通",
+    "ja": "御池通",
+    "nonlatin": "御池通",
+    "ja-Latn": "Oike-dōri",
+    "fr": "Rue Oike",
+    "en": "Oike Street",
+    "ja-Hira": "おいけ とおる",
+    "latin": "Oike Street"
+  },
+  "四条通": {
+    "local": "四条通",
+    "ja": "四条通",
+    "nonlatin": "四条通",
+    "ja-Latn": "Shijo-dori",
+    "en": "Shijo Street",
+    "latin": "Shijo Street",
+    "ja-Hira": "しじょうどおり",
+    "ko": "시죠도리",
+    "fr": "Rue Shijō"
+  },
+  "石塀小路": {
+    "local": "石塀小路",
+    "nonlatin": "石塀小路",
+    "ja": "石塀小路",
+    "en": "Ishibei-koji",
+    "latin": "Ishibei-koji"
+  },
+  "寧寧之道": {
+    "local": "寧寧之道",
+    "nonlatin": "寧寧之道"
+  },
+  "一念坂": {
+    "local": "一念坂",
+    "nonlatin": "一念坂",
+    "en": "Ichinenzaka",
+    "latin": "Ichinen-zaka",
+    "ja-Latn": "Ichinen-zaka",
+    "ja-Hira": "いち ねんざか"
+  },
+  "円山公園": {
+    "local": "円山公園",
+    "zh": "圓山公園",
+    "ja": "円山公園",
+    "nonlatin": "円山公園",
+    "fa": "پارک مارویاما",
+    "id": "Taman Maruyama",
+    "ja-Latn": "Maruyama-kōen",
+    "sl": "park Marujama",
+    "ja-Hira": "まるやまこうえん",
+    "nl": "Maruyama Park",
+    "tr": "Maruyama Parkı",
+    "ko": "마루야마 공원",
+    "de": "Maruyama-Park (Kyōto)",
+    "it": "parco Maruyama",
+    "fr": "Parc Maruyama",
+    "en": "Maruyama Park",
+    "latin": "Maruyama Park",
+    "zh-Hans": "圆山公园",
+    "zh-Hant": "圓山公園"
+  },
+  "高台寺公園": {
+    "local": "高台寺公園",
+    "nonlatin": "高台寺公園",
+    "ja-Latn": "Kōdai-ji kōen",
+    "ja-Hira": "こうたいじ こうえん",
+    "fr": "Parc Kōdai-ji",
+    "en": "Kōdai-ji Park",
+    "latin": "Kōdai-ji Park"
+  },
+  "能舞台": {
+    "local": "能舞台",
+    "ja": "本願寺能舞台",
+    "nonlatin": "能舞台",
+    "ja-Latn": "Nō butai",
+    "ja-Hira": "のうぶたい",
+    "fr": "Scène Nō",
+    "en": "Noh Stage",
+    "latin": "Noh Stage"
+  },
+  "圓徳院": {
+    "local": "圓徳院",
+    "zh": "圓德院",
+    "vi": "Entoku-in",
+    "ja": "圓徳院",
+    "nonlatin": "圓徳院",
+    "en": "Entokuin",
+    "latin": "Entokuin",
+    "zh-Hans": "圆德院",
+    "zh-Hant": "圓德院"
+  },
+  "圓徳院北庭": {
+    "local": "圓徳院北庭",
+    "ja": "圓徳院北",
+    "nonlatin": "圓徳院北庭",
+    "ja-Latn": "Entoku-in Kitaniwa",
+    "en": "Entoku-in North Garden",
+    "latin": "Entoku-in North Garden"
+  },
+  "月眞院山門": {
+    "local": "月眞院山門",
+    "ja": "月眞院山門",
+    "nonlatin": "月眞院山門",
+    "en": "Gasshinin Sanmon",
+    "ja-Hira": "がっしんいんさんもん",
+    "latin": "Gasshinin Sanmon"
+  },
+  "高台寺掌美術館": {
+    "local": "高台寺掌美術館",
+    "ja": "高台寺掌美術館",
+    "nonlatin": "高台寺掌美術館",
+    "ja-Latn": "Kōdai-ji Shō bijutsukan",
+    "ja-Hira": "こうたいじ しょう びじゅつかん",
+    "it": "Sho Bijutsukan",
+    "fr": "Musée d'art Shō",
+    "en": "Kōdai-ji Shō Art Museum",
+    "latin": "Kōdai-ji Shō Art Museum"
+  },
+  "法観寺": {
+    "local": "法観寺",
+    "zh": "法觀寺",
+    "th": "เจดีย์ยาซากะ",
+    "ja": "法観寺",
+    "nonlatin": "法観寺",
+    "fa": "پاگودا یاساکا",
+    "id": "Wihara Hōkan-ji",
+    "ja-Latn": "Hōkan-ji",
+    "ja-Hira": "ほうかんじ",
+    "ca": "Pagoda de Yasaka",
+    "tr": "Hōkan-ji",
+    "ko": "야사카의 탑",
+    "de": "Yasaka-Pagode",
+    "fr": "Temple Hòkan",
+    "en": "Hōkan Temple",
+    "latin": "Hōkan Temple",
+    "zh-Hans": "法观寺",
+    "zh-Hant": "法觀寺"
+  },
+  "京都霊山護國神社": {
+    "local": "京都霊山護國神社",
+    "zh": "京都靈山護國神社",
+    "ja": "京都霊山護国神社",
+    "nonlatin": "京都霊山護國神社",
+    "fa": "معبد کیوتو ریوزن گوکوکو",
+    "id": "Kuil Gokoku Kyoto Ryozen",
+    "ja-Latn": "Kyōto Ryōzen Gokoku-jinja",
+    "ja-Hira": "きょうとりょうぜんごこくじんじゃ",
+    "ca": "Kyōto Ryōzen Gokoku-jinja",
+    "fr": "Sanctuaire Gokoku Ryōzen de Kyoto",
+    "en": "Kyoto Ryōzen-Gokoku Shrine",
+    "latin": "Kyoto Ryōzen-Gokoku Shrine",
+    "zh-Hans": "京都灵山护国神社",
+    "zh-Hant": "京都靈山護國神社"
+  },
+  "月眞院": {
+    "local": "月眞院",
+    "ja": "月眞院",
+    "nonlatin": "月眞院",
+    "ja-Latn": "Gasshin-in",
+    "ja-Hira": "がっしんいん",
+    "fr": "Gasshin-in",
+    "en": "Gasshin-in",
+    "latin": "Gasshin-in"
+  },
+  "本堂": {
+    "local": "本堂",
+    "nonlatin": "本堂",
+    "en": "Main Hall",
+    "latin": "Choraku-ji Hondo",
+    "fr": "Pavillon principal",
+    "ja-Hira": "ほんどう",
+    "ja-Latn": "Hon-dō"
+  },
+  "高台寺": {
+    "local": "高台寺",
+    "nonlatin": "高台寺",
+    "ja-Latn": "Kōdaiji",
+    "ja-Hira": "こうだいじ",
+    "fr": "Kōdai-ji",
+    "en": "Kōdai-ji",
+    "latin": "Kōdai-ji",
+    "hy": "Կոդայ ձի",
+    "id": "Wihara Kōdai-ji",
+    "gd": "Teampall Kodaiji",
+    "it": "Kōdai-ji",
+    "ta": "கோடெய் ஜீ",
+    "es": "Kōdai-ji",
+    "zh": "高台寺",
+    "vi": "Kōdai-ji",
+    "th": "โคไดจิ",
+    "ja": "高台寺",
+    "fa": "کودای-جی",
+    "nl": "Kōdai-ji",
+    "tr": "Kōdai-ji",
+    "ru": "Кодай-дзи",
+    "de": "Kodaiji Tempel",
+    "zh-Hans": "高台寺",
+    "zh-Hant": "高台寺"
+  },
+  "叡心庭": {
+    "local": "叡心庭",
+    "nonlatin": "叡心庭"
+  },
+  "幕末維新ミュージアム霊山歴史館": {
+    "local": "幕末維新ミュージアム霊山歴史館",
+    "ja": "霊山歴史館",
+    "nonlatin": "幕末維新ミュージアム霊山歴史館",
+    "tr": "Ryozen Tarih Müzesi",
+    "fr": "musée d'histoire de Ryozen",
+    "en": "Ryozen Museum of History",
+    "es": "Museo de Historia Ryozen",
+    "latin": "Ryozen Museum of History"
+  },
+  "霊山観音": {
+    "local": "霊山観音",
+    "ja": "霊山観音",
+    "nonlatin": "霊山観音",
+    "ja-Latn": "Ryōzen Kannon",
+    "ja-Hira": "りょうぜん かんのん",
+    "fr": "Ryōzen Kannon",
+    "en": "Ryōzen Kannon",
+    "latin": "Ryōzen Kannon",
+    "de": "Ryōsen-Kannon"
+  },
+  "宗林寺": {
+    "local": "宗林寺",
+    "ja": "雙林寺",
+    "nonlatin": "宗林寺",
+    "id": "Wihara Sōrin-ji",
+    "tr": "Sōrin-ji",
+    "en": "Sorin-ji Temple",
+    "latin": "Sorin-ji Temple"
+  },
+  "大谷祖廟": {
+    "local": "大谷祖廟",
+    "nonlatin": "大谷祖廟"
+  },
+  "西行庵": {
+    "local": "西行庵",
+    "nonlatin": "西行庵"
+  },
+  "岡林院": {
+    "local": "岡林院",
+    "nonlatin": "岡林院"
+  },
+  "Ninen zaka - sannen zaka": {
+    "local": "Ninen zaka - sannen zaka",
+    "ja": "Ninen zaka - sannen zaka",
+    "latin": "Ninen zaka - sannen zaka"
+  },
+  "ねねの小径": {
+    "local": "ねねの小径",
+    "nonlatin": "ねねの小径",
+    "en": "Nenenokomichi",
+    "latin": "Nenenokomichi"
+  },
+  "8番路地": {
+    "local": "8番路地",
+    "nonlatin": "8番路地"
+  },
+  "4番路地": {
+    "local": "4番路地",
+    "nonlatin": "4番路地"
+  },
+  "3番路地": {
+    "local": "3番路地",
+    "nonlatin": "3番路地"
+  },
+  "二寧坂": {
+    "local": "二寧坂",
+    "vi": "Ninenzaka",
+    "ja": "二寧坂",
+    "nonlatin": "二寧坂",
+    "fa": "نیننزاکا",
+    "ja-Latn": "Ninen-zaka",
+    "pl": "Ninenzaka",
+    "ja-Hira": "に ねんざか",
+    "ko": "니넨자카",
+    "fr": "Pente de Deux Ans",
+    "en": "Two-year Slope",
+    "ta": "நினென்சாகா",
+    "latin": "Two-year Slope"
+  },
+  "西木屋町通": {
+    "local": "西木屋町通",
+    "ja": "西木屋町通",
+    "nonlatin": "西木屋町通",
+    "ja-Latn": "Nishi Kiyamachi dōri",
+    "ja-Hira": "にしきやまちどおり",
+    "ru": "Ниси Киямати улица",
+    "en": "Nishi Kiyamachi Street",
+    "latin": "Nishi Kiyamachi Street"
+  },
+  "産寧坂": {
+    "local": "産寧坂",
+    "zh": "产宁坂",
+    "ja": "産寧坂",
+    "nonlatin": "産寧坂",
+    "fa": "ساننزاکا",
+    "ja-Latn": "Sannei-zaka",
+    "ja-Hira": "さんねいざか",
+    "nl": "Sannei-zaka",
+    "ko": "산넨자카",
+    "fr": "Pente de Trois Ans",
+    "en": "Three-year Slope",
+    "latin": "Three-year Slope",
+    "zh-Hans": "产宁坂",
+    "zh-Hant": "產寧阪"
+  },
+  "台所坂": {
+    "local": "台所坂",
+    "nonlatin": "台所坂",
+    "ja-Latn": "Daidokoro-zaka",
+    "fr": "Pente Daidokoro",
+    "en": "Daidokoro Slope",
+    "ja-Hira": "だいどころざか",
+    "latin": "Daidokoro Slope"
+  },
+  "6番路地（西）": {
+    "local": "6番路地（西）",
+    "nonlatin": "6番路地（西）"
+  },
+  "先斗町通": {
+    "local": "先斗町通",
+    "nonlatin": "先斗町通",
+    "ja-Latn": "Pontochō-dōri",
+    "ja-Hira": "ぽんとちょうどおり",
+    "ru": "Понто тё улица",
+    "fr": "Rue Pontochō",
+    "en": "Pontochō Alley",
+    "latin": "Pontochō Alley"
+  },
+  "9番路地": {
+    "local": "9番路地",
+    "nonlatin": "9番路地"
+  },
+  "6番路地（東）": {
+    "local": "6番路地（東）",
+    "nonlatin": "6番路地（東）"
+  },
+  "7番路地": {
+    "local": "7番路地",
+    "nonlatin": "7番路地"
+  },
+  "5番路地": {
+    "local": "5番路地",
+    "nonlatin": "5番路地"
+  },
+  "2番路地": {
+    "local": "2番路地",
+    "nonlatin": "2番路地"
+  },
+  "縄手通": {
+    "local": "縄手通",
+    "ja": "縄手通",
+    "nonlatin": "縄手通",
+    "en": "Nawate-dori",
+    "latin": "Nawate-dori"
+  },
+  "孫橋通": {
+    "local": "孫橋通",
+    "nonlatin": "孫橋通"
+  },
+  "新門前通": {
+    "local": "新門前通",
+    "ja": "新門前通",
+    "nonlatin": "新門前通",
+    "ja-Latn": "Shinmonzen-dori",
+    "en": "Shinmonzen-dori",
+    "latin": "Shinmonzen-dori"
+  },
+  "南車屋通": {
+    "local": "南車屋通",
+    "nonlatin": "南車屋通",
+    "en": "Minamikurumaya-dori St.",
+    "latin": "Minamikurumaya-dori St."
+  },
+  "維新の道": {
+    "local": "維新の道",
+    "nonlatin": "維新の道",
+    "ja-Latn": "Ishin-no-michi",
+    "fr": "Rue Ishin",
+    "en": "Ishin Street",
+    "ja-Hira": "いしんのみち",
+    "latin": "Ishin Street",
+    "ja": "維新の道"
+  },
+  "北車屋通": {
+    "local": "北車屋通",
+    "nonlatin": "北車屋通"
+  },
+  "古門前通": {
+    "local": "古門前通",
+    "ja": "古門前通",
+    "nonlatin": "古門前通",
+    "ja-Latn": "Furumonzen-dori",
+    "en": "Furumonzen-dori",
+    "ja-Hira": "ふるもんぜんどおり",
+    "latin": "Furumonzen-dori"
+  },
+  "若松通": {
+    "local": "若松通",
+    "nonlatin": "若松通"
+  },
+  "三条小橋": {
+    "local": "三条小橋",
+    "nonlatin": "三条小橋"
+  },
+  "山崎橋": {
+    "local": "山崎橋",
+    "nonlatin": "山崎橋"
+  },
+  "材木橋": {
+    "local": "材木橋",
+    "nonlatin": "材木橋"
+  },
+  "南車屋橋": {
+    "local": "南車屋橋",
+    "nonlatin": "南車屋橋"
+  },
+  "大黒橋": {
+    "local": "大黒橋",
+    "nonlatin": "大黒橋"
+  },
+  "車屋橋": {
+    "local": "車屋橋",
+    "nonlatin": "車屋橋"
+  },
+  "南大黒橋": {
+    "local": "南大黒橋",
+    "nonlatin": "南大黒橋"
+  },
+  "三条通三条小橋": {
+    "local": "三条通三条小橋",
+    "ja": "三条通三条小橋",
+    "nonlatin": "三条通三条小橋",
+    "en": "Sanjo Street Sanjo Kobashi Bridge",
+    "latin": "Sanjo Street Sanjo Kobashi Bridge"
+  },
+  "法然院公園": {
+    "local": "法然院公園",
+    "nonlatin": "法然院公園"
+  },
+  "安楽寺": {
+    "local": "安楽寺",
+    "nonlatin": "安楽寺",
+    "en": "Anraku Temple",
+    "latin": "Anraku-ji",
+    "ja": "安楽寺",
+    "id": "Wihara Anraku-ji",
+    "ja-Latn": "Anraku-ji",
+    "ja-Hira": "あんらくじ",
+    "tr": "Anraku-ji",
+    "fr": "Temple Anraku",
+    "ja_rm": "Anrakuji"
+  },
+  "霊鑑寺": {
+    "local": "霊鑑寺",
+    "ja": "霊鑑寺",
+    "nonlatin": "霊鑑寺",
+    "id": "Wihara Reikanji",
+    "en": "Reikanji Temple"
+  },
+  "哲学の道": {
+    "local": "哲学の道",
+    "nonlatin": "哲学の道",
+    "ja-Latn": "Tetsugaku no michi",
+    "ja-Hira": "てつがくのみち",
+    "de": "Philosophenweg",
+    "it": "Passeggiata del filosofo",
+    "fr": "Chemin de la philosophie",
+    "en": "Philosopher's Walk",
+    "latin": "Philosopher's Walk"
+  },
+  "哲学の道 (Philosopher's Walk)": {
+    "local": "哲学の道 (Philosopher's Walk)",
+    "ja": "哲学の道",
+    "nonlatin": "哲学の道",
+    "ja-Hira": "てつがくのみち",
+    "de": "Philosophenweg",
+    "fr": "Chemin de la philosophie",
+    "en": "Philosopher's Walk",
+    "latin": "Philosopher's Walk"
+  },
+  "鹿ヶ谷通": {
+    "local": "鹿ヶ谷通",
+    "ja": "鹿ヶ谷通",
+    "nonlatin": "鹿ヶ谷通",
+    "ja-Latn": "Shishigatani-dōri",
+    "fr": "Rue Shishigatani",
+    "en": "Shishigatani-dori",
+    "ja-Hira": "ししがたにどおり",
+    "latin": "Shishigatani-dori"
+  },
+  "法然院第三号橋": {
+    "local": "法然院第三号橋",
+    "nonlatin": "法然院第三号橋",
+    "en": "Honen Temple No.3 Bridge",
+    "ja-Hira": "ほうねんいんだいさんごうはし",
+    "latin": "Honen Temple No.3 Bridge"
+  },
+  "巽橋": {
+    "local": "巽橋",
+    "nonlatin": "巽橋",
+    "ja-Latn": "Tatsumi-hashi",
+    "fr": "Pont Tatsumi",
+    "en": "Tatsumi Bridge",
+    "ja-Hira": "たつみはし",
+    "latin": "Tatsumi Bridge"
+  },
+  "寺ノ前橋": {
+    "local": "寺ノ前橋",
+    "nonlatin": "寺ノ前橋",
+    "ja-Latn": "Teranomae-bashi",
+    "fr": "Pont Teranomae",
+    "en": "Teranomae Bridge",
+    "ja-Hira": "てらのまえばし",
+    "latin": "Teranomae Bridge"
+  },
+  "櫻橋": {
+    "local": "櫻橋",
+    "nonlatin": "櫻橋",
+    "ja-Latn": "Sakura-bashi",
+    "fr": "Pont des sakuras",
+    "en": "Sakura Bridge",
+    "ja-Hira": "さくらばし",
+    "latin": "Sakura Bridge"
+  },
+  "鹿ケ谷道橋": {
+    "local": "鹿ケ谷道橋",
+    "nonlatin": "鹿ケ谷道橋",
+    "ja-Latn": "Shika ke Tanimichi kyō",
+    "ja-Hira": "しか け たにみちきょう",
+    "latin": "Shika ke Tanimichi kyō"
+  },
+  "法然院橋": {
+    "local": "法然院橋",
+    "nonlatin": "法然院橋",
+    "ja-Latn": "Hōnenin-bashi",
+    "fr": "Pont du temple Hōnen",
+    "en": "Hōnen Temple Bridge",
+    "ja-Hira": "ほうねんいんはし",
+    "latin": "Hōnen Temple Bridge"
+  },
+  "寺之前橋": {
+    "local": "寺之前橋",
+    "nonlatin": "寺之前橋",
+    "ja-Latn": "Teranomae-bashi",
+    "ja-Hira": "てら の まえばし",
+    "latin": "Teranomae-bashi"
+  },
+  "京都": {
+    "local": "京都",
+    "zh": "京都站",
+    "nonlatin": "京都",
+    "uk": "Кіото",
+    "id": "Stasiun Kyoto",
+    "ja-Latn": "Kyōto",
+    "sl": "Železniška postaja Kjoto",
+    "ur": "کیوٹو اسٹیشن",
+    "ca": "estació de Kyōto",
+    "sv": "Kyoto station",
+    "ko": "교토",
+    "it": "Kyoto",
+    "en": "Kyoto",
+    "eo": "Stacio Kioto",
+    "eu": "Kyotoko geltokia",
+    "es": "Estación de Kioto",
+    "latin": "Kyoto",
+    "th": "สถานีรถไฟเกียวโต",
+    "ar": "محطة كيوتو",
+    "ja": "京都",
+    "la": "Statio Kiotoensis",
+    "fa": "ایستگاه کیوتو",
+    "pl": "Dworzec Kyōto",
+    "nl": "station Kioto",
+    "tr": "Kyōto İstasyonu",
+    "fi": "Kioton rautatieasema",
+    "ru": "Киото",
+    "pt": "Kyōto Station",
+    "de": "Kioto",
+    "fr": "Kyoto",
+    "hu": "Kiotói vasútállomás",
+    "ja-Hira": "きょうと",
+    "zh-Hans": "京都站",
+    "zh-Hant": "京都站"
+  },
+  "羅城門": {
+    "local": "羅城門",
+    "nonlatin": "羅城門",
+    "en": "Rajomon",
+    "latin": "Rajomon"
+  },
+  "京都駅 駅スタンプ": {
+    "local": "京都駅 駅スタンプ",
+    "ja": "京都駅 駅スタンプ",
+    "nonlatin": "京都駅 駅スタンプ",
+    "ja-Latn": "Kyōto-eki Eki Sutanpu",
+    "ja-Hira": "きょうとえき えきすたんぷ",
+    "en": "Kyoto Eki Stamp",
+    "es": "Sello de la Estación de Kioto",
+    "latin": "Kyoto Eki Stamp"
+  },
+  "ふたば書房": {
+    "local": "ふたば書房",
+    "nonlatin": "ふたば書房",
+    "ja": "ふたば書房"
+  },
+  "京都市南図書館": {
+    "local": "京都市南図書館",
+    "nonlatin": "京都市南図書館"
+  },
+  "京都アバンティ": {
+    "local": "京都アバンティ",
+    "zh": "阿凡提百货",
+    "ja": "京都アバンティ",
+    "nonlatin": "京都アバンティ",
+    "ja-Latn": "Kyōto Abanthi",
+    "ja-Hira": "きょうとあばんてぃ",
+    "tr": "Kyoto Avanti",
+    "en": "KYOTO AVANTI",
+    "latin": "KYOTO AVANTI",
+    "zh-Hans": "阿凡提百货",
+    "zh-Hant": "阿凡提百貨"
+  },
+  "京都劇場 (Kyoto-Gekijo)": {
+    "local": "京都劇場 (Kyoto-Gekijo)",
+    "zh": "京都・theater1200",
+    "ja": "京都劇場",
+    "nonlatin": "京都劇場",
+    "tr": "Kyoto Tiyatrosu",
+    "en": "Kyoto-Gekijo",
+    "latin": "Kyoto-Gekijo",
+    "zh-Hans": "京都・theater1200",
+    "zh-Hant": "京都・theater1200"
+  },
+  "北向不動明王": {
+    "local": "北向不動明王",
+    "nonlatin": "北向不動明王"
+  },
+  "城興寺": {
+    "local": "城興寺",
+    "ja": "城興寺",
+    "nonlatin": "城興寺",
+    "tr": "Jōkō-ji"
+  },
+  "烏丸地下通路": {
+    "local": "烏丸地下通路",
+    "ja": "烏丸地下通路",
+    "nonlatin": "烏丸地下通路",
+    "ja-Latn": "Karasuma Chika tsūro",
+    "ja-Hira": "からすまちかつうろ",
+    "en": "Karasuma Underground Passage",
+    "latin": "Karasuma Underground Passage"
+  },
+  "地下自由通路": {
+    "local": "地下自由通路",
+    "nonlatin": "地下自由通路",
+    "en": "East Underground Walkway",
+    "latin": "East Underground Walkway"
+  },
+  "東寺道": {
+    "local": "東寺道",
+    "ja": "東寺道",
+    "nonlatin": "東寺道",
+    "ja-Latn": "Tōji michi",
+    "fr": "Rue Tōji nishimon",
+    "en": "Toji michi",
+    "ja-Hira": "とうじみち",
+    "latin": "Toji michi"
+  },
+  "京都おもてなし小路": {
+    "local": "京都おもてなし小路",
+    "nonlatin": "京都おもてなし小路"
+  },
+  "旧・烏丸通": {
+    "local": "旧・烏丸通",
+    "nonlatin": "旧・烏丸通"
+  },
+  "塩小路通": {
+    "local": "塩小路通",
+    "ja": "塩小路通",
+    "nonlatin": "塩小路通",
+    "ja-Latn": "Shiokōji-dori",
+    "ja-Hira": "しおこうじどおり",
+    "ko": "시오코지도리",
+    "fr": "Rue Shiokōji",
+    "en": "Shio-koji dori",
+    "latin": "Shio-koji dori"
+  },
+  "八条通": {
+    "local": "八条通",
+    "ja": "八条通",
+    "nonlatin": "八条通",
+    "ja-Latn": "Hachijō-dōri",
+    "ja-Hira": "はちじょうどおり",
+    "fr": "Rue Hachijō",
+    "en": "Hachijō Street",
+    "latin": "Hachijō Street",
+    "ko": "하치죠도리"
+  },
+  "烏丸通": {
+    "local": "烏丸通",
+    "ja": "烏丸通",
+    "nonlatin": "烏丸通",
+    "ja-Latn": "Karasuma-dōri",
+    "ja-Hira": "からすまどおり",
+    "ru": "Карасума проспект",
+    "fr": "Rue Karasuma",
+    "en": "Karasuma Street",
+    "latin": "Karasuma Street"
+  },
+  "九条通": {
+    "local": "九条通",
+    "ja": "九条通",
+    "nonlatin": "九条通",
+    "ja-Latn": "Kujō-dōri",
+    "ja-Hira": "くじょうどおり",
+    "fr": "Rue Kujō",
+    "en": "Kujo Street",
+    "es": "Calle Kujō",
+    "latin": "Kujo Street"
+  },
+  "竹田街道": {
+    "local": "竹田街道",
+    "ja": "竹田街道",
+    "nonlatin": "竹田街道",
+    "ja-Latn": "Takeda Kaidō",
+    "ja-Hira": "たけだかいどう",
+    "fr": "Takeda Kaidō",
+    "en": "Takeda Kaido",
+    "latin": "Takeda Kaido"
+  },
+  "南北自由通路": {
+    "local": "南北自由通路",
+    "nonlatin": "南北自由通路",
+    "en": "North-South Free Passage",
+    "latin": "North-South Free Passage"
+  },
+  "鉾立公園": {
+    "local": "鉾立公園",
+    "nonlatin": "鉾立公園"
+  },
+  "油小路通": {
+    "local": "油小路通",
+    "ru": "Абуранокодзи улица",
+    "ja": "油小路通",
+    "nonlatin": "油小路通",
+    "ja-Latn": "Aburanokōji dōri",
+    "en": "Aburanokoji street",
+    "ja-Hira": "あぶらのこうじどおり",
+    "latin": "Aburanokoji street",
+    "fr": "Rue Aburanokōji"
+  },
+  "西堀川通": {
+    "local": "西堀川通",
+    "ja": "西堀川通",
+    "nonlatin": "西堀川通",
+    "ja-Latn": "Nishihorikawa-dōri",
+    "fr": "Rue Nishihorikawa",
+    "en": "Nishihorikawa Street",
+    "ja-Hira": "にしほりかわどおり",
+    "latin": "Nishihorikawa Street"
+  },
+  "祥鳥橋通り": {
+    "local": "祥鳥橋通り",
+    "nonlatin": "祥鳥橋通り"
+  },
+  "十条通": {
+    "local": "十条通",
+    "ja": "十条通",
+    "nonlatin": "十条通",
+    "en": "Jujo dori",
+    "latin": "Jujo dori",
+    "ja-Latn": "juujou-Dori",
+    "ja-Hira": "じゅうじょうどおり"
+  },
+  "三井神社": {
+    "local": "三井神社",
+    "ja": "三井神社",
+    "nonlatin": "三井神社",
+    "id": "Kuil Mitsui",
+    "fr": "sanctuaire de Mitsui",
+    "en": "Mitsui Jinja",
+    "latin": "Mitsui Jinja"
+  },
+  "葵の庭 (カリンの庭)": {
+    "local": "葵の庭 (カリンの庭)",
+    "nonlatin": "葵の庭 (カリンの庭)"
+  },
+  "法泉寺": {
+    "local": "法泉寺",
+    "nonlatin": "法泉寺",
+    "en": "Hōsenji",
+    "ja": "法泉寺",
+    "ja-Latn": "Hōsenji"
+  },
+  "賀茂教会": {
+    "local": "賀茂教会",
+    "nonlatin": "賀茂教会"
+  },
+  "下鴨神社": {
+    "local": "下鴨神社",
+    "zh": "下鸭神社",
+    "nonlatin": "下鴨神社",
+    "id": "Kuil Shimogamo",
+    "ja-Latn": "Shimogamo-jinja",
+    "sl": "Svetišče Šimogamo",
+    "ja-Hira": "しもがもじんじゃ",
+    "ca": "Santuari Shimogamo",
+    "ko": "가모미오야 신사",
+    "el": "Ναός Σιμογκάμο",
+    "en": "Shimogamo Shrine",
+    "eo": "Sanktejo Ŝimogamo",
+    "eu": "Shimogamo santutegia",
+    "es": "Santuario Shimogamo",
+    "latin": "Shimogamo Shrine",
+    "th": "ศาลเจ้าชิโมงาโมะ",
+    "ja": "賀茂御祖神社",
+    "la": "Templum Simogamo",
+    "fa": "معبد شیموگامو",
+    "pl": "Chram Shimogamo",
+    "nl": "Shimogamo-schrijn",
+    "tr": "Shimogamo Tapınağı",
+    "fi": "Shimogamo-jinja",
+    "ru": "Симогамо-дзиндзя",
+    "pt": "Kamomioya-jinja",
+    "fr": "Sanctuaire Shimogamo",
+    "zh-Hans": "下鸭神社",
+    "zh-Hant": "下鴨神社"
+  },
+  "河合神社": {
+    "local": "河合神社",
+    "nonlatin": "河合神社",
+    "ja-Latn": "Kawai jinja",
+    "ja-Hira": "かわい じんじゃ",
+    "fr": "Sanctuaire Kawai",
+    "en": "Kawai Shrine",
+    "latin": "Kawai Shrine",
+    "zh": "河合神社",
+    "zh-Hans": "河合神社",
+    "zh-Hant": "河合神社"
+  },
+  "馬場": {
+    "local": "馬場",
+    "ja": "馬場",
+    "nonlatin": "馬場",
+    "id": "Baba",
+    "ja-Latn": "Baba",
+    "ja-Hira": "ばば",
+    "en": "Baba",
+    "latin": "Baba"
+  },
+  "下鴨西通": {
+    "local": "下鴨西通",
+    "nonlatin": "下鴨西通"
+  },
+  "松ヶ崎通": {
+    "local": "松ヶ崎通",
+    "nonlatin": "松ヶ崎通"
+  },
+  "鞍馬口通": {
+    "local": "鞍馬口通",
+    "ja": "鞍馬口通",
+    "nonlatin": "鞍馬口通",
+    "en": "Kuramaguchi dori",
+    "ja-Hira": "くらまぐちどおり",
+    "latin": "Kuramaguchi dori",
+    "ja-Latn": "Kuramaguchi-dōri",
+    "fr": "Rue Kuramaguchi"
+  },
+  "下鴨中通": {
+    "local": "下鴨中通",
+    "ja": "下鴨中通",
+    "nonlatin": "下鴨中通",
+    "ja-Latn": "Shimogamonaka dōri",
+    "en": "Shimogamonaka dori",
+    "ja-Hira": "しもがもなかどおり",
+    "latin": "Shimogamonaka dori"
+  },
+  "加茂街道": {
+    "local": "加茂街道",
+    "ja": "加茂街道",
+    "nonlatin": "加茂街道",
+    "en": "Kamo kaido Ave",
+    "latin": "Kamo kaido Ave",
+    "ja-Latn": "Kamo-kaidō",
+    "fr": "Avenue Kamo",
+    "ja-Hira": "かもかいどう"
+  },
+  "御蔭通": {
+    "local": "御蔭通",
+    "ja": "御蔭通",
+    "nonlatin": "御蔭通",
+    "ja-Latn": "Mikage-dōri",
+    "ja-Hira": "みかげどおり",
+    "en": "Mikage Street",
+    "latin": "Mikage Street",
+    "fr": "Rue Mikage"
+  },
+  "下鴨本通": {
+    "local": "下鴨本通",
+    "ja": "下鴨本通",
+    "nonlatin": "下鴨本通",
+    "ja-Latn": "Shimogamohon-dōri",
+    "ja-Hira": "しもがもほんどおり",
+    "fr": "Rue Shimogamohon",
+    "en": "Shimogamohon Avenue",
+    "latin": "Shimogamohon Avenue"
+  },
+  "下鴨京都停車場線": {
+    "local": "下鴨京都停車場線",
+    "ja": "下鴨京都停車場線",
+    "nonlatin": "下鴨京都停車場線",
+    "ja-Latn": "Shimogamo Kyōto Teishajō-sen",
+    "ja-Hira": "しもがもきょうとていしゃじょうせん",
+    "en": "Shimogamo Kyoto Station Line",
+    "latin": "Shimogamo Kyoto Station Line"
+  },
+  "あけ橋": {
+    "local": "あけ橋",
+    "nonlatin": "あけ橋"
+  },
+  "東宮河橋": {
+    "local": "東宮河橋",
+    "nonlatin": "東宮河橋"
+  },
+  "御蔭小橋": {
+    "local": "御蔭小橋",
+    "nonlatin": "御蔭小橋"
+  },
+  "出町橋": {
+    "local": "出町橋"
+  },
+  "葵橋": {
+    "local": "葵橋"
+  },
+  "加茂大橋": {
+    "local": "加茂大橋",
+    "nonlatin": "加茂大橋",
+    "en": "Kamoohashi",
+    "latin": "Kamoohashi"
+  },
+  "三条大橋": {
+    "local": "三条大橋",
+    "zh": "三條大橋",
+    "nonlatin": "三条大橋",
+    "zh-Hans": "三条大桥",
+    "zh-Hant": "三條大橋"
+  },
+  "旧市立成徳中学校グラウンド": {
+    "local": "旧市立成徳中学校グラウンド",
+    "nonlatin": "旧市立成徳中学校グラウンド"
+  },
+  "霊山墓地": {
+    "local": "霊山墓地",
+    "vi": "Nghĩa trang Ryōzen",
+    "ja": "京都霊山護国神社霊山墓地",
+    "nonlatin": "霊山墓地",
+    "ja-Latn": "Ryōzen-bochi",
+    "az": "Ryozen qəbiristanlığı",
+    "ja-Hira": "りょうぜんぼち",
+    "ca": "cementiri de Ryōzen",
+    "fr": "Cimetière Ryōzen",
+    "en": "Ryōzen Cemetery",
+    "es": "Cementerio de Ryōzen",
+    "latin": "Ryōzen Cemetery",
+    "zh": "靈山墓地",
+    "zh-Hans": "灵山墓地",
+    "zh-Hant": "靈山墓地"
+  },
+  "京都御苑": {
+    "local": "京都御苑",
+    "ja": "京都御苑",
+    "nonlatin": "京都御苑",
+    "fa": "باغ ملی کیوتو گیوئن",
+    "id": "Kyoto-Gyoen",
+    "ja-Latn": "Kyōto-Gyoen",
+    "pl": "Kyōto Gyoen",
+    "ja-Hira": "きょうとぎょえん",
+    "ru": "Киото-Гёэн",
+    "ko": "교토 교엔",
+    "fr": "Palais impérial de Kyoto",
+    "en": "Kyoto-Gyoen",
+    "latin": "Kyoto-Gyoen",
+    "zh": "京都御苑",
+    "de": "kaiserlicher Residenz-Park",
+    "es": "Parque del Palacio Imperial de Kioto",
+    "zh-Hans": "京都御苑",
+    "zh-Hant": "京都御苑"
+  },
+  "下御霊神社 本殿": {
+    "local": "下御霊神社 本殿"
+  },
+  "神楽所": {
+    "local": "神楽所"
+  },
+  "神物寳庫": {
+    "local": "神物寳庫"
+  },
+  "社務所": {
+    "local": "社務所",
+    "nonlatin": "社務所",
+    "ja-Latn": "Shamu-sho",
+    "fr": "Bureau du sanctuaire",
+    "ja-Hira": "しゃむしょ",
+    "latin": "Shamu-sho",
+    "en": "Shrine Office",
+    "de": "Verwaltungsgebäude",
+    "ja": "社務所",
+    "es": "Oficina",
+    "zh": "社务所",
+    "ko": "사무소",
+    "zh-Hans": "社务所",
+    "zh-Hant": "社務所"
+  },
+  "拝殿": {
+    "local": "拝殿",
+    "nonlatin": "拝殿",
+    "en": "Haiden",
+    "es": "Pabellón de Culto",
+    "fr": "Pavillon du culte",
+    "ja-Hira": "はいでん",
+    "ja-Latn": "Haiden",
+    "de": "Yasukuni Schrein",
+    "zh": "拜殿",
+    "ja": "拝殿",
+    "zh-Hans": "拜殿",
+    "zh-Hant": "拜殿"
+  },
+  "冠者殿社": {
+    "local": "冠者殿社",
+    "nonlatin": "冠者殿社"
+  },
+  "京都駅ビル": {
+    "local": "京都駅ビル",
+    "zh": "京都車站",
+    "zh-Hans": "京都车站",
+    "zh-Hant": "京都車站"
+  },
+  "禮殿（祈祷所）": {
+    "local": "禮殿（祈祷所）"
+  },
+  "幣殿": {
+    "local": "幣殿",
+    "en": "Hall of offerings",
+    "es": "Sala principal",
+    "fr": "Pavillon des offrandes",
+    "ja-Hira": "へいでん",
+    "ja-Latn": "Heiden"
+  },
+  "皆山東塩小路高倉町": {
+    "local": "皆山東塩小路高倉町"
+  },
+  "成徳骨屋町": {
+    "local": "成徳骨屋町"
+  },
+  "永松御旅宮本町": {
+    "local": "永松御旅宮本町"
+  },
+  "上野七丁目": {
+    "local": "上野七丁目",
+    "en": "Ueno 7",
+    "fr": "Ueno 7",
+    "id": "Ueno 7",
+    "ja": "上野七丁目",
+    "ja-Hira": "うえの7ちょうめ",
+    "ja-Latn": "Ueno 7-chōme"
+  },
+  "青葉台一丁目": {
+    "local": "青葉台一丁目",
+    "en": "Aobadai 1",
+    "ja": "青葉台一丁目",
+    "id": "Aobadai 1-chome",
+    "ja-Hira": "あおばだい1ちょうめ",
+    "ko": "아오바다이1초메"
+  },
+  "東二丁目": {
+    "local": "東二丁目",
+    "en": "Higashi 2",
+    "ja": "東二丁目",
+    "ja-Hira": "ひがし2ちょうめ",
+    "ja-Latn": "Higashi nichōme",
+    "id": "Higashi 2-chome",
+    "ko": "히가시2초메"
+  },
+  "恵比寿西一丁目": {
+    "local": "恵比寿西一丁目",
+    "en": "Ebisu-Nishi 1",
+    "ja": "恵比寿西一丁目",
+    "fr": "Ebisu-Nishi 1",
+    "id": "Ebisu-Nishi 1",
+    "ja-Hira": "えびすにし1ちょうめ",
+    "ja-Latn": "Ebisu-Nishi 1-chōme",
+    "ko": "에비스니시1초메"
+  },
+  "恵比寿西二丁目": {
+    "local": "恵比寿西二丁目",
+    "en": "Ebisu-Nishi 2",
+    "fr": "Ebisu-Nishi 2",
+    "id": "Ebisu-Nishi 2",
+    "ja": "恵比寿西二丁目",
+    "ja-Hira": "えびすにし2ちょうめ",
+    "ja-Latn": "Ebisu-Nishi 2-chōme",
+    "ko": "에비스니시2초메"
+  },
+  "代官山町": {
+    "local": "代官山町",
+    "en": "Daikanyamacho",
+    "id": "Daikanyamacho",
+    "ja": "代官山町",
+    "ja-Hira": "だいかんやまちょう",
+    "ko": "다이칸야마"
+  },
+  "猿楽町": {
+    "local": "猿楽町",
+    "en": "Sarugakuchō",
+    "fr": "Sarugakuchō",
+    "id": "Ebisu-Nishi",
+    "ja": "猿楽町",
+    "ja-Hira": "さるがくちょう",
+    "ja-Latn": "Sarugaku-chō",
+    "ko": "사루가쿠초"
+  },
+  "渋谷一丁目": {
+    "local": "渋谷一丁目",
+    "en": "Shibuya 1",
+    "fr": "Shibuya 1",
+    "id": "Shibuya 1",
+    "ja": "渋谷一丁目",
+    "ja-Hira": "しぶやいちちょうめ",
+    "ja-Latn": "Shibuya 1-chōme",
+    "ko": "시부야1초메"
+  },
+  "渋谷二丁目": {
+    "local": "渋谷二丁目",
+    "en": "Shibuya 2",
+    "fr": "Shibuya 2",
+    "id": "Shibuya 2",
+    "ja": "渋谷二丁目",
+    "ja-Hira": "しぶやにちょうめ",
+    "ja-Latn": "Shibuya 2-chōme",
+    "ko": "시부야2초메"
+  },
+  "渋谷三丁目": {
+    "local": "渋谷三丁目",
+    "en": "Shibuya 3",
+    "ja": "渋谷三丁目",
+    "ja-Hira": "しぶやさんちょうめ",
+    "ja-Latn": "Shibuya 3-chōme",
+    "fr": "Shibuya 3",
+    "id": "Shibuya 3",
+    "ko": "시부야3초메"
+  },
+  "神宮前四丁目": {
+    "local": "神宮前四丁目",
+    "en": "Jingumae 4",
+    "fr": "Jingumae 4",
+    "id": "Jingumae 4",
+    "ja-Hira": "じんぐまえよんちょうめ",
+    "ja-Latn": "Jingumae yon-chōme",
+    "ko": "진구마에4초메"
+  },
+  "神宮前五丁目": {
+    "local": "神宮前五丁目",
+    "en": "Jingumae 5",
+    "fr": "Jingumae 5",
+    "id": "Jingumae 5",
+    "ja": "神宮前五丁目",
+    "ja-Hira": "じんぐうまえごちょうめ",
+    "ja-Latn": "Jingumae 5-chōme",
+    "ko": "진구마에5초메"
+  },
+  "神宮前六丁目": {
+    "local": "神宮前六丁目",
+    "en": "Jingumae 6",
+    "ja": "神宮前六丁目",
+    "fr": "Jingumae 6",
+    "id": "Jingumae 6",
+    "ja-Hira": "じんぐまえろくちょうめ",
+    "ja-Latn": "Jingumae 6-chōme",
+    "ko": "진구마에6초메"
+  },
+  "錦林東山鹿ケ谷寺ノ前町": {
+    "local": "錦林東山鹿ケ谷寺ノ前町"
+  },
+  "岡崎黒谷町": {
+    "local": "岡崎黒谷町"
+  },
+  "下鴨下鴨宮河町": {
+    "local": "下鴨下鴨宮河町"
+  },
+  "下鴨下鴨泉川町": {
+    "local": "下鴨下鴨泉川町"
+  },
+  "京極青龍町": {
+    "local": "京極青龍町"
+  },
+  "京極表町": {
+    "local": "京極表町"
+  },
+  "京極二神町": {
+    "local": "京極二神町"
+  },
+  "春日俵屋町": {
+    "local": "春日俵屋町"
+  },
+  "春日出水町": {
+    "local": "春日出水町"
+  },
+  "春日桝屋町": {
+    "local": "春日桝屋町"
+  },
+  "滋野京都御苑": {
+    "local": "滋野京都御苑"
+  },
+  "清水下河原町": {
+    "local": "清水下河原町"
+  },
+  "有済大橋町": {
+    "local": "有済大橋町"
+  },
+  "赤坂九丁目": {
+    "local": "赤坂九丁目",
+    "en": "Akasaka 9",
+    "fr": "Akasaka 9",
+    "id": "Akasaka 9",
+    "ja": "赤坂九丁目",
+    "ja-Hira": "あかさか9ちょうめ",
+    "ja-Latn": "Akasaka 9-chōme",
+    "ko": "아카사카9초메"
+  },
+  "南青山五丁目": {
+    "local": "南青山五丁目",
+    "en": "Minami-Aoyama 5",
+    "es": "Minamiaoyama 5-chome",
+    "fr": "Minami-Aoyama 5",
+    "id": "Minami-Aoyama 5",
+    "ja": "南青山五丁目",
+    "ja-Hira": "みなみあおやまごちょうめ",
+    "ja-Latn": "Minami-Aoyama 5-chōme",
+    "ko": "미나미아오야마5초메"
+  },
+  "北青山三丁目": {
+    "local": "北青山三丁目",
+    "en": "Kita-Aoyama 3",
+    "ja-Latn": "Kita-Aoyama 3-chōme",
+    "fr": "Kita-Aoyama 3",
+    "id": "Kita-Aoyama 3",
+    "ja": "北青山三丁目",
+    "ja-Hira": "きたあおやまさんちょうめ",
+    "ko": "키타아오야마3초메"
+  },
+  "芝浦四丁目": {
+    "local": "芝浦四丁目",
+    "en": "Shibaura 4-chome",
+    "id": "Shibaura 4-chome",
+    "ja": "芝浦四丁目",
+    "ja-Hira": "しばうら4ちょうめ"
+  },
+  "嵯峨嵯峨鳥居本小坂町": {
+    "local": "嵯峨嵯峨鳥居本小坂町"
+  },
+  "嵯峨嵯峨鳥居本仙翁町": {
+    "local": "嵯峨嵯峨鳥居本仙翁町"
+  },
+  "嵯峨嵯峨天龍寺瀬戸川町": {
+    "local": "嵯峨嵯峨天龍寺瀬戸川町"
+  },
+  "嵯峨嵯峨天龍寺芒ノ馬場町": {
+    "local": "嵯峨嵯峨天龍寺芒ノ馬場町"
+  },
+  "嵯峨嵯峨小倉山緋明神町": {
+    "local": "嵯峨嵯峨小倉山緋明神町"
+  },
+  "嵯峨嵯峨小倉山町": {
+    "local": "嵯峨嵯峨小倉山町"
+  },
+  "富有下御霊前町": {
+    "local": "富有下御霊前町"
+  },
+  "山王東九条西山王町": {
+    "local": "山王東九条西山王町"
+  },
+  "上鳥羽上鳥羽鉾立町": {
+    "local": "上鳥羽上鳥羽鉾立町"
+  },
+  "江尾": {
+    "local": "江尾"
+  },
+  "泉州空港北": {
+    "local": "泉州空港北"
+  },
+  "東一口大島先": {
+    "local": "東一口大島先"
+  },
+  "向島南向島新大河原": {
+    "local": "向島南向島新大河原"
+  },
+  "広尾": {
+    "local": "広尾",
+    "en": "Hiroo",
+    "id": "Hiroo",
+    "ja": "広尾",
+    "ja-Hira": "ひろお",
+    "ko": "히로",
+    "es": "Hiro-o",
+    "ja_rm": "Hiroo",
+    "ru": "Хироо"
+  },
+  "田町": {
+    "local": "田町",
+    "en": "Tamachi",
+    "es": "Tamachi",
+    "id": "Tamachi",
+    "ja": "田町",
+    "ru": "Тамати",
+    "fr": "Tamachi",
+    "it": "Tamachi",
+    "ja-Hira": "たまち",
+    "ja-Latn": "Tamachi",
+    "ko": "다마치",
+    "th": "ทามาจิ",
+    "zh": "田町",
+    "zh-Hans": "田町",
+    "zh-Hant": "田町"
+  },
+  "日暮里": {
+    "local": "日暮里",
+    "en": "Nippori",
+    "es": "Nippori",
+    "fr": "Nippori",
+    "it": "Nippori",
+    "ja-Hira": "にっぽり",
+    "ja-Latn": "Nippori",
+    "ko": "닛포리",
+    "th": "นิปโปริ",
+    "ru": "Ниппори",
+    "ja": "日暮里",
+    "ja_rm": "Nippori"
+  },
+  "御徒町": {
+    "local": "御徒町",
+    "de": "Okachimachi",
+    "en": "Okachimachi",
+    "es": "Okachimachi",
+    "fr": "Okachimachi",
+    "it": "Okachimachi",
+    "ja": "御徒町",
+    "ja-Hira": "おかちまち",
+    "ja-Latn": "Okachimachi",
+    "ko": "오카치마치",
+    "ru": "Окатимати",
+    "th": "โอคาจิมาจิ",
+    "zh": "御徒町",
+    "zh-Hans": "御徒町",
+    "zh-Hant": "御徒町"
+  },
+  "鶯谷": {
+    "local": "鶯谷",
+    "de": "Uguisudani",
+    "en": "Uguisudani",
+    "es": "Uguisudani",
+    "fr": "Uguisudani",
+    "it": "Uguisudani",
+    "ja": "鶯谷",
+    "ja-Hira": "うぐいすだに",
+    "ja-Latn": "Uguisudani",
+    "ko": "우구이스다니",
+    "ru": "Угуисудани",
+    "th": "อุกุยสึดานิ"
+  },
+  "松濤": {
+    "local": "松濤",
+    "en": "Shōtō",
+    "fr": "Shōtō",
+    "id": "Shoto",
+    "ja": "松濤",
+    "ja-Hira": "しょうとう",
+    "ja-Latn": "Shōtō",
+    "ko": "쇼토",
+    "ru": "Сёто"
+  },
+  "白金高輪": {
+    "local": "白金高輪",
+    "en": "Shirokane-takanawa",
+    "ja": "白金高輪",
+    "ja-Hira": "しろかねたかなわ",
+    "ja_rm": "Shirokane-takanawa",
+    "ko": "시로카네타카나와",
+    "ru": "Сираганэ Таканава",
+    "es": "Shirokane-takanawa"
+  },
+  "品川": {
+    "local": "品川",
+    "en": "Shinagawa",
+    "fr": "Shinagawa",
+    "it": "Shinagawa",
+    "ja": "品川",
+    "ja-Hira": "しながわ",
+    "ja-Latn": "Shinagawa",
+    "ko": "시나가와",
+    "ru": "Синагава",
+    "th": "ชินางาวะ",
+    "zh": "品川",
+    "de": "Shinagawa",
+    "ja_rm": "Shinagawa",
+    "es": "Shinagawa",
+    "zh-Hans": "品川",
+    "zh-Hant": "品川"
+  },
+  "芋坂": {
+    "local": "芋坂",
+    "en": "Imosaka",
+    "id": "Imosaka"
+  },
+  "麻布台": {
+    "local": "麻布台",
+    "en": "Azabudai",
+    "es": "Azabudai",
+    "fr": "Azabudai",
+    "id": "Azabudai",
+    "ja": "麻布台",
+    "ja-Hira": "あざぶだい",
+    "ja-Latn": "Azabudai",
+    "ru": "Адзабудай"
+  },
+  "麻布十番": {
+    "local": "麻布十番",
+    "en": "Azabu-Jūban",
+    "es": "Azabu-Jūban",
+    "fr": "Azabu-Jūban",
+    "id": "Azabu-Juban",
+    "ja": "麻布十番",
+    "ja-Hira": "あざぶじゅうばん",
+    "ja-Latn": "Azabu-Jūban",
+    "ru": "Адзабу-Дзюбан",
+    "ja_rm": "Azabu jūban",
+    "ko": "아자부주반"
+  },
+  "三田": {
+    "local": "三田",
+    "en": "Mita",
+    "es": "Mita",
+    "fr": "Mita",
+    "ja": "三田",
+    "ja-Hira": "みた",
+    "ja_rm": "Mita",
+    "ko": "미타",
+    "ru": "Мита",
+    "zh": "三田",
+    "it": "Mita",
+    "ja-Latn": "Mita",
+    "id": "Mita",
+    "zh-Hans": "三田",
+    "zh-Hant": "三田"
+  },
+  "仲御徒町": {
+    "local": "仲御徒町",
+    "en": "Naka-okachimachi",
+    "es": "Naka-okachimachi",
+    "ja": "仲御徒町",
+    "ja-Hira": "なかおかちまち",
+    "ko": "나카오카치마치",
+    "zh": "仲御徒町",
+    "zh-Hans": "仲御徒町",
+    "ja_rm": "Naka Okachimachi",
+    "ru": "Нака Окатимати",
+    "zh-Hant": "仲御徒町"
+  },
+  "赤坂": {
+    "local": "赤坂",
+    "en": "Akasaka",
+    "es": "Akasaka",
+    "fr": "Akasaka",
+    "id": "Akasaka",
+    "it": "Akasaka",
+    "ja": "赤坂",
+    "ja-Hira": "あかさか",
+    "ja-Latn": "Akasaka",
+    "ko": "아카사카",
+    "ru": "Акасака"
+  },
+  "赤坂見附": {
+    "local": "赤坂見附",
+    "en": "Akasaka-mitsuke",
+    "es": "Akasaka-mitsuke",
+    "ja": "赤坂見附",
+    "ja-Hira": "あかさかみつけ",
+    "ja_rm": "Akasaka Mitsuke",
+    "ko": "아카사카미츠케",
+    "ru": "Акасака Мицукэ",
+    "th": "อะกะซะกะ-มึตสึเกะ",
+    "zh": "赤坂見附",
+    "zh-Hans": "赤坂见附",
+    "zh-Hant": "赤阪見附"
+  },
+  "湯島": {
+    "local": "湯島",
+    "en": "Yushima",
+    "es": "Yushima",
+    "ja": "湯島",
+    "ja-Hira": "ゆしま",
+    "ja-Latn": "Yushima",
+    "ko": "유시마",
+    "ru": "Юсима",
+    "zh": "汤岛",
+    "zh-Hans": "汤岛",
+    "fr": "Yushima",
+    "id": "Yushima",
+    "zh-Hant": "湯島"
+  },
+  "上野御徒町": {
+    "local": "上野御徒町",
+    "en": "Ueno-okachimachi",
+    "es": "Ueno-okachimachi",
+    "ja": "上野御徒町",
+    "ja-Hira": "うえのおかちまち",
+    "ja_rm": "Ueno Okachimachi",
+    "ko": "우에노오카치마치",
+    "zh": "上野御徒町",
+    "zh-Hans": "上野御徒町",
+    "zh-Hant": "上野御徒町"
+  },
+  "溜池山王": {
+    "local": "溜池山王",
+    "en": "Tameike-sanno",
+    "es": "Tameike-sanno",
+    "ja": "溜池山王",
+    "ja-Hira": "ためいけさんのう",
+    "ja-Latn": "Tameike San-nō",
+    "ja_kana": "ためいけさんのう",
+    "ja_rm": "Tameike San-nō",
+    "ko": "다메이케산노",
+    "ru": "Тамэикэ Санно",
+    "th": "ทะเมะอิเกะ-ซันโนะ",
+    "zh": "溜池山王",
+    "zh-Hans": "溜池山王",
+    "zh-Hant": "溜池山王"
+  },
+  "国立競技場": {
+    "local": "国立競技場",
+    "en": "Kokuritsu-kyogijo",
+    "es": "Kokuritsu-kyogijo",
+    "ja": "国立競技場",
+    "ja-Hira": "こくりつきょうぎじょう",
+    "ja_rm": "Kokuritsu Kyōgijō",
+    "ko": "국립경기장",
+    "ru": "Кокурицу Кёгидзё"
+  },
+  "新御徒町": {
+    "local": "新御徒町",
+    "en": "Shin-Okachimachi",
+    "es": "Shin-Okachimachi",
+    "ja": "新御徒町02",
+    "ja-Hira": "しんおかちまち",
+    "ja_rm": "Shin Okachimachi",
+    "ko": "신오카치마치",
+    "ru": "Син-Окатимати",
+    "zh": "新御徒町",
+    "zh-Hans": "新御徒町",
+    "zh-Hant": "新御徒町"
+  },
+  "六本木一丁目": {
+    "local": "六本木一丁目",
+    "en": "Roppongi 1",
+    "es": "Roppongi-itchome",
+    "ja": "六本木一丁目",
+    "ko": "롯본기1초메",
+    "ru": "Роппонги-иттёме",
+    "fr": "Roppongi 1",
+    "id": "Roppongi 1",
+    "ja-Hira": "ろっぽんぎ1ちょうめ",
+    "ja-Latn": "Roppongi 1-chōme"
+  },
+  "秋葉原": {
+    "local": "秋葉原",
+    "en": "Akihabara",
+    "es": "Akihabara",
+    "it": "Akihabara",
+    "ja": "秋葉原",
+    "ja-Hira": "あきはばら",
+    "ja-Latn": "Akihabara",
+    "ko": "아키하바라",
+    "zh": "秋葉原",
+    "zh-Hans": "秋叶原",
+    "fr": "Akihabara",
+    "ja_rm": "Akihabara",
+    "ru": "Акихабара",
+    "de": "Akihabara",
+    "th": "อากิฮาบาระ",
+    "ko-Hani": "秋葉原",
+    "zh-Hant": "秋葉原",
+    "zh-Latn-pinyin": "Qīu Yè Yúan"
+  },
+  "祐天寺": {
+    "local": "祐天寺",
+    "en": "Yutenji",
+    "ja": "祐天寺",
+    "ja-Hira": "ゆうてんじ",
+    "ja_rm": "Yūtenji",
+    "ko": "유텐지",
+    "fr": "Yūtenji",
+    "id": "Yutenji",
+    "ja-Latn": "Yūtenji"
+  },
+  "青山一丁目": {
+    "local": "青山一丁目",
+    "en": "Aoyama-itchome",
+    "es": "Aoyama-itchome",
+    "ja": "青山一丁目",
+    "ja-Hira": "あおやまいっちょうめ",
+    "ja_rm": "Aoyama itchōme",
+    "ko": "아오야마1초메",
+    "ru": "Аояма Иттёмэ",
+    "th": "อะโอะยะมะ-อิตโชเมะ",
+    "zh": "青山一丁目",
+    "zh-Hans": "青山一丁目",
+    "zh-Hant": "青山一丁目"
+  },
+  "渋谷百軒店": {
+    "local": "渋谷百軒店",
+    "en": "Hyakkendana",
+    "id": "Hyakkendana",
+    "ja": "渋谷百軒店",
+    "ja-Hira": "しぶやひゃっけんだな"
+  },
+  "谷中": {
+    "local": "谷中",
+    "en": "Yanaka",
+    "es": "Yanaka",
+    "fr": "Yanaka",
+    "id": "Yanaka",
+    "ja": "谷中",
+    "ja-Hira": "やなか",
+    "ja-Latn": "Yanaka"
+  },
+  "北参道": {
+    "local": "北参道",
+    "en": "Kita-sando",
+    "es": "Kita-sando",
+    "ja": "北参道",
+    "ja-Hira": "きたさんどお",
+    "ja_rm": "Kita sandō",
+    "ko": "기타산도",
+    "ru": "Кита-Сандо",
+    "fr": "Approche Nord",
+    "ja-Latn": "Kita-sandō"
+  },
+  "根津": {
+    "local": "根津",
+    "en": "Nezu",
+    "es": "Nezu",
+    "fr": "Nezu",
+    "ja-Hira": "ねづ",
+    "ja-Latn": "Nezu",
+    "ko": "네즈",
+    "ru": "Нэдзу",
+    "id": "Nezu",
+    "ja": "根津"
+  },
+  "千駄木": {
+    "local": "千駄木",
+    "en": "Sendagi",
+    "es": "Sendagi",
+    "ja": "千駄木",
+    "ja-Hira": "せんだぎ",
+    "ja_rm": "Sendagi",
+    "ko": "센다기",
+    "ru": "Сэндаги",
+    "fr": "Sendagi",
+    "id": "Sendagi",
+    "ja-Latn": "Sendagi"
+  },
+  "外苑前": {
+    "local": "外苑前",
+    "en": "Gaiemmae",
+    "es": "Gaiemmae",
+    "fr": "Gaiemmae",
+    "ja": "外苑前",
+    "ja-Hira": "がいえんまえ",
+    "ja_rm": "Gaien Mae",
+    "ko": "가이엔마에",
+    "ru": "Гайэнмаэ",
+    "th": "ไกเอนมะเอะ",
+    "zh": "外苑前",
+    "zh-Hans": "外苑前",
+    "zh-Hant": "外苑前"
+  },
+  "末広町": {
+    "local": "末広町",
+    "en": "Suehirocho",
+    "es": "Suehirocho",
+    "ja": "末広町",
+    "ja-Hira": "すえひろちょう",
+    "ja_rm": "Suehirochō",
+    "ko": "스에히로쵸",
+    "ru": "Суэхиротё",
+    "zh": "末廣町",
+    "zh-Hans": "末广町",
+    "zh-Hant": "末廣町"
+  },
+  "上野広小路": {
+    "local": "上野広小路",
+    "en": "Ueno-hirokoji",
+    "es": "Ueno-hirokoji",
+    "ja": "上野広小路",
+    "ja-Hira": "うえのひろこうじ",
+    "ja_rm": "Ueno Hirokōji",
+    "ko": "우에노히로코지",
+    "ru": "Уэно Хирокодзи",
+    "zh": "上野廣小路",
+    "zh-Hans": "上野广小路",
+    "zh-Hant": "上野廣小路"
+  },
+  "稲荷町": {
+    "local": "稲荷町",
+    "en": "Inaricho",
+    "es": "Inaricho",
+    "ja": "稲荷町",
+    "ja-Hira": "いなりちょう",
+    "ja_rm": "Inarichō",
+    "ko": "이나리초",
+    "ru": "Инаритё",
+    "zh": "稲荷町",
+    "zh-Hans": "稲荷町",
+    "zh-Hant": "稲荷町"
+  },
+  "入谷": {
+    "local": "入谷",
+    "en": "Iriya",
+    "ja": "入谷",
+    "ja-Hira": "いりや",
+    "ja_rm": "Iriya",
+    "ko": "이리야",
+    "ru": "Ирия",
+    "id": "Iriya",
+    "es": "Iriya"
+  },
+  "池尻大橋": {
+    "local": "池尻大橋",
+    "en": "Ikejiri-ohashi",
+    "ja": "池尻大橋",
+    "ja-Hira": "いけじりおおはし",
+    "ja_rm": "Ikejiri-ōhashi",
+    "ko": "이케지리오하시",
+    "ru": "Икэдзири-Охаси",
+    "es": "Ikejiri-ohashi"
+  },
+  "神泉": {
+    "local": "神泉",
+    "en": "Shinsen",
+    "ja": "神泉",
+    "ja-Hira": "しんせん",
+    "ja_rm": "Shinsen",
+    "ko": "신센",
+    "ru": "Синсэн"
+  },
+  "神泉町": {
+    "local": "神泉町",
+    "en": "Shinsencho",
+    "id": "Shinsencho",
+    "ja": "神泉町",
+    "ja-Hira": "しんせんちょう",
+    "ko": "신센초"
+  },
+  "千駄ヶ谷": {
+    "local": "千駄ヶ谷",
+    "en": "Sendagaya",
+    "fr": "Sendagaya",
+    "id": "Sendagaya",
+    "ja-Hira": "せんだがや",
+    "ja-Latn": "Sendagaya",
+    "ko": "센다가야"
+  },
+  "神宮前": {
+    "local": "神宮前",
+    "en": "Jingumae",
+    "fr": "Jingumae",
+    "id": "Jingumae",
+    "ja-Hira": "じんぐうまえ",
+    "ja-Latn": "Jingūmae",
+    "ko": "진구마에"
+  },
+  "東": {
+    "local": "東",
+    "en": "Higashi",
+    "id": "Higashi",
+    "ja": "東",
+    "ja-Hira": "ひがし",
+    "ja_rm": "Higashi",
+    "ko": "히가시"
+  },
+  "目黒": {
+    "local": "目黒",
+    "en": "Meguro",
+    "fr": "Meguro",
+    "id": "Meguro",
+    "ja": "目黒",
+    "ja-Hira": "めぐろ",
+    "ja-Latn": "Meguro",
+    "ko": "메구로1초메",
+    "es": "Meguro",
+    "it": "Meguro",
+    "ru": "Мэгуро",
+    "th": "เมกุโระ",
+    "ja_rm": "Meguro"
+  },
+  "上目黒": {
+    "local": "上目黒",
+    "en": "Kami-Meguro",
+    "fr": "Kami-Meguro",
+    "id": "Kami-Meguro",
+    "ja": "上目黒",
+    "ja-Hira": "かみめぐろ",
+    "ja-Latn": "Kami-Meguro",
+    "ko": "가미메구로"
+  },
+  "青葉台": {
+    "local": "青葉台",
+    "en": "Aobadai",
+    "id": "Aobadai",
+    "ja": "青葉台",
+    "ja-Hira": "あおばだい",
+    "ja_rm": "Aobadai",
+    "ko": "아오바다이"
+  },
+  "東山": {
+    "local": "東山",
+    "en": "Higashiyama",
+    "id": "Higashiyama",
+    "ja": "東山",
+    "ja-Hira": "ひがしやま",
+    "ja_rm": "Higashiyama",
+    "ko": "히가시야마"
+  },
+  "大橋": {
+    "local": "大橋",
+    "en": "Ohashi",
+    "id": "Ohashi",
+    "ja": "大橋",
+    "ja-Hira": "おおはし",
+    "ja_rm": "Ōhashi",
+    "ko": "오하시"
+  },
+  "鳥越": {
+    "local": "鳥越",
+    "en": "Torigoe",
+    "id": "Torigoe",
+    "ja": "鳥越",
+    "ja-Hira": "とりごえ",
+    "ja_rm": "Torigoe"
+  },
+  "三筋": {
+    "local": "三筋",
+    "en": "Misuji",
+    "id": "Misuji",
+    "ja": "三筋",
+    "ja-Hira": "みすじ",
+    "ja_rm": "Misuji"
+  },
+  "台東": {
+    "local": "台東",
+    "en": "Taito",
+    "id": "Taito",
+    "ja": "台東",
+    "ja-Hira": "たいとう",
+    "ja_rm": "Taitō"
+  },
+  "小島": {
+    "local": "小島",
+    "en": "Kojima",
+    "id": "Kojima",
+    "ja": "小島",
+    "ja-Hira": "こじま",
+    "ja_rm": "Kojima"
+  },
+  "西浅草": {
+    "local": "西浅草",
+    "en": "Nishi Asakusa",
+    "fr": "Nishi-Asakusa",
+    "id": "Nishi Asakusa",
+    "ja": "西浅草",
+    "ja-Hira": "にしあさくさ",
+    "ja-Latn": "Nishi-Asakusa"
+  },
+  "元浅草": {
+    "local": "元浅草",
+    "en": "Motoasakusa",
+    "id": "Moto Asakusa",
+    "ja": "元浅草",
+    "ja-Hira": "もとあさくさ",
+    "ja_rm": "Moto Asakusa"
+  },
+  "東上野": {
+    "local": "東上野",
+    "en": "Higashi Ueno",
+    "id": "Higashi Ueno",
+    "ja": "東上野",
+    "ja-Hira": "ひがしうえの",
+    "ja_rm": "Higashi Ueno"
+  },
+  "松が谷": {
+    "local": "松が谷",
+    "en": "Matsugaya",
+    "id": "Matsugaya",
+    "ja": "松が谷",
+    "ja-Hira": "まつがや",
+    "ja_rm": "Matsugaya"
+  },
+  "北上野": {
+    "local": "北上野",
+    "en": "Kita Ueno",
+    "id": "Kita Ueno",
+    "ja": "北上野",
+    "ja-Hira": "きたうえの",
+    "ja_rm": "Kita Ueno"
+  },
+  "下谷": {
+    "local": "下谷",
+    "en": "Shitaya",
+    "fr": "Shitaya",
+    "id": "Shitaya",
+    "ja": "下谷",
+    "ja-Hira": "したや",
+    "ja_rm": "Shitaya"
+  },
+  "根岸": {
+    "local": "根岸",
+    "en": "Negishi",
+    "fr": "Negishi",
+    "id": "Negishi",
+    "ja": "根岸",
+    "ja-Hira": "ねぎし",
+    "ja-Latn": "Negishi"
+  },
+  "上野桜木": {
+    "local": "上野桜木",
+    "en": "Ueno-Sakuragi",
+    "fr": "Ueno-Sakuragi",
+    "id": "Ueno-Sakuragi",
+    "ja": "上野桜木",
+    "ja-Hira": "うえのさくらぎ",
+    "ja-Latn": "Ueno-Sakuragi"
+  },
+  "池之端": {
+    "local": "池之端",
+    "en": "Ikenohata",
+    "fr": "Ikenohata",
+    "id": "Ikenohata",
+    "ja": "池之端",
+    "ja-Hira": "いけのはた",
+    "ja-Latn": "Ikenohata"
+  },
+  "外神田": {
+    "local": "外神田",
+    "en": "Soto-Kanda",
+    "fr": "Soto-Kanda",
+    "id": "Soto-Kanda",
+    "ja": "外神田",
+    "ja-Hira": "そとかんだ",
+    "ja-Latn": "Soto-Kanda"
+  },
+  "港南": {
+    "local": "港南",
+    "en": "Kōnan",
+    "fr": "Kōnan",
+    "id": "Konan",
+    "ja": "港南",
+    "ja-Hira": "こうなん",
+    "ja-Latn": "Kōnan"
+  },
+  "芝": {
+    "local": "芝",
+    "en": "Shiba",
+    "id": "Shiba",
+    "ja": "芝",
+    "ja-Hira": "しば",
+    "ja_rm": "Shiba"
+  },
+  "東麻布": {
+    "local": "東麻布",
+    "en": "Higashi-Azabu",
+    "fr": "Higashi-Azabu",
+    "id": "Higashi-Azabu",
+    "ja": "東麻布",
+    "ja-Hira": "ひがしあざぶ",
+    "ja-Latn": "Higashi-Azabu"
+  },
+  "元赤坂": {
+    "local": "元赤坂",
+    "en": "Moto-Akasaka",
+    "fr": "Moto-Akasaka",
+    "id": "Moto-Akasaka",
+    "ja": "元赤坂",
+    "ja-Hira": "もとあかさか",
+    "ja-Latn": "Moto-Akasaka",
+    "ko": "모토아카사카",
+    "ja_rm": "Moto Akasaka"
+  },
+  "北青山": {
+    "local": "北青山",
+    "en": "Kita-Aoyama",
+    "fr": "Kita-Aoyama",
+    "id": "Kita-Aoyama",
+    "ja": "北青山",
+    "ja-Hira": "きたあおやま",
+    "ja-Latn": "Kita-Aoyama",
+    "ko": "키타아오야마"
+  },
+  "南青山": {
+    "local": "南青山",
+    "en": "Minami-Aoyama",
+    "fr": "Minami-Aoyama",
+    "id": "Minami-Aoyama",
+    "ja": "南青山",
+    "ja-Hira": "みなみあおやま",
+    "ja-Latn": "Minami-Aoyama",
+    "ko": "미나미아오야마"
+  },
+  "西麻布": {
+    "local": "西麻布",
+    "en": "Nishi-Azabu",
+    "fr": "Nishi-Azabu",
+    "id": "Nishi-Azabu",
+    "ja": "西麻布",
+    "ja-Hira": "にしあざぶ",
+    "ja-Latn": "Nishi-Azabu"
+  },
+  "元麻布": {
+    "local": "元麻布",
+    "en": "Moto-Azabu",
+    "fr": "Moto-Azabu",
+    "id": "Moto-Azabu",
+    "ja": "元麻布",
+    "ja-Hira": "もとあざぶ",
+    "ja-Latn": "Moto-Azabu"
+  },
+  "南麻布": {
+    "local": "南麻布",
+    "en": "Minami-Azabu",
+    "fr": "Minami-Azabu",
+    "id": "Minami-Azabu",
+    "ja": "南麻布",
+    "ja-Hira": "みなみあざぶ",
+    "ja-Latn": "Minami-Azabu"
+  },
+  "高輪": {
+    "local": "高輪",
+    "en": "Takanawa",
+    "fr": "Takanawa",
+    "id": "Takanawa",
+    "ja": "高輪",
+    "ja-Hira": "たかなわ",
+    "ja-Latn": "Takanawa"
+  },
+  "弥生": {
+    "local": "弥生",
+    "en": "Yayoi",
+    "fr": "Yayoi",
+    "id": "Yayoi",
+    "ja-Hira": "やよい",
+    "ja-Latn": "Yayoi",
+    "ja": "弥生"
+  },
+  "神南": {
+    "local": "神南",
+    "en": "Jinnan",
+    "fr": "Jinnan",
+    "id": "Jinnan",
+    "ja": "神南",
+    "ja-Hira": "じんなん",
+    "ja-Latn": "Jinnan",
+    "ko": "진난"
+  },
+  "恵比寿南": {
+    "local": "恵比寿南",
+    "en": "Ebisu-Minami",
+    "fr": "Ebisu-Minami",
+    "id": "Ebisu-Minami",
+    "ja": "恵比寿南",
+    "ja-Hira": "えびすみなみ",
+    "ja-Latn": "Ebisu-Minami",
+    "ko": "에비스미나미"
+  },
+  "涩谷": {
+    "local": "渋谷",
+    "zh": "涩谷",
+    "en": "Shibuya",
+    "es": "Shibuya",
+    "fr": "Shibuya",
+    "it": "Shibuya",
+    "ja": "渋谷",
+    "ja-Latn": "Shibuya",
+    "ko": "시부야",
+    "ru": "Сибуя",
+    "th": "ชิบูย่า",
+    "ja-Hira": "しぶや",
+    "ja_rm": "Shibuya",
+    "id": "Shibuya",
+    "etymology:wikidata": "Q11561748",
+    "zh-Hans": "涩谷",
+    "zh-Hant": "澀谷"
+  },
+  "国际儿童图书馆": {
+    "local": "国際こども図書館",
+    "zh": "国际儿童图书馆",
+    "en": "International Library of Children's Literature",
+    "es": "Biblioteca Internacional de Literatura Infantil",
+    "zh-Hans": "国际儿童图书馆",
+    "zh-Hant": "國際兒童圖書館"
+  },
+  "阿美橫町": {
+    "local": "アメヤ横丁",
+    "zh": "阿美橫町",
+    "en": "Ameya-Yokocho",
+    "es": "Ameya-Yokocho",
+    "fr": "Ameya-Yokochō",
+    "ja-Hira": "アメヤよこちょう",
+    "ja-Latn": "Ameya-Yokochō",
+    "zh-Hans": "阿美横町",
+    "zh-Hant": "阿美橫町"
+  },
+  "三得利美術館": {
+    "local": "サントリー美術館",
+    "zh": "三得利美術館",
+    "da": "Suntory kunstmuseet",
+    "en": "Suntory Museum of Art",
+    "es": "Museo de Arte Suntory",
+    "fr": "Musée d'art Suntory",
+    "ja": "サントリー美術館",
+    "ja-Hira": "サントリーびじゅつかん",
+    "ja-Latn": "Santorī-bijutsukan",
+    "ko": "산토리 미술관",
+    "zh-Hans": "三得利美术馆",
+    "zh-Hant": "三得利美術館"
+  },
+  "从车站人行天桥俯瞰涩谷十字路口": {
+    "local": "渋谷駅の歩道橋から見た渋谷交差点",
+    "zh": "从车站人行天桥俯瞰涩谷十字路口",
+    "en": "View of Shibuya Crossing from Station Walkway Bridge",
+    "es": "Vista del cruce de Shibuya desde el puente peatonal de la estación",
+    "fr": "Vue du carrefour de Shibuya depuis le pont piéton de la gare",
+    "ja": "渋谷駅の歩道橋から見た渋谷交差点",
+    "ko": "역 보행자 다리에서 바라본 시부야 교차로",
+    "zh-Hans": "从车站人行天桥俯瞰涩谷十字路口",
+    "zh-Hant": "從車站人行天橋俯瞰澀谷十字路口"
+  },
+  "表參道": {
+    "local": "表参道",
+    "zh": "表参道",
+    "ja": "表参道",
+    "nonlatin": "表参道",
+    "ja-Latn": "Omote-sandō",
+    "latin": "Omote-sandou",
+    "en": "Omote-sando",
+    "es": "Omote-sando",
+    "fr": "Omotesandō",
+    "ja-Hira": "おもてさんどう",
+    "ja_rm": "Omote Sandō",
+    "ru": "Омотэсандо",
+    "it": "Omotesandō",
+    "ko": "오모테산도",
+    "th": "โอโมเตะซันโด",
+    "zh-Hans": "表参道",
+    "zh-Hant": "表參道"
+  },
+  "中央通": {
+    "local": "中央通り",
+    "zh": "中央通",
+    "en": "Chūō-dōri Avenue",
+    "ja": "中央通り",
+    "ja-Hira": "ちゅうおうどおり",
+    "es": "Calle Chūō",
+    "ja-Latn": "Chūō-dōri",
+    "ja_rm": "Chūō Dōri",
+    "ko": "주오도리",
+    "fr": "Rue Chūō",
+    "zh-Hans": "中央通",
+    "zh-Hant": "中央通"
+  },
+  "竹下通": {
+    "local": "竹下通り",
+    "zh": "竹下通",
+    "en": "Takeshita Street",
+    "es": "Calle Takeshita",
+    "fr": "Rue Takeshita",
+    "ja-Hira": "たけしたどおり",
+    "ja-Latn": "Takeshita-dōri",
+    "zh-Hans": "竹下通",
+    "zh-Hant": "竹下通"
+  },
+  "伊索桥": {
+    "local": "いそっぷ橋",
+    "zh": "伊索桥",
+    "en": "Aesop Bridge",
+    "es": "Puente Aesop",
+    "ja": "いそっぷ橋",
+    "ru": "мост Исоппубаси",
+    "zh-Hans": "伊索桥",
+    "zh-Hant": "伊索橋"
+  },
+  "乃木坂隧道": {
+    "local": "乃木坂トンネル",
+    "zh": "乃木坂隧道",
+    "en": "Nogizaka Tunnel",
+    "es": "Túnel Nogizaka",
+    "fr": "Tunnel de Nogizaka",
+    "ja": "乃木坂トンネル",
+    "ja-Hira": "のぎざかトンネル",
+    "ja-Latn": "Nogizaka-toneru",
+    "zh-Hans": "乃木坂隧道",
+    "zh-Hant": "乃木阪隧道"
+  },
+  "澀谷109": {
+    "local": "Shibuya 109",
+    "zh": "澀谷109",
+    "en": "Shibuya 109",
+    "es": "Shibuya 109",
+    "ja": "SHIBUYA 109",
+    "zh-Hans": "涩谷109",
+    "zh-Hant": "澀谷109"
+  },
+  "代官山T-SITE": {
+    "local": "代官山 T-SITE",
+    "zh": "代官山T-SITE",
+    "en": "Daikanyama T-SITE",
+    "ja": "代官山 T-SITE",
+    "es": "Daikanyama T-SITE",
+    "zh-Hans": "代官山T-SITE",
+    "zh-Hant": "代官山T-SITE"
+  },
+  "國立新美術館": {
+    "local": "国立新美術館",
+    "zh": "國立新美術館",
+    "en": "National Art Center Tokyo",
+    "es": "Centro nacional de arte en Tokio",
+    "fr": "Centre national des Arts de Tokyo",
+    "ja": "国立新美術館",
+    "ja-Hira": "しんこくりつびじゅつかん",
+    "ja-Latn": "Kokuritsu Shin-Bijutsukan",
+    "ko": "국립신미술관",
+    "zh-Hans": "国立新美术馆",
+    "zh-Hant": "國立新美術館"
+  },
+  "澀谷PRIME": {
+    "local": "THE PRIME",
+    "zh": "澀谷PRIME",
+    "en": "Shibuya PRIME",
+    "ja": "渋谷プライム",
+    "zh-Hans": "涩谷PRIME",
+    "zh-Hant": "澀谷PRIME"
+  },
+  "貓街": {
+    "local": "キャットストリート",
+    "zh": "貓街",
+    "en": "Cat Street",
+    "es": "Calle de los gatos",
+    "ja": "キャットストリート",
+    "zh-Hans": "猫街",
+    "zh-Hant": "貓街"
+  },
+  "Laforet原宿": {
+    "local": "ラフォーレ原宿",
+    "zh": "Laforet原宿",
+    "en": "Laforet Harajuku",
+    "es": "Laforet Harajuku",
+    "ja": "ラフォーレ原宿",
+    "zh-Hans": "Laforet原宿",
+    "zh-Hant": "Laforet原宿"
+  },
+  "表參道之丘": {
+    "local": "表参道ヒルズ",
+    "zh": "表參道之丘",
+    "en": "Omotesando Hills",
+    "ja": "表参道ヒルズ",
+    "es": "Omotesando Hills",
+    "zh-Hans": "表参道之丘",
+    "zh-Hant": "表參道之丘"
+  },
+  "法隆寺宝物馆": {
+    "local": "法隆寺宝物館",
+    "zh": "法隆寺宝物馆",
+    "en": "The Gallery of Horyuji Treasures",
+    "es": "Galería de tesoros de Horyuji",
+    "etymology:wikidata": "Q261932",
+    "etymology:wikipedia": "ja:法隆寺",
+    "fr": "Galerie des trésors du temple Hōryū",
+    "ja-Hira": "ほうりゅうじほうもつかん",
+    "ja-Latn": "Hōryūji hōmotsu-kan",
+    "ko": "호류지 보물관",
+    "zh-Hans": "法隆寺宝物馆",
+    "zh-Hant": "法隆寺寶物館"
+  },
+  "日本的鸟I": {
+    "local": "日本の鳥",
+    "zh": "日本的鸟I",
+    "en": "Japanese Birds I",
+    "es": "Aves japonesas I",
+    "zh-Hans": "日本的鸟I",
+    "zh-Hant": "日本的鳥I"
+  },
+  "赤坂通": {
+    "local": "赤坂通り;乃木坂",
+    "zh": "赤坂通",
+    "en": "Akasaka-dori",
+    "es": "Calle Akasaka",
+    "fr": "Rue Akasaka",
+    "ja": "赤坂通り",
+    "ja-Hira": "あかさかどうり",
+    "ja-Latn": "Akasaka-dōri",
+    "ko": "아카사카도리",
+    "zh-Hans": "赤坂通",
+    "zh-Hant": "赤阪通"
+  },
+  "东乡神社": {
+    "local": "東郷神社",
+    "zh": "东乡神社",
+    "en": "Togo-jinja Shrine",
+    "ja": "東郷神社",
+    "ja-Hira": "とうごうじんじゃ",
+    "es": "Santuario Togo-jinja",
+    "fr": "Sanctuaire Tōgō",
+    "ja-Latn": "Tōgō-jinja",
+    "ru": "Храм Того",
+    "zh-Hans": "东乡神社",
+    "zh-Hant": "東鄉神社"
+  },
+  "五重塔": {
+    "local": "旧寛永寺五重塔",
+    "zh": "五重塔",
+    "en": "Five Storied Pagoda of Kan’ei-ji",
+    "ja": "五重塔",
+    "ja-Hira": "ごじゅうのとう",
+    "ja_rm": "Gojū no tō",
+    "ru": "Пятиэтажная пагода",
+    "zh-Hans": "五重塔",
+    "zh-Hant": "五重塔"
+  },
+  "國立西洋美術館": {
+    "local": "国立西洋美術館",
+    "zh": "日本國立西洋美術館",
+    "de": "Nationalmuseum für westliche Kunst",
+    "en": "The National Museum of Western Art",
+    "es": "Museo nacional de arte occidental",
+    "fr": "Musée national de l'art occidental",
+    "id": "Museum Nasional Seni Barat",
+    "it": "Museo nazionale d'arte occidentale",
+    "ja": "国立西洋美術館",
+    "ja-Hira": "こくりつせいようびじゅつかん",
+    "ja-Latn": "Kokuritsu seiyō bijutsukan",
+    "ko": "국립서양미술관",
+    "ru": "Национальный музей западного искусства",
+    "zh-Hans": "日本国立西洋美术馆",
+    "zh-Hant": "日本國立西洋美術館"
+  },
+  "澀谷Hikarie": {
+    "local": "渋谷ヒカリエ",
+    "zh": "澀谷Hikarie",
+    "en": "Shibuya Hikarie",
+    "es": "Shibuya Hikarie",
+    "ja": "渋谷ヒカリエ",
+    "ko": "시부야 히카리에",
+    "ja-Hira": "しぶやひかりえ",
+    "zh-Hans": "涩谷Hikarie",
+    "zh-Hant": "澀谷Hikarie"
+  },
+  "Log Road代官山": {
+    "local": "LOG ROAD DAIKANYAMA",
+    "zh": "Log Road代官山",
+    "en": "Log Road Daikanyama",
+    "ja": "ログロード代官山",
+    "zh-Hans": "Log Road代官山",
+    "zh-Hant": "Log Road代官山"
+  },
+  "儿童动物园": {
+    "local": "子供動物園すてっぷ",
+    "zh": "儿童动物园",
+    "en": "Children's Zoo STEP",
+    "es": "Children's Zoo STEP",
+    "zh-Hans": "儿童动物园",
+    "zh-Hant": "兒童動物園"
+  },
+  "六本木新城": {
+    "local": "六本木ヒルズ",
+    "zh": "六本木新城",
+    "en": "Roppongi Hills",
+    "ja": "六本木ヒルズ",
+    "de": "Roppongi Hills",
+    "es": "Roppongi Hills",
+    "fr": "Roppongi Hills",
+    "it": "Roppongi Hills",
+    "ja-Latn": "Roppongi Hiruzu",
+    "ko": "롯본기 힐스",
+    "zh-Hans": "六本木新城",
+    "zh-Hant": "六本木新城"
+  },
+  "東京中城": {
+    "local": "東京ミッドタウン",
+    "zh": "東京中城",
+    "en": "Tokyo Midtown",
+    "es": "Tokyo Midtown",
+    "fr": "Tokyo Midtown",
+    "ja-Hira": "とうきょうミッドタウン",
+    "ja-Latn": "Tōkyō-middotaun",
+    "ko": "도쿄 미드타운",
+    "ja": "東京ミッドタウン",
+    "zh-Hans": "东京中城",
+    "zh-Hant": "東京中城"
+  },
+  "高輪Gateway": {
+    "local": "高輪ゲートウェイ",
+    "zh": "高轮Gateway",
+    "en": "Takanawa Gateway",
+    "fr": "Takanawa Gateway",
+    "it": "Takanawa Gateway",
+    "ja": "高輪ゲートウェイ",
+    "ko": "다카나와게이트웨이",
+    "th": "ทาคานาวะ เกตเวย์",
+    "zh-Hans": "高轮Gateway",
+    "zh-Hant": "高輪Gateway",
+    "es": "Takanawa Gateway"
+  },
+  "明治通": {
+    "local": "明治通り",
+    "zh": "明治通",
+    "en": "Meiji-dori Avenue",
+    "es": "Calle Meiji",
+    "ja": "明治通り",
+    "ko": "메이지대로",
+    "fr": "Rue Meiji",
+    "ja-Hira": "めいじどおり",
+    "ja-Latn": "Meiji-dōri",
+    "zh-Hans": "明治通",
+    "zh-Hant": "明治通"
+  },
+  "日本的动物": {
+    "local": "日本の動物",
+    "zh": "日本的动物",
+    "en": "Japanese Animals",
+    "zh-Hans": "日本的动物",
+    "zh-Hant": "日本的動物"
+  },
+  "高轮枢纽城": {
+    "local": "TAKANAWA GATEWAY CITY",
+    "zh": "高轮枢纽城",
+    "en": "TAKANAWA GATEWAY CITY",
+    "ja": "高輪ゲートウェイシティ",
+    "ja-Hira": "たかなわげーとうぇいしてぃ",
+    "zh-Hans": "高轮枢纽城",
+    "zh-Hant": "高輪樞紐城"
+  },
+  "上野动物园": {
+    "local": "恩賜上野動物園",
+    "zh": "上野动物园",
+    "en": "Ueno Zoological Gardens",
+    "es": "Zoológico Imperial de Ueno",
+    "fr": "Zoo de Ueno",
+    "ja-Hira": "おんしうえのどうぶつえん",
+    "ja-Latn": "Onshi-Ueno-dōbutsuen",
+    "ko": "우에노 동물원",
+    "ru": "Высочайше пожалованный зоосад Уэно",
+    "ja": "恩賜上野動物園",
+    "zh-Hans": "上野动物园",
+    "zh-Hant": "上野動物園"
+  },
+  "上野恩赐公园": {
+    "local": "上野公園",
+    "zh": "上野恩赐公园",
+    "en": "Ueno Park",
+    "ja": "上野公園",
+    "fr": "Parc de Ueno",
+    "id": "Taman Ueno",
+    "ja-Hira": "うえのこうえん",
+    "ja-Latn": "Ueno-kōen",
+    "de": "Ueno Kaisergeschenkpark",
+    "es": "Gran Parque Imperial Ueno",
+    "fa": "پارک اوئنو",
+    "he": "פארק אואנו",
+    "it": "Parco di Ueno",
+    "ko": "우에노공원",
+    "pt": "Parque Ueno",
+    "th": "สวนอูเอโนะ",
+    "tr": "Ueno Parkı",
+    "uk": "Парк Уено",
+    "vi": "Công viên Ueno",
+    "zh-Hans": "上野恩赐公园",
+    "zh-Hant": "上野恩賜公園"
+  },
+  "代代木公園": {
+    "local": "代々木公園",
+    "zh": "代代木公園",
+    "en": "Yoyogi Park",
+    "es": "Parque Yoyogi",
+    "it": "Parco Yoyogi",
+    "fr": "Parc Yoyogi",
+    "ja": "代々木公園",
+    "ja-Hira": "よよぎこうえん",
+    "ja-Latn": "Yoyogi-kōen",
+    "ko": "요요기 공원",
+    "ru": "Парк Ёёги",
+    "zh-Hans": "代代木公园",
+    "zh-Hant": "代代木公園"
+  },
+  "小火車嵯峨車站": {
+    "local": "トロッコ嵯峨",
+    "zh": "小火車嵯峨車站",
+    "ja": "トロッコ嵯峨駅",
+    "nonlatin": "トロッコ嵯峨",
+    "uk": "Торокко-Саґа",
+    "nl": "Torokko Saga station",
+    "ko": "도롯코사가",
+    "fr": "Torokko Saga",
+    "en": "Torokko Saga",
+    "eo": "Stacio Torokko-Saga",
+    "latin": "Torokko Saga",
+    "zh-Hans": "小火车嵯峨车站",
+    "zh-Hant": "小火車嵯峨車站"
+  },
+  "立体模型·京都·日本": {
+    "local": "ジオラマ京都JAPAN",
+    "zh": "立体模型·京都·日本",
+    "ja": "ジオラマ・京都・JAPAN",
+    "nonlatin": "ジオラマ京都",
+    "en": "Diorama Kyoto Japan",
+    "zh-Hans": "立体模型·京都·日本",
+    "zh-Hant": "立體模型·京都·日本"
+  },
+  "嵯峨野觀光鐵道": {
+    "local": "Sagano Romantic Train",
+    "zh": "嵯峨野觀光鐵道",
+    "ja": "嵯峨野観光鉄道",
+    "ru": "Туристическая железная дорога Сагано",
+    "ko": "사가노 관광철도",
+    "de": "Sagano Kankō Tetsudō",
+    "it": "Ferrovia panoramica di Sagano",
+    "fr": "Sagano Scenic Railway",
+    "en": "Sagano Scenic Railway",
+    "latin": "Sagano Romantic Train",
+    "zh-Hans": "嵯峨野观光铁道",
+    "zh-Hant": "嵯峨野觀光鐵道"
+  },
+  "瀧口寺": {
+    "local": "滝口寺",
+    "zh": "瀧口寺",
+    "ja": "滝口寺",
+    "nonlatin": "滝口寺",
+    "id": "Wihara Takiguchi-dera",
+    "ja-Latn": "Takiguchi-dera",
+    "ja-Hira": "たきぐちでら",
+    "fr": "Temple Takiguchi",
+    "en": "Takiguchi Temple",
+    "latin": "Takiguchi Temple",
+    "zh-Hans": "泷口寺",
+    "zh-Hant": "瀧口寺"
+  },
+  "寶筐院": {
+    "local": "宝筐院",
+    "zh": "寶筐院",
+    "ja": "宝筐院",
+    "nonlatin": "宝筐院",
+    "id": "Wihara Hōkyō-in",
+    "fr": "Hōkyō-in",
+    "en": "Hokyoin Temple",
+    "latin": "Hokyoin Temple",
+    "zh-Hans": "宝筐院",
+    "zh-Hant": "寶筐院"
+  },
+  "出町柳車站": {
+    "local": "出町柳",
+    "zh": "出町柳車站",
+    "ja": "出町柳",
+    "nonlatin": "出町柳",
+    "ja-Hira": "でまちやなぎ",
+    "ur": "دیماچی یاناگی اسٹیشن",
+    "nl": "station Demachiyanagi",
+    "tr": "Demachiyanagi İstasyonu",
+    "ko": "데마치야나기",
+    "de": "Bahnhof Demachiyanagi",
+    "it": "Stazione di Demachiyanagi",
+    "fr": "Demachiyanagi",
+    "en": "Demachiyanagi",
+    "eo": "Stacio Demachiyanagi",
+    "latin": "Demachiyanagi",
+    "ja-Latn": "Demachiyanagi",
+    "zh-Hans": "出町柳车站",
+    "zh-Hant": "出町柳車站"
+  },
+  "神宮丸太町站": {
+    "local": "神宮丸太町",
+    "zh": "神宮丸太町站",
+    "ja": "神宮丸太町",
+    "nonlatin": "神宮丸太町",
+    "ja-Latn": "Jingū-Marutamachi",
+    "ja-Hira": "じんぐうまるたまち",
+    "ur": "جینگو-ماروٹاماچی اسٹیشن",
+    "nl": "station Jingu-Marutamachi",
+    "tr": "Jingū-Marutamachi İstasyonu",
+    "ko": "진구마루타마치",
+    "it": "stazione di Jingū-Marutamachi",
+    "fr": "Jingū-Marutamachi",
+    "en": "Jingu-marutamachi",
+    "eo": "Stacio Jingū-Marutamachi",
+    "latin": "Jingu-marutamachi",
+    "zh-Hans": "神宫丸太町站",
+    "zh-Hant": "神宮丸太町站"
+  },
+  "三條站 (京都府)": {
+    "local": "三条",
+    "zh": "三條站 (京都府)",
+    "ja": "三条",
+    "nonlatin": "三条",
+    "ja-Latn": "Sanjō",
+    "ur": "سانجو اسٹیشن (کیوٹو)",
+    "nl": "station Sanjo",
+    "tr": "Sanjo İstasyonu",
+    "ko": "산조",
+    "it": "Stazione di Sanjo",
+    "fr": "Sanjō",
+    "en": "Sanjo",
+    "eo": "Stacio Sanjō",
+    "latin": "Sanjo",
+    "zh-Hans": "三条站 (京都府)",
+    "zh-Hant": "三條站 (京都府)"
+  },
+  "富小路广场": {
+    "local": "富小路広場",
+    "zh": "富小路广场",
+    "nonlatin": "富小路広場",
+    "zh-Hans": "富小路广场",
+    "zh-Hant": "富小路廣場"
+  },
+  "河原町教會": {
+    "local": "カトリック河原町教会",
+    "zh": "河原町教會",
+    "ja": "カトリック河原町教会",
+    "nonlatin": "カトリック河原町教会",
+    "id": "Katedral Kyoto",
+    "de": "Franz-Xavier-Kathedrale Kyoto",
+    "fr": "Cathédrale Catholique",
+    "en": "Kathredral of Saint Francis Xavier",
+    "es": "Catedral de San Francisco Javier",
+    "latin": "Kathredral of Saint Francis Xavier",
+    "zh-Hans": "河原町教会",
+    "zh-Hant": "河原町教會"
+  },
+  "嚴島神社": {
+    "local": "厳島神社",
+    "zh": "嚴島神社",
+    "nonlatin": "厳島神社",
+    "ja": "厳島神社",
+    "id": "Kuil Itsukushima",
+    "ja-Latn": "Itsukushima-jinja",
+    "ja-Hira": "いつくしまじんじゃ",
+    "tr": "Itsukushima Tapınağı",
+    "ru": "Ицукусима-Дзиндзя",
+    "fr": "Sanctuaire Itsukushima",
+    "en": "Itsukushima Shrine",
+    "latin": "Itsukushima Shrine",
+    "ja_rm": "Itsukushima Jinja",
+    "zh-Hans": "严岛神社",
+    "zh-Hant": "嚴島神社"
+  },
+  "菅原院天滿宮神社": {
+    "local": "菅原院天満宮神社",
+    "zh": "菅原院天滿宮神社",
+    "ja": "菅原院天満宮神社",
+    "nonlatin": "菅原院天満宮神社",
+    "id": "Kuil Sugawara-in Tenman-gû",
+    "ja-Hira": "すがわらいんてんまんぐうじんじゃ",
+    "tr": "Sugawara-in Tenman-gū",
+    "ru": "Сугавараин-Тэммангу-Дзиндзя",
+    "fr": "sanctuaire de Sugawara-in Tenman-gû",
+    "en": "Sugawarain Tenmangu Shrine",
+    "latin": "Sugawarain Tenmangu Shrine",
+    "zh-Hans": "菅原院天满宫神社",
+    "zh-Hant": "菅原院天滿宮神社"
+  },
+  "花山稻荷大明神": {
+    "local": "花山稲荷大明神",
+    "zh": "花山稻荷大明神",
+    "ja": "花山稲荷大明神",
+    "nonlatin": "花山稲荷大明神",
+    "ja-Hira": "はなやまいなりだいみょうじん",
+    "ru": "Ханаяма-Инари-Даймёдзин",
+    "en": "Hanayama Inari Daimyojin",
+    "latin": "Hanayama Inari Daimyojin",
+    "zh-Hans": "花山稻荷大明神",
+    "zh-Hant": "花山稻荷大明神"
+  },
+  "京都河原町站": {
+    "local": "京都河原町",
+    "zh": "京都河原町站",
+    "ja": "京都河原町",
+    "nonlatin": "京都河原町",
+    "uk": "Кіото-Каварамачі",
+    "ja-Latn": "Kyoto-Kawaramachi",
+    "ja-Hira": "きょうと かわらまち",
+    "ur": "کیوٹو-کاوارا ماچی اسٹیشن",
+    "nl": "Kawaramachi Station",
+    "tr": "Kyoto-Kawaramachi İstasyonu",
+    "ko": "교토 카와라마치",
+    "de": "Kioto Kawaramachi",
+    "it": "stazione di Kawaramachi",
+    "fr": "Kawaramachi",
+    "en": "Kyoto Kawaramachi",
+    "eo": "Stacio Kawaramachi",
+    "latin": "Kyoto Kawaramachi",
+    "zh-Hans": "京都河原町站",
+    "zh-Hant": "京都河原町站"
+  },
+  "高岛屋": {
+    "local": "髙島屋",
+    "zh": "高岛屋",
+    "ja": "髙島屋",
+    "nonlatin": "髙島屋",
+    "ja-Latn": "Takashimaya",
+    "ja-Hira": "たかしまや",
+    "ko": "다카시마야 교토점",
+    "fr": "Takashimaya",
+    "en": "Takashimaya",
+    "latin": "Takashimaya",
+    "zh-Hans": "高岛屋",
+    "zh-Hant": "高島屋"
+  },
+  "春长寺": {
+    "local": "春長寺",
+    "zh": "春长寺",
+    "nonlatin": "春長寺",
+    "zh-Hans": "春长寺",
+    "zh-Hant": "春長寺"
+  },
+  "锦天满宫": {
+    "local": "錦天満宮",
+    "zh": "锦天满宫",
+    "ja": "錦天満宮",
+    "nonlatin": "錦天満宮",
+    "ja-Latn": "Nishiki Tenman-gū",
+    "ja-Hira": "にしきてんまんぐう",
+    "fr": "Sanctuaire Tenman de Nishiki",
+    "en": "Nishiki Tenman Shrine",
+    "latin": "Nishiki Tenman Shrine",
+    "zh-Hans": "锦天满宫",
+    "zh-Hant": "錦天滿宮"
+  },
+  "新京极通": {
+    "local": "新京極通",
+    "zh": "新京极通",
+    "ja": "新京極通",
+    "nonlatin": "新京極通",
+    "ja-Latn": "Shinkyōgoku-dōri",
+    "ja-Hira": "しんきょうごくどおり",
+    "nl": "Shinkyōgoku-dōri Street",
+    "ru": "Синкёгоку улица",
+    "fr": "Rue Shinkyōgoku",
+    "en": "Shinkyogoku street",
+    "latin": "Shinkyogoku street",
+    "zh-Hans": "新京极通",
+    "zh-Hant": "新京極通"
+  },
+  "圓山公園": {
+    "local": "円山公園",
+    "zh": "圓山公園",
+    "ja": "円山公園",
+    "nonlatin": "円山公園",
+    "fa": "پارک مارویاما",
+    "id": "Taman Maruyama",
+    "ja-Latn": "Maruyama-kōen",
+    "sl": "park Marujama",
+    "ja-Hira": "まるやまこうえん",
+    "nl": "Maruyama Park",
+    "tr": "Maruyama Parkı",
+    "ko": "마루야마 공원",
+    "de": "Maruyama-Park (Kyōto)",
+    "it": "parco Maruyama",
+    "fr": "Parc Maruyama",
+    "en": "Maruyama Park",
+    "latin": "Maruyama Park",
+    "zh-Hans": "圆山公园",
+    "zh-Hant": "圓山公園"
+  },
+  "圓德院": {
+    "local": "圓徳院",
+    "zh": "圓德院",
+    "vi": "Entoku-in",
+    "ja": "圓徳院",
+    "nonlatin": "圓徳院",
+    "en": "Entokuin",
+    "latin": "Entokuin",
+    "zh-Hans": "圆德院",
+    "zh-Hant": "圓德院"
+  },
+  "法觀寺": {
+    "local": "法観寺",
+    "zh": "法觀寺",
+    "th": "เจดีย์ยาซากะ",
+    "ja": "法観寺",
+    "nonlatin": "法観寺",
+    "fa": "پاگودا یاساکا",
+    "id": "Wihara Hōkan-ji",
+    "ja-Latn": "Hōkan-ji",
+    "ja-Hira": "ほうかんじ",
+    "ca": "Pagoda de Yasaka",
+    "tr": "Hōkan-ji",
+    "ko": "야사카의 탑",
+    "de": "Yasaka-Pagode",
+    "fr": "Temple Hòkan",
+    "en": "Hōkan Temple",
+    "latin": "Hōkan Temple",
+    "zh-Hans": "法观寺",
+    "zh-Hant": "法觀寺"
+  },
+  "京都靈山護國神社": {
+    "local": "京都霊山護國神社",
+    "zh": "京都靈山護國神社",
+    "ja": "京都霊山護国神社",
+    "nonlatin": "京都霊山護國神社",
+    "fa": "معبد کیوتو ریوزن گوکوکو",
+    "id": "Kuil Gokoku Kyoto Ryozen",
+    "ja-Latn": "Kyōto Ryōzen Gokoku-jinja",
+    "ja-Hira": "きょうとりょうぜんごこくじんじゃ",
+    "ca": "Kyōto Ryōzen Gokoku-jinja",
+    "fr": "Sanctuaire Gokoku Ryōzen de Kyoto",
+    "en": "Kyoto Ryōzen-Gokoku Shrine",
+    "latin": "Kyoto Ryōzen-Gokoku Shrine",
+    "zh-Hans": "京都灵山护国神社",
+    "zh-Hant": "京都靈山護國神社"
+  },
+  "产宁坂": {
+    "local": "産寧坂",
+    "zh": "产宁坂",
+    "ja": "産寧坂",
+    "nonlatin": "産寧坂",
+    "fa": "ساننزاکا",
+    "ja-Latn": "Sannei-zaka",
+    "ja-Hira": "さんねいざか",
+    "nl": "Sannei-zaka",
+    "ko": "산넨자카",
+    "fr": "Pente de Trois Ans",
+    "en": "Three-year Slope",
+    "latin": "Three-year Slope",
+    "zh-Hans": "产宁坂",
+    "zh-Hant": "產寧阪"
+  },
+  "京都站": {
+    "local": "京都",
+    "zh": "京都站",
+    "nonlatin": "京都",
+    "uk": "Кіото",
+    "id": "Stasiun Kyoto",
+    "ja-Latn": "Kyōto",
+    "sl": "Železniška postaja Kjoto",
+    "ur": "کیوٹو اسٹیشن",
+    "ca": "estació de Kyōto",
+    "sv": "Kyoto station",
+    "ko": "교토",
+    "it": "Kyoto",
+    "en": "Kyoto",
+    "eo": "Stacio Kioto",
+    "eu": "Kyotoko geltokia",
+    "es": "Estación de Kioto",
+    "latin": "Kyoto",
+    "th": "สถานีรถไฟเกียวโต",
+    "ar": "محطة كيوتو",
+    "ja": "京都",
+    "la": "Statio Kiotoensis",
+    "fa": "ایستگاه کیوتو",
+    "pl": "Dworzec Kyōto",
+    "nl": "station Kioto",
+    "tr": "Kyōto İstasyonu",
+    "fi": "Kioton rautatieasema",
+    "ru": "Киото",
+    "pt": "Kyōto Station",
+    "de": "Kioto",
+    "fr": "Kyoto",
+    "hu": "Kiotói vasútállomás",
+    "ja-Hira": "きょうと",
+    "zh-Hans": "京都站",
+    "zh-Hant": "京都站"
+  },
+  "阿凡提百货": {
+    "local": "京都アバンティ",
+    "zh": "阿凡提百货",
+    "ja": "京都アバンティ",
+    "nonlatin": "京都アバンティ",
+    "ja-Latn": "Kyōto Abanthi",
+    "ja-Hira": "きょうとあばんてぃ",
+    "tr": "Kyoto Avanti",
+    "en": "KYOTO AVANTI",
+    "latin": "KYOTO AVANTI",
+    "zh-Hans": "阿凡提百货",
+    "zh-Hant": "阿凡提百貨"
+  },
+  "京都・theater1200": {
+    "local": "京都劇場 (Kyoto-Gekijo)",
+    "zh": "京都・theater1200",
+    "ja": "京都劇場",
+    "nonlatin": "京都劇場",
+    "tr": "Kyoto Tiyatrosu",
+    "en": "Kyoto-Gekijo",
+    "latin": "Kyoto-Gekijo",
+    "zh-Hans": "京都・theater1200",
+    "zh-Hant": "京都・theater1200"
+  },
+  "下鸭神社": {
+    "local": "下鴨神社",
+    "zh": "下鸭神社",
+    "nonlatin": "下鴨神社",
+    "id": "Kuil Shimogamo",
+    "ja-Latn": "Shimogamo-jinja",
+    "sl": "Svetišče Šimogamo",
+    "ja-Hira": "しもがもじんじゃ",
+    "ca": "Santuari Shimogamo",
+    "ko": "가모미오야 신사",
+    "el": "Ναός Σιμογκάμο",
+    "en": "Shimogamo Shrine",
+    "eo": "Sanktejo Ŝimogamo",
+    "eu": "Shimogamo santutegia",
+    "es": "Santuario Shimogamo",
+    "latin": "Shimogamo Shrine",
+    "th": "ศาลเจ้าชิโมงาโมะ",
+    "ja": "賀茂御祖神社",
+    "la": "Templum Simogamo",
+    "fa": "معبد شیموگامو",
+    "pl": "Chram Shimogamo",
+    "nl": "Shimogamo-schrijn",
+    "tr": "Shimogamo Tapınağı",
+    "fi": "Shimogamo-jinja",
+    "ru": "Симогамо-дзиндзя",
+    "pt": "Kamomioya-jinja",
+    "fr": "Sanctuaire Shimogamo",
+    "zh-Hans": "下鸭神社",
+    "zh-Hant": "下鴨神社"
+  },
+  "三條大橋": {
+    "local": "三条大橋",
+    "zh": "三條大橋",
+    "nonlatin": "三条大橋",
+    "zh-Hans": "三条大桥",
+    "zh-Hant": "三條大橋"
+  },
+  "京都車站": {
+    "local": "京都駅ビル",
+    "zh": "京都車站",
+    "zh-Hans": "京都车站",
+    "zh-Hant": "京都車站"
+  },
+  "Kansai International Airport": {
+    "ar": "مطار كانساي الدولي",
+    "bn": "কানসাই আন্তর্জাতিক বিমানবন্দর",
+    "de": "Flughafen Kansai",
+    "en": "Kansai International Airport",
+    "es": "Aeropuerto Internacional de Kansai",
+    "fr": "aéroport international du Kansai",
+    "hi": "कन्साई अन्तर्राष्ट्रीय विमानक्षेत्र",
+    "hu": "Kanszai nemzetközi repülőtér",
+    "id": "Bandar Udara Internasional Kansai",
+    "it": "Aeroporto Internazionale del Kansai",
+    "ja": "関西国際空港",
+    "ko": "간사이 국제공항",
+    "nl": "Internationale Luchthaven Kansai",
+    "pl": "Port lotniczy Kansai",
+    "pt": "Aeroporto Internacional de Kansai",
+    "ru": "Кансай",
+    "sv": "Kansai internationella flygplats",
+    "tr": "Kansai Havalimanı",
+    "vi": "Sân bay quốc tế Kansai",
+    "zh": "关西国际机场",
+    "fa": "فرودگاه بینالمللی کانسای",
+    "he": "נמל התעופה הבינלאומי של קנסאי",
+    "uk": "Міжнародний аеропорт Кансай",
+    "zh-Hant": "關西國際機場",
+    "zh-Hans": "关西国际机场",
+    "local": "Kansai International Airport"
+  },
+  "Jeju International Airport": {
+    "ar": "مطار جيجو الدولي",
+    "de": "Flughafen Jeju",
+    "en": "Jeju International Airport",
+    "es": "Aeropuerto Internacional de Jeju",
+    "fr": "aéroport international de Jeju",
+    "hu": "Csedzsui nemzetközi repülőtér",
+    "id": "Bandar Udara Internasional Jeju",
+    "it": "Aeroporto Internazionale di Jeju",
+    "ja": "済州国際空港",
+    "ko": "제주국제공항",
+    "nl": "Internationale luchthaven Jeju",
+    "pl": "Port lotniczy Czedżu",
+    "pt": "Aeroporto Internacional de Jeju",
+    "ru": "Чеджу",
+    "sv": "Jeju International Airport",
+    "tr": "Jeju Uluslararası Havalimanı",
+    "vi": "Sân bay quốc tế Jeju",
+    "zh": "济州国际机场",
+    "fa": "فرودگاه بینالمللی ججو",
+    "zh-Hant": "濟州國際機場",
+    "zh-Hans": "济州国际机场",
+    "local": "Jeju International Airport"
+  }
+}
